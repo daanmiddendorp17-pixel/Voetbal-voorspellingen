@@ -52,6 +52,59 @@ def fd_matches(code, season=None):
     return data.get("matches", [])
 
 
+def fd_standings(code):
+    """Officiële stand: {teamnaam: {pos, pts, played}}. Leeg bij fout."""
+    if MOCK:
+        return {}
+    data, _ = get_json(f"https://api.football-data.org/v4/competitions/{code}/standings",
+                       headers={"X-Auth-Token": FD_TOKEN})
+    time.sleep(config.FD_SLEEP)
+    out = {}
+    for st in data.get("standings", []):
+        if st.get("type") != "TOTAL":
+            continue
+        for row in st.get("table", []):
+            out[row["team"]["name"]] = {"pos": row["position"], "pts": row["points"],
+                                        "played": row["playedGames"]}
+    return out
+
+
+def own_table(ms):
+    """Stand zelf uitrekenen uit de uitslagen (reserve als de officiële stand ontbreekt)."""
+    t = {}
+    for m in ms:
+        hg, ag = goals(m)
+        if m["status"] != "FINISHED" or hg is None:
+            continue
+        for name, f, a in ((m["homeTeam"]["name"], hg, ag), (m["awayTeam"]["name"], ag, hg)):
+            r = t.setdefault(name, {"pts": 0, "played": 0, "gd": 0, "gf": 0})
+            r["played"] += 1
+            r["gf"] += f
+            r["gd"] += f - a
+            r["pts"] += 3 if f > a else 1 if f == a else 0
+    order = sorted(t, key=lambda n: (-t[n]["pts"], -t[n]["gd"], -t[n]["gf"]))
+    return {n: {"pos": i + 1, "pts": t[n]["pts"], "played": t[n]["played"]} for i, n in enumerate(order)}
+
+
+def form(ms, team, n=5):
+    """Laatste n uitslagen van een team in deze competitie, oudste eerst."""
+    done = []
+    for m in ms:
+        hg, ag = goals(m)
+        if m["status"] != "FINISHED" or hg is None:
+            continue
+        if m["homeTeam"]["name"] == team:
+            f, a, opp, ha = hg, ag, m["awayTeam"].get("shortName") or m["awayTeam"]["name"], "T"
+        elif m["awayTeam"]["name"] == team:
+            f, a, opp, ha = ag, hg, m["homeTeam"].get("shortName") or m["homeTeam"]["name"], "U"
+        else:
+            continue
+        done.append((m["utcDate"], {"r": "W" if f > a else "G" if f == a else "V",
+                                    "s": f"{f}-{a}", "opp": opp, "ha": ha}))
+    done.sort(key=lambda x: x[0])
+    return [d for _, d in done[-n:]]
+
+
 def odds_for(sport_key):
     """Geeft (events, credits_over)."""
     if MOCK:
@@ -200,6 +253,14 @@ def main():
         comps.append({"code": code, "name": cname, "played": len(played),
                       "avg_goals": round(mdl["league_goals"], 2)})
 
+        try:
+            table = fd_standings(code)
+        except Exception as e:
+            log("  stand niet beschikbaar:", e)
+            table = {}
+        if not table:
+            table = own_table(ms)
+
         upcoming = [m for m in ms if m["status"] in ("SCHEDULED", "TIMED")
                     and NOW <= parse_date(m["utcDate"]) <= horizon
                     and m["homeTeam"].get("name") and m["awayTeam"].get("name")]
@@ -230,7 +291,8 @@ def main():
                    "home_short": m["homeTeam"].get("shortName") or h,
                    "away_short": m["awayTeam"].get("shortName") or a,
                    "home_games": mdl["games"].get(h, 0), "away_games": mdl["games"].get(a, 0),
-                   "xg": [round(lh, 3), round(la, 3)], "model": p, "market": market}
+                   "xg": [round(lh, 3), round(la, 3)], "model": p, "market": market,
+                   "info": [{**(table.get(t) or {}), "form": form(ms, t)} for t in (h, a)]}
             out_matches.append(rec)
             # geschiedenis: laatste voorspelling voor de aftrap
             history[str(m["id"])] = {k: rec[k] for k in ("comp", "date", "home_short", "away_short", "xg", "model", "market")}

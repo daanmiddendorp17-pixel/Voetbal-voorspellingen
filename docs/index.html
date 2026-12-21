@@ -89,6 +89,13 @@ nav a.on{background:var(--bg);color:var(--ink)}
 table{border-collapse:collapse;width:100%;font-size:15px}
 th,td{padding:6px 8px;border-bottom:1px solid var(--line);text-align:end}
 th:first-child,td:first-child{text-align:start}
+.fm{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 12px;align-items:center;font-size:15px}
+.fm small{color:var(--soft)}
+.dots{display:flex;gap:4px}
+.dots i{width:36px;height:38px;border-radius:6px;display:grid;place-content:center;text-align:center;line-height:1.1;font-style:normal;font-size:12px;font-weight:800;background:var(--line)}
+.dots i small{display:block;font-size:10px;font-weight:600;color:inherit}
+.dots i.W{background:var(--green);color:#fff}.dots i.V{background:var(--pink)}
+.pos{font-weight:400;color:var(--soft);font-size:13px}
 .warn{background:var(--pink);border-radius:8px;padding:8px 12px;font-size:14px}
 </style>
 
@@ -160,6 +167,10 @@ function detail(m){
   <div class="qs">${['O2,5','U2,5','BTTS',`${m.home_short} wint`,'gelijk',`${m.away_short} wint`,`${m.home_short} team O1,5`,'1-1'].map(q=>`<button type="button" data-q="${esc(q)}">${esc(q)}</button>`).join('')}</div>
   <div id="out-${m.id}"></div>
   </div><div>
+  ${m.info?`<h3>Stand en vorm</h3><div class="fm">${[0,1].map(i=>{const t=m.info[i]||{},n=i?m.away_short:m.home_short;
+    return `<div><b>${esc(n)}</b><br><small>${t.pos?`${t.pos}e · ${t.pts} punten · ${t.played} gespeeld`:'geen stand'}</small></div>
+    <div class="dots">${(t.form||[]).map(f=>`<i class="${f.r}" title="${f.ha=='T'?'Thuis':'Uit'} tegen ${esc(f.opp)}: ${f.s}">${f.r}<small>${esc(f.s)}</small></i>`).join('')||'<small>–</small>'}</div>`}).join('')}</div>
+  <p class="hint">Laatste 5 wedstrijden in deze competitie, nieuwste rechts. W = winst, G = gelijk, V = verlies. Onder elke letter staat de uitslag (eigen goals eerst).</p>`:''}
   <h3>Model tegen markt</h3>
   <table><thead><tr><th>Markt</th><th>Model</th><th>Markt</th><th>Verschil</th></tr></thead><tbody>
   ${rows.map(([n,a,b])=>`<tr><td>${n}</td><td>${pc(a)}</td><td>${pc(b)}</td><td>${b==null?'–':(a-b>=0?'+':'')+Math.round((a-b)*100)}</td></tr>`).join('')}
@@ -185,6 +196,7 @@ function simulate(m){
   <p class="hint">De eerste 100 gesimuleerde wedstrijden. Groen = bet komt uit.</p>`;
 }
 
+const posTag=(m,i)=>{const p=m.info?.[i]?.pos;return p?` <span class="pos">${p}e</span>`:''};
 function renderList(){
   if(!P)return;
   const cs=P.competitions;
@@ -206,7 +218,7 @@ function renderList(){
     const open=state.open==m.id;
     html+=`<div class="m"><button class="row" data-id="${m.id}" aria-expanded="${open}">
       <span class="time">${d.toLocaleTimeString('nl-NL',{hour:'2-digit',minute:'2-digit'})}${state.sort!='tijd'?`<small><br>${d.toLocaleDateString('nl-NL',{day:'numeric',month:'short'})}</small>`:''}</span>
-      <span class="teams"><b>${esc(m.home_short)}</b><b>${esc(m.away_short)}</b><small>${esc(cname(m.comp))}</small></span>
+      <span class="teams"><b>${esc(m.home_short)}${posTag(m,0)}</b><b>${esc(m.away_short)}${posTag(m,1)}</b><small>${esc(cname(m.comp))}</small></span>
       ${cell(m,'home')}${cell(m,'draw')}${cell(m,'away')}${cell(m,'over25','x2')}<span class="c x2">${pc(m.model.btts)}<small>·</small></span>
     </button>${open?detail(m):''}</div>`;
   }
