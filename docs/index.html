@@ -107,6 +107,9 @@ th:first-child,td:first-child{text-align:start}
 <h2 id="p-title">Hoe goed zat het model?</h2>
 <p class="hint">Laatste 30 dagen. Per wedstrijd telt de laatste voorspelling vóór de aftrap. "Raak" bij 1X2 = de uitkomst met de hoogste kans kwam uit.</p>
 <div class="kpis" id="kpis"></div>
+<h2 style="font-size:22px;margin-top:8px">De roze vakjes</h2>
+<p class="hint">Alle keren dat het model minstens 5 procentpunt meer kans zag dan de markt (1, X, 2 of O2,5). Hoe vaak kwam het uit, en wie zat er dichter bij: model of markt?</p>
+<div id="pink"></div>
 <div class="scroll"><table class="stack"><thead><tr><th>Wedstrijd</th><th>Uitslag</th><th>Model 1X2</th><th>Raak?</th><th>O2,5</th><th>BTTS</th></tr></thead><tbody id="hist"></tbody></table></div>
 </section>
 
@@ -225,6 +228,15 @@ function renderPerf(){
   const k=(t,v,e)=>`<div><small>${t}</small><strong>${v}</strong><em>${e}</em></div>`;
   $('kpis').innerHTML=n?k('1X2 raak',pc(hit/n),`${hit} van ${n}`+(nm?` · markt ${pc(hm/nm)}`:''))+k('Over/Under 2,5 raak',pc(ou/n),`${ou} van ${n}`)+k('BTTS raak',pc(bt/n),`${bt} van ${n}`)+k('Brier-score 1X2',nl(br/n),'lager is beter · gokken = 0,67')
     :'<p class="hint">Nog geen gespeelde wedstrijden met een voorspelling. Na de eerste speelronde verschijnen hier de cijfers.</p>';
+  // roze vakjes: model >= 5 procentpunt boven de markt
+  let pn=0,ph=0,pm=0,pk=0;
+  for(const h of list){if(!h.market)continue;const o=out(h.result),tot=h.result[0]+h.result[1];
+    for(const key of ['home','draw','away','over25']){const a=h.model[key],b=h.market[key];
+      if(b==null||a-b<0.05)continue;
+      pn++;pm+=a;pk+=b;if(key=='over25'?tot>2:o==key)ph++}}
+  $('pink').innerHTML=pn?`<div class="kpis">${k('Roze vakjes',pn,'gespeelde wedstrijden')+k('Uitgekomen',ph,pc(ph/pn)+' van de keren')+k('Verwacht door model',pm.toFixed(1).replace('.',','),'gemiddeld '+pc(pm/pn))+k('Verwacht door markt',pk.toFixed(1).replace('.',','),'gemiddeld '+pc(pk/pn))}</div>
+    <p class="hint">${pn<50?'Nog te weinig om iets te zeggen. Wacht tot er minstens 50 roze vakjes zijn. ':''}Ligt "Uitgekomen" dichter bij het model dan bij de markt, dan zag het model daar iets wat de markt miste. Ligt het dichter bij de markt, dan had de markt gelijk.</p>`
+    :'<p class="hint">Nog geen gespeelde wedstrijden met een roze vakje en een marktnotering.</p>';
   $('hist').innerHTML=list.map(h=>{const o=out(h.result),p=pick(h.model),tot=h.result[0]+h.result[1];
     return `<tr><td>${esc(h.home_short)} – ${esc(h.away_short)}</td><td>${h.result.join('-')}</td><td>${lab[p]} (${pc(h.model[p])})</td>
     <td class="${p==o?'ok':'no'}">${p==o?'Ja':'Nee'}</td><td class="${(h.model.over25>0.5)==(tot>2)?'ok':'no'}">${pc(h.model.over25)}</td><td class="${(h.model.btts>0.5)==(h.result[0]>0&&h.result[1]>0)?'ok':'no'}">${pc(h.model.btts)}</td></tr>`}).join('');
