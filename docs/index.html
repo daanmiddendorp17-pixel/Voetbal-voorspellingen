@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Voetbalvoorspellingen</title>
+<meta name="claude:search" content="Dashboard met voetbalvoorspellingen voor de komende week in acht Europese competities. Per wedstrijd zie je de kans op thuiswinst, gelijkspel, uitwinst, meer dan 2,5 goals en beide teams scoren volgens een Poisson-model, naast de kans volgens bookmakers. Je opent een wedstrijd om een eigen bet 100 keer te simuleren, en een tabblad houdt bij hoe vaak het model goed zat. Lijkt op RobotBets of een voorspellingsapp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#04140d);--ink:light-dark(#0b0b0b,#eef6f1);--soft:light-dark(#5a5a5a,#a9bdb2);--green:#00a86b;--pink:light-dark(#ffd6e0,#5a2735);--line:light-dark(#e6e6e6,#1d3a2d);--card:light-dark(#f5f5f5,#0a2218)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:800;line-height:1.05;margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding:0 18px}
+button,input,select{font:inherit;font-size:16px;color:inherit}
+:focus-visible{outline:3px solid var(--green);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{background:var(--green);color:#fff;padding:24px 0 0}
+.top h1{font-size:clamp(32px,6vw,52px)}
+.top p{margin:6px 0 0;opacity:.95}
+#mock{display:none;background:#fff;color:#0b0b0b;border-radius:8px;padding:6px 10px;margin-top:10px;font-weight:600;font-size:14px;width:fit-content}
+nav{display:flex;gap:4px;margin-top:18px}
+nav a{color:#fff;text-decoration:none;padding:10px 16px;border-radius:10px 10px 0 0;font-weight:600;min-height:44px}
+nav a.on{background:var(--bg);color:var(--ink)}
+</style>
+<header class="top"><div class="wrap">
+<h1>Voorspellingen</h1>
+<p id="upd">Data laden…</p>
+<div id="mock">Voorbeelddata: dit zijn geen echte wedstrijden.</div>
+<nav><a href="#wedstrijden" id="t-w" class="on">Wedstrijden</a><a href="#prestaties" id="t-p">Prestaties</a></nav>
+</div></header>
+
+<style>
+.bar{display:flex;flex-wrap:wrap;gap:8px;padding:16px 0 6px;align-items:center}
+.chip{min-height:40px;padding:4px 14px;border:1.5px solid var(--ink);border-radius:99px;background:transparent;cursor:pointer;font-size:14px}
+.chip.on{background:var(--ink);color:var(--bg)}
+.bar select{min-height:40px;border:1.5px solid var(--ink);border-radius:10px;background:var(--bg);padding:4px 8px;font-size:14px}
+.day{font-size:20px;margin:22px 0 6px}.day::first-letter{text-transform:uppercase}
+.m{border-top:1px solid var(--line)}
+.row{display:grid;grid-template-columns:52px minmax(0,1.6fr) repeat(5,minmax(0,64px));gap:6px;align-items:center;width:100%;padding:10px 0;background:none;border:0;text-align:start;cursor:pointer}
+.row:hover{background:var(--card)}
+.teams b{display:block;font-weight:600;line-height:1.25}
+.teams small,.time small{color:var(--soft);font-size:13px}
+.time{font-weight:600}
+.c{text-align:center;font-size:15px;font-weight:600;line-height:1.2;border-radius:6px;padding:4px 0}
+.c small{display:block;font-weight:400;font-size:13px;color:var(--soft)}
+.c.v{background:var(--pink)}
+.hd{display:grid;grid-template-columns:52px minmax(0,1.6fr) repeat(5,minmax(0,64px));gap:6px;font-size:13px;color:var(--soft);padding-top:8px}
+.hd span{text-align:center}
+.hint{font-size:14px;color:var(--soft);margin:4px 0 0}
+@media(max-width:620px){.row,.hd{grid-template-columns:44px minmax(0,1fr) repeat(3,minmax(0,52px))}.row .x2,.hd .x2{display:none}}
+#empty{color:var(--soft);padding:30px 0}
+</style>
+<main class="wrap" id="v-w">
+<div class="bar" id="chips"></div>
+<p class="hint">Groot getal = model. Klein getal = markt (bookmakers, marge eruit). Roze = model ziet minstens 5 procentpunt meer kans dan de markt. Klik op een wedstrijd voor de simulator.</p>
+<div id="list"></div>
+<p id="empty" hidden>Geen wedstrijden in deze selectie.</p>
+</main>
+
+<style>
+.det{padding:6px 0 22px}
+.g2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:26px}
+@media(max-width:800px){.g2{grid-template-columns:minmax(0,1fr)}}
+.det h3{font-size:18px;margin:16px 0 8px}
+.bet{display:flex;flex-wrap:wrap;gap:8px}
+.bet input{flex:1 1 220px;min-height:48px;padding:8px 12px;border:2px solid var(--ink);border-radius:10px;background:var(--bg)}
+.bet button,.bet select{min-height:48px;padding:0 16px;border:0;border-radius:10px;background:var(--ink);color:var(--bg);font-weight:800;cursor:pointer}
+.bet select{background:var(--bg);color:var(--ink);border:2px solid var(--ink);font-weight:400}
+.qs{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.qs button{min-height:36px;padding:2px 10px;border:1px solid var(--line);border-radius:99px;background:var(--card);cursor:pointer;font-size:14px}
+.big{display:flex;flex-wrap:wrap;gap:16px;align-items:baseline;margin:12px 0 4px}
+.big b{font-size:clamp(48px,10vw,80px);line-height:1;color:var(--green)}
+.err{color:#c0154a;font-weight:600}
+.cells{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:3px;max-width:420px;margin-top:10px}
+.cells i{aspect-ratio:1;border-radius:4px;background:var(--pink);font-style:normal;font-size:10px;display:grid;place-items:center;color:var(--soft)}
+.cells i.h{background:var(--green);color:#fff}
+.bars div{display:grid;grid-template-columns:70px minmax(0,1fr) 46px;gap:8px;align-items:center;margin:3px 0;font-size:14px}
+.bars em{display:block;height:20px;background:var(--green);border-radius:4px;min-width:2px}
+.bars em.m{background:var(--pink)}
+.bars b{text-align:end;font-weight:600}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{padding:6px 8px;border-bottom:1px solid var(--line);text-align:end}
+th:first-child,td:first-child{text-align:start}
+.warn{background:var(--pink);border-radius:8px;padding:8px 12px;font-size:14px}
+</style>
+
+<style>
+#v-p{padding:20px 18px 40px}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:14px 0 20px}
+@media(max-width:700px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.kpis div{background:var(--card);border-radius:10px;padding:12px}
+.kpis small{display:block;color:var(--soft);font-size:13px}
+.kpis strong{font-size:30px;line-height:1.1}
+.kpis em{font-style:normal;font-size:14px;color:var(--soft);display:block}
+#v-p h2{font-size:28px}
+.ok{color:var(--green);font-weight:800}.no{color:#c0154a;font-weight:800}
+</style>
+<section class="wrap" id="v-p" hidden>
+<h2 id="p-title">Hoe goed zat het model?</h2>
+<p class="hint">Laatste 30 dagen. Per wedstrijd telt de laatste voorspelling vóór de aftrap. "Raak" bij 1X2 = de uitkomst met de hoogste kans kwam uit.</p>
+<div class="kpis" id="kpis"></div>
+<div class="scroll"><table class="stack"><thead><tr><th>Wedstrijd</th><th>Uitslag</th><th>Model 1X2</th><th>Raak?</th><th>O2,5</th><th>BTTS</th></tr></thead><tbody id="hist"></tbody></table></div>
+</section>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pc=x=>x==null?'–':Math.round(x*100)+'%';
+const nl=x=>x.toFixed(2).replace('.',',');
+let P=null,H={},state={comp:'ALL',sort:'tijd',open:null,bet:'O2,5',sims:100};
+try{Object.assign(state,window.claude?.hot?.data?.state||{})}catch(e){}
+window.claude?.hot?.snapshot?.(()=>({state}));
+
+function pois(l){const L=Math.exp(-l);let k=0,p=1;do{k++;p*=Math.random()}while(p>L);return k-1}
+function pmf(l,k){let f=1;for(let i=2;i<=k;i++)f*=i;return Math.exp(-l)*l**k/f}
+
+function parse(t,m){
+  const s=' '+t.toLowerCase().replace(/,/g,'.')+' ';
+  const words=n=>n.toLowerCase().split(/[\s.&'-]+/).filter(w=>w.length>2&&!['fc','afc','cf','club','de','the'].includes(w));
+  let side=null;
+  if(/\bthuis\b|\bhome\b/.test(s))side=0;else if(/\buit\b|\baway\b/.test(s))side=1;
+  else{const hw=words(m.home_short+' '+m.home),aw=words(m.away_short+' '+m.away);
+    const hi=hw.some(w=>s.includes(w)),ai=aw.some(w=>s.includes(w));if(hi&&!ai)side=0;if(ai&&!hi)side=1}
+  const nm=side===null?'':(side?m.away_short:m.home_short);
+  const team=/team|zelf|maakt|scoort/.test(s)&&side!==null;let x;
+  if((x=s.match(/(\d+)\s*[-–:]\s*(\d+)/)))return{d:`Exacte uitslag ${x[1]}-${x[2]}`,f:(h,a)=>h==x[1]&&a==x[2]};
+  if((x=s.match(/(?:^|[^a-z])(o|over|meer dan)\s*(\d+(?:\.\d+)?)/))){const l=+x[2],L=String(l).replace('.',',');
+    return team?{d:`${nm} maakt meer dan ${L} goals`,f:(h,a)=>(side?a:h)>l}:{d:`Meer dan ${L} goals`,f:(h,a)=>h+a>l}}
+  if((x=s.match(/(?:^|[^a-z])(u|under|minder dan)\s*(\d+(?:\.\d+)?)/))){const l=+x[2],L=String(l).replace('.',',');
+    return team?{d:`${nm} maakt minder dan ${L} goals`,f:(h,a)=>(side?a:h)<l}:{d:`Minder dan ${L} goals`,f:(h,a)=>h+a<l}}
+  if(/btts|beide|both|\bgg\b/.test(s)){const no=/nee|\bno\b|niet/.test(s);return{d:no?'Niet allebei scoren':'Beide teams scoren',f:no?(h,a)=>!(h&&a):(h,a)=>h>0&&a>0}}
+  if(/clean|\bnul\b/.test(s)&&side!==null)return{d:`${nm} houdt de nul`,f:(h,a)=>(side?h:a)===0};
+  if(/gelijk|draw|\sx\s/.test(s))return{d:'Gelijkspel',f:(h,a)=>h===a};
+  if(/\s1\s/.test(s))side=0;else if(/\s2\s/.test(s))side=1;
+  if(side!==null){const n2=side?m.away_short:m.home_short;return{d:`${n2} wint`,f:side?(h,a)=>a>h:(h,a)=>h>a}}
+  return null;
+}
+
+function detail(m){
+  const [lh,la]=m.xg,mk=m.market||{},md=m.model;
+  const few=Math.min(m.home_games,m.away_games)<6;
+  const rows=[['Thuiswinst',md.home,mk.home],['Gelijk',md.draw,mk.draw],['Uitwinst',md.away,mk.away],['Meer dan 2,5',md.over25,mk.over25],['Beide scoren',md.btts,null]];
+  return `<div class="det"><div class="g2"><div>
+  <h3>Simuleer een bet</h3>
+  <form class="bet" data-id="${m.id}"><input id="bet-${m.id}" value="${esc(state.bet)}" aria-label="Jouw bet" autocomplete="off">
+  <select id="sims-${m.id}" aria-label="Aantal simulaties">${[100,1000,10000].map(n=>`<option ${n==state.sims?'selected':''}>${n}</option>`).join('')}</select>
+  <button>Simuleer</button></form>
+  <div class="qs">${['O2,5','U2,5','BTTS',`${m.home_short} wint`,'gelijk',`${m.away_short} wint`,`${m.home_short} team O1,5`,'1-1'].map(q=>`<button type="button" data-q="${esc(q)}">${esc(q)}</button>`).join('')}</div>
+  <div id="out-${m.id}"></div>
+  </div><div>
+  <h3>Model tegen markt</h3>
+  <table><thead><tr><th>Markt</th><th>Model</th><th>Markt</th><th>Verschil</th></tr></thead><tbody>
+  ${rows.map(([n,a,b])=>`<tr><td>${n}</td><td>${pc(a)}</td><td>${pc(b)}</td><td>${b==null?'–':(a-b>=0?'+':'')+Math.round((a-b)*100)}</td></tr>`).join('')}
+  </tbody></table>
+  <p class="hint">Verwachte goals: ${nl(lh)} – ${nl(la)}. ${mk.books?`Markt = gemiddelde van ${mk.books} bookmakers.`:'Nog geen marktnotering (komt binnen 48 uur voor de aftrap).'}</p>
+  ${few?`<p class="warn">Weinig data: een van de teams heeft maar ${Math.min(m.home_games,m.away_games)} wedstrijden in het model. Neem de kansen met een korrel zout.</p>`:''}
+  <h3>Meest waarschijnlijke uitslagen</h3>
+  <div class="bars">${md.top_scores.map(([s,q])=>`<div><span>${s}</span><em style="width:${q/md.top_scores[0][1]*100}%"></em><b>${pc(q)}</b></div>`).join('')}</div>
+  </div></div></div>`;
+}
+
+function simulate(m){
+  const t=$('bet-'+m.id).value,n=+$('sims-'+m.id).value,o=$('out-'+m.id);
+  state.bet=t;state.sims=n;
+  const b=parse(t,m);
+  if(!b){o.innerHTML='<p class="err">Deze bet snap ik niet. Probeer O2,5, U1,5, BTTS, "thuis wint", gelijk, 2-1 of "uit team O0,5".</p>';return}
+  const [lh,la]=m.xg;let hits=0;const res=[];
+  for(let i=0;i<n;i++){const x=pois(lh),y=pois(la),k=b.f(x,y);if(k)hits++;if(i<100)res.push([x,y,k])}
+  let ex=0;for(let x=0;x<=12;x++)for(let y=0;y<=12;y++)if(b.f(x,y))ex+=pmf(lh,x)*pmf(la,y);
+  o.innerHTML=`<p class="hint" style="margin-top:12px">${esc(b.d)}</p>
+  <div class="big"><b>${pc(hits/n)}</b><span>${hits.toLocaleString('nl-NL')} van de ${n.toLocaleString('nl-NL')} keer · model: ${pc(ex)} · eerlijke quotering ${ex>0?nl(1/ex):'–'}</span></div>
+  <div class="cells">${res.map(([x,y,k])=>`<i class="${k?'h':''}" title="${x}-${y}">${x}-${y}</i>`).join('')}</div>
+  <p class="hint">De eerste 100 gesimuleerde wedstrijden. Groen = bet komt uit.</p>`;
+}
+
+function renderList(){
+  if(!P)return;
+  const cs=P.competitions;
+  $('chips').innerHTML=[['ALL','Alles'],...cs.map(c=>[c.code,c.name])].map(([c,n])=>`<button class="chip ${state.comp==c?'on':''}" data-c="${c}">${esc(n)}</button>`).join('')+
+   `<select id="sort" aria-label="Sorteren"><option value="tijd">Op tijd</option><option value="waarde">Grootste verschil met markt</option></select>`;
+  $('sort').value=state.sort;
+  let ms=P.matches.filter(m=>state.comp=='ALL'||m.comp==state.comp);
+  const gap=m=>{const k=m.market;if(!k)return -1;return Math.max(...['home','draw','away','over25'].filter(x=>k[x]!=null).map(x=>m.model[x]-k[x]))};
+  if(state.sort=='waarde')ms=[...ms].sort((a,b)=>gap(b)-gap(a));
+  $('empty').hidden=ms.length>0;
+  const cname=c=>(cs.find(x=>x.code==c)||{}).name||c;
+  const cell=(m,k,cls='')=>{const a=m.model[k],b=m.market?.[k];return `<span class="c ${cls} ${b!=null&&a-b>=0.05?'v':''}">${pc(a)}<small>${b!=null?pc(b):'·'}</small></span>`};
+  let html='',last='';
+  for(const m of ms){
+    const d=new Date(m.date);
+    const day=state.sort=='tijd'?d.toLocaleDateString('nl-NL',{weekday:'long',day:'numeric',month:'long'}):'';
+    if(day&&day!==last){html+=`<h2 class="day">${day}</h2><div class="hd"><span></span><span style="text-align:start">Wedstrijd</span><span>1</span><span>X</span><span>2</span><span class="x2">O2,5</span><span class="x2">BTTS</span></div>`;last=day}
+    if(!day&&!last){html+=`<div class="hd"><span></span><span style="text-align:start">Wedstrijd</span><span>1</span><span>X</span><span>2</span><span class="x2">O2,5</span><span class="x2">BTTS</span></div>`;last='x'}
+    const open=state.open==m.id;
+    html+=`<div class="m"><button class="row" data-id="${m.id}" aria-expanded="${open}">
+      <span class="time">${d.toLocaleTimeString('nl-NL',{hour:'2-digit',minute:'2-digit'})}${state.sort!='tijd'?`<small><br>${d.toLocaleDateString('nl-NL',{day:'numeric',month:'short'})}</small>`:''}</span>
+      <span class="teams"><b>${esc(m.home_short)}</b><b>${esc(m.away_short)}</b><small>${esc(cname(m.comp))}</small></span>
+      ${cell(m,'home')}${cell(m,'draw')}${cell(m,'away')}${cell(m,'over25','x2')}<span class="c x2">${pc(m.model.btts)}<small>·</small></span>
+    </button>${open?detail(m):''}</div>`;
+  }
+  $('list').innerHTML=html;
+  if(state.open){const m=P.matches.find(x=>x.id==state.open);if(m&&$('bet-'+m.id))simulate(m)}
+}
+
+function renderPerf(){
+  const now=Date.now(),list=Object.values(H).filter(h=>h.result&&now-new Date(h.date)<30*864e5).sort((a,b)=>new Date(b.date)-new Date(a.date));
+  const pick=p=>{const o={home:p.home,draw:p.draw,away:p.away};return Object.keys(o).reduce((a,b)=>o[a]>=o[b]?a:b)};
+  const out=([h,a])=>h>a?'home':h<a?'away':'draw';
+  const lab={home:'1',draw:'X',away:'2'};
+  let n=0,hit=0,nm=0,hm=0,ou=0,bt=0,br=0;
+  for(const h of list){n++;const o=out(h.result);if(pick(h.model)==o)hit++;
+    if(h.market?.home!=null){nm++;if(pick(h.market)==o)hm++}
+    if((h.model.over25>0.5)==(h.result[0]+h.result[1]>2))ou++;
+    if((h.model.btts>0.5)==(h.result[0]>0&&h.result[1]>0))bt++;
+    br+=['home','draw','away'].reduce((s,k)=>s+((h.model[k]-(k==o?1:0))**2),0)}
+  const k=(t,v,e)=>`<div><small>${t}</small><strong>${v}</strong><em>${e}</em></div>`;
+  $('kpis').innerHTML=n?k('1X2 raak',pc(hit/n),`${hit} van ${n}`+(nm?` · markt ${pc(hm/nm)}`:''))+k('Over/Under 2,5 raak',pc(ou/n),`${ou} van ${n}`)+k('BTTS raak',pc(bt/n),`${bt} van ${n}`)+k('Brier-score 1X2',nl(br/n),'lager is beter · gokken = 0,67')
+    :'<p class="hint">Nog geen gespeelde wedstrijden met een voorspelling. Na de eerste speelronde verschijnen hier de cijfers.</p>';
+  $('hist').innerHTML=list.map(h=>{const o=out(h.result),p=pick(h.model),tot=h.result[0]+h.result[1];
+    return `<tr><td>${esc(h.home_short)} – ${esc(h.away_short)}</td><td>${h.result.join('-')}</td><td>${lab[p]} (${pc(h.model[p])})</td>
+    <td class="${p==o?'ok':'no'}">${p==o?'Ja':'Nee'}</td><td class="${(h.model.over25>0.5)==(tot>2)?'ok':'no'}">${pc(h.model.over25)}</td><td class="${(h.model.btts>0.5)==(h.result[0]>0&&h.result[1]>0)?'ok':'no'}">${pc(h.model.btts)}</td></tr>`}).join('');
+}
+
+function route(){
+  const p=location.hash=='#prestaties';
+  $('v-w').hidden=p;$('v-p').hidden=!p;$('t-w').classList.toggle('on',!p);$('t-p').classList.toggle('on',p);
+  if(p)renderPerf();
+}
+
+$('chips').addEventListener('click',e=>{const c=e.target.dataset?.c;if(c){state.comp=c;renderList()}});
+$('chips').addEventListener('change',e=>{if(e.target.id=='sort'){state.sort=e.target.value;renderList()}});
+$('list').addEventListener('click',e=>{
+  const r=e.target.closest('.row');if(r){state.open=state.open==r.dataset.id?null:r.dataset.id;renderList();return}
+  const q=e.target.closest('[data-q]');if(q){const f=q.closest('.det').querySelector('form');f.querySelector('input').value=q.dataset.q;simulate(P.matches.find(m=>m.id==f.dataset.id))}
+});
+$('list').addEventListener('submit',e=>{e.preventDefault();simulate(P.matches.find(m=>m.id==e.target.dataset.id))});
+addEventListener('hashchange',route);
+
+Promise.all([fetch('data/predictions.json').then(r=>r.json()),fetch('data/history.json').then(r=>r.json()).catch(()=>({}))]).then(([p,h])=>{
+  P=p;H=h;
+  if(!p.updated){$('upd').textContent='Nog geen data. Start de update in GitHub (Actions → Update voorspellingen → Run workflow).';renderList();return}
+  const u=new Date(p.updated);
+  $('upd').textContent=`${p.matches.length} wedstrijden in de komende 7 dagen · bijgewerkt ${u.toLocaleDateString('nl-NL',{weekday:'long',day:'numeric',month:'long'})} om ${u.toLocaleTimeString('nl-NL',{hour:'2-digit',minute:'2-digit'})}`;
+  if(p.mock)$('mock').style.display='block';
+  if(state.open&&!p.matches.some(m=>m.id==state.open))state.open=null;
+  renderList();route();
+}).catch(e=>{$('upd').textContent='Kon de data niet laden: '+e.message});
+}
+</script>
+</body>
+</html>

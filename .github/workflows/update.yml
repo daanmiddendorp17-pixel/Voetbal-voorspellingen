@@ -1,0 +1,36 @@
+name: Update voorspellingen
+
+on:
+  schedule:
+    - cron: "17 5 * * *"   # elke dag om 05:17 UTC (06:17 in de winter, 07:17 in de zomer)
+  workflow_dispatch:        # handmatig starten via de knop "Run workflow"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Data ophalen en voorspellen
+        env:
+          FOOTBALL_DATA_TOKEN: ${{ secrets.FOOTBALL_DATA_TOKEN }}
+          ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
+        run: python scripts/update.py
+      - name: Opslaan
+        run: |
+          git config user.name "voorspel-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add docs/data
+          git diff --cached --quiet || git commit -m "Update voorspellingen $(date -u +%F)"
+          git push
