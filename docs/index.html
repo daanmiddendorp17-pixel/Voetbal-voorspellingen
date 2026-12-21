@@ -96,6 +96,10 @@ th:first-child,td:first-child{text-align:start}
 .dots i small{display:block;font-size:10px;font-weight:600;color:inherit}
 .dots i.W{background:var(--green);color:#fff}.dots i.V{background:var(--pink)}
 .pos{font-weight:400;color:var(--soft);font-size:13px}
+.tabs{display:flex;gap:6px;margin:10px 0 4px}
+.tabs button{min-height:40px;padding:4px 16px;border:1.5px solid var(--ink);border-radius:99px;background:transparent;cursor:pointer;font-size:14px;font-weight:600}
+.tabs button.on{background:var(--ink);color:var(--bg)}
+.hh td:nth-child(3){text-align:center}
 .warn{background:var(--pink);border-radius:8px;padding:8px 12px;font-size:14px}
 </style>
 
@@ -126,7 +130,7 @@ const $=i=>document.getElementById(i);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const pc=x=>x==null?'–':Math.round(x*100)+'%';
 const nl=x=>x.toFixed(2).replace('.',',');
-let P=null,H={},state={comp:'ALL',sort:'tijd',open:null,bet:'O2,5',sims:100};
+let P=null,H={},state={comp:'ALL',sort:'tijd',open:null,bet:'O2,5',sims:100,tab:'analyse'};
 try{Object.assign(state,window.claude?.hot?.data?.state||{})}catch(e){}
 window.claude?.hot?.snapshot?.(()=>({state}));
 
@@ -155,11 +159,26 @@ function parse(t,m){
   return null;
 }
 
+function h2hView(m){
+  const L=m.h2h||[];
+  if(!L.length)return '<p class="hint">Geen onderlinge duels gevonden (of ze komen bij de volgende update binnen).</p>';
+  let w=0,d=0,l=0,g=0,o=0,b=0;
+  for(const e of L){const [x,y]=e.s,homeWasHome=e.hid==m.home_id,hg=homeWasHome?x:y,ag=homeWasHome?y:x;
+    if(hg>ag)w++;else if(hg<ag)l++;else d++;g+=x+y;if(x+y>2)o++;if(x&&y)b++}
+  const n=L.length,k=(t,v,e)=>`<div><small>${t}</small><strong>${v}</strong><em>${e}</em></div>`;
+  return `<div class="kpis" style="margin-top:12px">${k(esc(m.home_short)+' wint',w,'van '+n)+k('Gelijk',d,'van '+n)+k(esc(m.away_short)+' wint',l,'van '+n)+k('Goals per duel',(g/n).toFixed(1).replace('.',','),`O2,5: ${o} van ${n} · BTTS: ${b} van ${n}`)}</div>
+  <div class="scroll"><table class="hh"><thead><tr><th>Datum</th><th style="text-align:start">Thuis</th><th style="text-align:center">Uitslag</th><th style="text-align:start">Uit</th><th>Competitie</th></tr></thead><tbody>
+  ${L.map(e=>{const [x,y]=e.s;return `<tr><td>${new Date(e.date).toLocaleDateString('nl-NL',{day:'numeric',month:'short',year:'numeric'})}</td><td style="text-align:start;${x>y?'font-weight:800':''}">${esc(e.home)}</td><td>${x}-${y}</td><td style="text-align:start;${y>x?'font-weight:800':''}">${esc(e.away)}</td><td>${esc(e.comp)}</td></tr>`}).join('')}
+  </tbody></table></div>
+  <p class="hint">Laatste ${n} onderlinge duels, nieuwste bovenaan. Ter informatie: het model rekent hier niet mee, omdat selecties en trainers tussen twee duels vaak veranderen.</p>`;
+}
 function detail(m){
   const [lh,la]=m.xg,mk=m.market||{},md=m.model;
   const few=Math.min(m.home_games,m.away_games)<6;
   const rows=[['Thuiswinst',md.home,mk.home],['Gelijk',md.draw,mk.draw],['Uitwinst',md.away,mk.away],['Meer dan 2,5',md.over25,mk.over25],['Beide scoren',md.btts,null]];
-  return `<div class="det"><div class="g2"><div>
+  const tabs=`<div class="tabs" role="tablist">${[['analyse','Analyse'],['h2h','H2H']].map(([t,n])=>`<button type="button" role="tab" data-tab="${t}" aria-selected="${state.tab==t}" class="${state.tab==t?'on':''}">${n}</button>`).join('')}</div>`;
+  if(state.tab=='h2h')return `<div class="det">${tabs}${h2hView(m)}</div>`;
+  return `<div class="det">${tabs}<div class="g2"><div>
   <h3>Simuleer een bet</h3>
   <form class="bet" data-id="${m.id}"><input id="bet-${m.id}" value="${esc(state.bet)}" aria-label="Jouw bet" autocomplete="off">
   <select id="sims-${m.id}" aria-label="Aantal simulaties">${[100,1000,10000].map(n=>`<option ${n==state.sims?'selected':''}>${n}</option>`).join('')}</select>
@@ -264,6 +283,7 @@ $('chips').addEventListener('click',e=>{const c=e.target.dataset?.c;if(c){state.
 $('chips').addEventListener('change',e=>{if(e.target.id=='sort'){state.sort=e.target.value;renderList()}});
 $('list').addEventListener('click',e=>{
   const r=e.target.closest('.row');if(r){state.open=state.open==r.dataset.id?null:r.dataset.id;renderList();return}
+  const tb=e.target.closest('[data-tab]');if(tb){state.tab=tb.dataset.tab;renderList();return}
   const q=e.target.closest('[data-q]');if(q){const f=q.closest('.det').querySelector('form');f.querySelector('input').value=q.dataset.q;simulate(P.matches.find(m=>m.id==f.dataset.id))}
 });
 $('list').addEventListener('submit',e=>{e.preventDefault();simulate(P.matches.find(m=>m.id==e.target.dataset.id))});

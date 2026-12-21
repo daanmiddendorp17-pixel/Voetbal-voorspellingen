@@ -69,6 +69,41 @@ def fd_standings(code):
     return out
 
 
+def fd_h2h(match_id):
+    """Laatste onderlinge duels (alle competities) via football-data.org."""
+    if MOCK:
+        return []
+    data, _ = get_json(f"https://api.football-data.org/v4/matches/{match_id}/head2head",
+                       headers={"X-Auth-Token": FD_TOKEN}, params={"limit": config.H2H_LIMIT})
+    time.sleep(config.FD_SLEEP)
+    out = []
+    for m in data.get("matches", []):
+        hg, ag = goals(m)
+        if m.get("status") != "FINISHED" or hg is None:
+            continue
+        out.append({"date": m["utcDate"][:10], "comp": (m.get("competition") or {}).get("name", ""),
+                    "home": m["homeTeam"].get("shortName") or m["homeTeam"]["name"],
+                    "away": m["awayTeam"].get("shortName") or m["awayTeam"]["name"],
+                    "hid": m["homeTeam"].get("id"), "s": [hg, ag]})
+    out.sort(key=lambda x: x["date"], reverse=True)
+    return out
+
+
+def local_h2h(ms, h, a):
+    """Reserve: onderlinge duels uit de wedstrijden die we al hebben."""
+    out = []
+    for m in ms:
+        hg, ag = goals(m)
+        names = {m["homeTeam"]["name"], m["awayTeam"]["name"]}
+        if m["status"] == "FINISHED" and hg is not None and names == {h, a}:
+            out.append({"date": m["utcDate"][:10], "comp": "",
+                        "home": m["homeTeam"].get("shortName") or m["homeTeam"]["name"],
+                        "away": m["awayTeam"].get("shortName") or m["awayTeam"]["name"],
+                        "hid": m["homeTeam"].get("id"), "s": [hg, ag]})
+    out.sort(key=lambda x: x["date"], reverse=True)
+    return out
+
+
 def own_table(ms):
     """Stand zelf uitrekenen uit de uitslagen (reserve als de officiële stand ontbreekt)."""
     t = {}
@@ -211,6 +246,8 @@ def main():
     old_odds = {m["id"]: m.get("market") for m in old_pred.get("matches", []) if m.get("market")}
     history = read_json(OUT / "history.json", {})
     credits_left = old_pred.get("odds_credits_left")
+    h2h_cache = read_json(OUT / "h2h.json", {})
+    h2h_new = 0
     if old_pred.get("updated", "")[:7] != NOW.isoformat()[:7]:
         credits_left = None  # nieuwe maand: credits zijn weer aangevuld
 
@@ -234,10 +271,12 @@ def main():
             if season_start is None and m.get("season", {}).get("startDate"):
                 season_start = m["season"]["startDate"]
         current_teams = {m["homeTeam"]["name"] for m in ms} | {m["awayTeam"]["name"] for m in ms}
+        all_ms = list(ms)
 
         if config.USE_LAST_SEASON and season_start:
             try:
                 last = fd_matches(code, int(season_start[:4]) - 1)
+                all_ms += last
                 for m in last:
                     hg, ag = goals(m)
                     if m["status"] == "FINISHED" and hg is not None:
@@ -285,6 +324,14 @@ def main():
                 market = market_probs(ev) if ev else None
             if not market:
                 market = old_odds.get(m["id"])  # oude noteringen bewaren
+            key = str(m["id"])
+            if key not in h2h_cache and h2h_new < config.H2H_MAX_NEW:
+                try:
+                    h2h_cache[key] = fd_h2h(m["id"]) or local_h2h(all_ms, h, a)
+                    h2h_new += 1
+                except Exception as e:
+                    log("  h2h mislukt:", e)
+                    h2h_cache[key] = local_h2h(all_ms, h, a)
             rec = {"id": m["id"], "comp": code, "date": m["utcDate"],
                    "matchday": m.get("matchday"), "stage": m.get("stage"),
                    "home": h, "away": a,
@@ -292,6 +339,8 @@ def main():
                    "away_short": m["awayTeam"].get("shortName") or a,
                    "home_games": mdl["games"].get(h, 0), "away_games": mdl["games"].get(a, 0),
                    "xg": [round(lh, 3), round(la, 3)], "model": p, "market": market,
+                   "home_id": m["homeTeam"].get("id"),
+                   "h2h": h2h_cache.get(key, []),
                    "info": [{**(table.get(t) or {}), "form": form(ms, t)} for t in (h, a)]}
             out_matches.append(rec)
             # geschiedenis: laatste voorspelling voor de aftrap
@@ -314,6 +363,9 @@ def main():
             "matches": out_matches, "odds_credits_left": credits_left,
             "mock": bool(MOCK)}
     (OUT / "predictions.json").write_text(json.dumps(pred, ensure_ascii=False, indent=1))
+    live = {str(m["id"]) for m in out_matches}
+    h2h_cache = {k: v for k, v in h2h_cache.items() if k in live}
+    (OUT / "h2h.json").write_text(json.dumps(h2h_cache, ensure_ascii=False))
     (OUT / "history.json").write_text(json.dumps(history, ensure_ascii=False, indent=1))
     log(f"Klaar: {len(out_matches)} wedstrijden, {len(history)} in geschiedenis.")
 

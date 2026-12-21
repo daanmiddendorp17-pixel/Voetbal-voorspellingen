@@ -25,3 +25,6 @@ ODDS_HOURS_AHEAD = 48     # alleen noteringen ophalen als er binnen 48 uur een w
 ODDS_RESERVE = 40         # stop met ophalen als er minder dan zoveel credits over zijn
 
 FD_SLEEP = 6.5            # football-data.org gratis: max 10 verzoeken per minuut
+
+H2H_LIMIT = 10            # laatste 10 onderlinge duels
+H2H_MAX_NEW = 40          # max. nieuwe H2H-verzoeken per update (rest volgt de dag erna)
