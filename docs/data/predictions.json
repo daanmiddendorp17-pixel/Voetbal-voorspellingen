@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T06:00+00:00",
+ "updated": "2026-12-24T06:02+00:00",
  "competitions": [
   {
    "code": "PL",
@@ -68,11 +68,11 @@
     1.203
    ],
    "model": {
-    "home": 0.4049,
+    "home": 0.405,
     "draw": 0.265,
     "away": 0.3301,
-    "over25": 0.4728,
-    "btts": 0.5205,
+    "over25": 0.4729,
+    "btts": 0.5206,
     "top_scores": [
      [
       "1-1",
@@ -284,15 +284,15 @@
    "home_games": 22,
    "away_games": 22,
    "xg": [
-    2.384,
+    2.383,
     1.56
    ],
    "model": {
-    "home": 0.5598,
+    "home": 0.5597,
     "draw": 0.1936,
     "away": 0.2467,
-    "over25": 0.7535,
-    "btts": 0.717,
+    "over25": 0.7534,
+    "btts": 0.7169,
     "top_scores": [
      [
       "2-1",
@@ -300,7 +300,7 @@
      ],
      [
       "1-1",
-      0.072
+      0.0721
      ],
      [
       "3-1",
@@ -415,9 +415,9 @@
    "model": {
     "home": 0.351,
     "draw": 0.2608,
-    "away": 0.3882,
+    "away": 0.3881,
     "over25": 0.4937,
-    "btts": 0.5383,
+    "btts": 0.5384,
     "top_scores": [
      [
       "1-1",
@@ -630,8 +630,8 @@
     "home": 0.4594,
     "draw": 0.2736,
     "away": 0.267,
-    "over25": 0.4156,
-    "btts": 0.4643,
+    "over25": 0.4157,
+    "btts": 0.4644,
     "top_scores": [
      [
       "1-0",
@@ -777,19 +777,19 @@
    "home_games": 54,
    "away_games": 54,
    "xg": [
-    0.743,
+    0.744,
     1.423
    ],
    "model": {
-    "home": 0.1954,
-    "draw": 0.2718,
-    "away": 0.5327,
-    "over25": 0.3683,
-    "btts": 0.398,
+    "home": 0.1956,
+    "draw": 0.2719,
+    "away": 0.5325,
+    "over25": 0.3684,
+    "btts": 0.3982,
     "top_scores": [
      [
       "0-1",
-      0.1631
+      0.163
      ],
      [
       "1-1",
@@ -797,11 +797,11 @@
      ],
      [
       "0-2",
-      0.1161
+      0.116
      ],
      [
       "0-0",
-      0.1146
+      0.1145
      ],
      [
       "1-2",
@@ -1026,8 +1026,8 @@
     "home": 0.3827,
     "draw": 0.2822,
     "away": 0.3351,
-    "over25": 0.4078,
-    "btts": 0.4694,
+    "over25": 0.408,
+    "btts": 0.4695,
     "top_scores": [
      [
       "1-1",
@@ -1039,7 +1039,7 @@
      ],
      [
       "0-1",
-      0.1096
+      0.1095
      ],
      [
       "0-0",
@@ -1251,14 +1251,14 @@
    "away_games": 54,
    "xg": [
     1.081,
-    2.232
+    2.23
    ],
    "model": {
-    "home": 0.1724,
-    "draw": 0.1938,
-    "away": 0.6337,
-    "over25": 0.643,
-    "btts": 0.5897,
+    "home": 0.1726,
+    "draw": 0.194,
+    "away": 0.6334,
+    "over25": 0.6428,
+    "btts": 0.5898,
     "top_scores": [
      [
       "1-2",
@@ -1405,14 +1405,14 @@
    "away_games": 68,
    "xg": [
     1.451,
-    0.806
+    0.807
    ],
    "model": {
     "home": 0.5236,
     "draw": 0.2678,
-    "away": 0.2085,
-    "over25": 0.3927,
-    "btts": 0.4238,
+    "away": 0.2086,
+    "over25": 0.3928,
+    "btts": 0.424,
     "top_scores": [
      [
       "1-0",
@@ -1424,7 +1424,7 @@
      ],
      [
       "2-0",
-      0.1102
+      0.1101
      ],
      [
       "0-0",
@@ -1578,9 +1578,9 @@
     1.396
    ],
    "model": {
-    "home": 0.3405,
+    "home": 0.3406,
     "draw": 0.2596,
-    "away": 0.4,
+    "away": 0.3999,
     "over25": 0.4976,
     "btts": 0.5408,
     "top_scores": [
@@ -1792,10 +1792,10 @@
     1.457
    ],
    "model": {
-    "home": 0.5042,
+    "home": 0.5041,
     "draw": 0.216,
     "away": 0.2798,
-    "over25": 0.6724,
+    "over25": 0.6723,
     "btts": 0.6639,
     "top_scores": [
      [
@@ -1804,7 +1804,7 @@
      ],
      [
       "1-1",
-      0.0915
+      0.0916
      ],
      [
       "2-2",
@@ -1947,13 +1947,13 @@
    "home_games": 22,
    "away_games": 68,
    "xg": [
-    1.748,
+    1.747,
     1.056
    ],
    "model": {
-    "home": 0.5358,
+    "home": 0.5357,
     "draw": 0.2359,
-    "away": 0.2283,
+    "away": 0.2284,
     "over25": 0.5314,
     "btts": 0.5386,
     "top_scores": [
@@ -2073,14 +2073,14 @@
    "away_games": 68,
    "xg": [
     1.872,
-    0.874
+    0.875
    ],
    "model": {
-    "home": 0.6087,
+    "home": 0.6086,
     "draw": 0.2208,
-    "away": 0.1705,
+    "away": 0.1706,
     "over25": 0.5178,
-    "btts": 0.4933,
+    "btts": 0.4934,
     "top_scores": [
      [
       "1-0",
@@ -2100,7 +2100,7 @@
      ],
      [
       "3-0",
-      0.0702
+      0.0701
      ]
     ]
    },
@@ -2315,8 +2315,8 @@
     "home": 0.4163,
     "draw": 0.2839,
     "away": 0.2998,
-    "over25": 0.394,
-    "btts": 0.4544,
+    "over25": 0.3941,
+    "btts": 0.4545,
     "top_scores": [
      [
       "1-1",
@@ -2324,7 +2324,7 @@
      ],
      [
       "1-0",
-      0.13
+      0.1299
      ],
      [
       "0-1",
@@ -2332,7 +2332,7 @@
      ],
      [
       "0-0",
-      0.1041
+      0.104
      ],
      [
       "2-1",
@@ -2463,8 +2463,8 @@
     "home": 0.5027,
     "draw": 0.2101,
     "away": 0.2872,
-    "over25": 0.7075,
-    "btts": 0.6929,
+    "over25": 0.7073,
+    "btts": 0.6928,
     "top_scores": [
      [
       "2-1",
@@ -2472,7 +2472,7 @@
      ],
      [
       "1-1",
-      0.0843
+      0.0844
      ],
      [
       "2-2",
@@ -2696,15 +2696,15 @@
     1.467
    ],
    "model": {
-    "home": 0.2235,
+    "home": 0.2236,
     "draw": 0.2653,
-    "away": 0.5112,
-    "over25": 0.414,
-    "btts": 0.4474,
+    "away": 0.5111,
+    "over25": 0.4141,
+    "btts": 0.4475,
     "top_scores": [
      [
       "0-1",
-      0.1416
+      0.1415
      ],
      [
       "1-1",
@@ -2712,7 +2712,7 @@
      ],
      [
       "0-2",
-      0.1039
+      0.1038
      ],
      [
       "0-0",
@@ -2825,7 +2825,7 @@
     "draw": 0.2709,
     "away": 0.3099,
     "over25": 0.4439,
-    "btts": 0.4954,
+    "btts": 0.4955,
     "top_scores": [
      [
       "1-1",
@@ -2837,7 +2837,7 @@
      ],
      [
       "0-1",
-      0.0958
+      0.0957
      ],
      [
       "0-0",
@@ -3046,11 +3046,11 @@
     1.512
    ],
    "model": {
-    "home": 0.258,
-    "draw": 0.2581,
-    "away": 0.4839,
+    "home": 0.2581,
+    "draw": 0.2582,
+    "away": 0.4838,
     "over25": 0.4668,
-    "btts": 0.5011,
+    "btts": 0.5012,
     "top_scores": [
      [
       "1-1",
@@ -3197,8 +3197,8 @@
     "home": 0.4304,
     "draw": 0.2782,
     "away": 0.2914,
-    "over25": 0.4107,
-    "btts": 0.4662,
+    "over25": 0.4108,
+    "btts": 0.4663,
     "top_scores": [
      [
       "1-1",
@@ -3327,7 +3327,7 @@
    "model": {
     "home": 0.3541,
     "draw": 0.2388,
-    "away": 0.4071,
+    "away": 0.407,
     "over25": 0.595,
     "btts": 0.6168,
     "top_scores": [
@@ -3509,13 +3509,13 @@
    "away_games": 54,
    "xg": [
     1.519,
-    2.204
+    2.203
    ],
    "model": {
-    "home": 0.2635,
-    "draw": 0.204,
-    "away": 0.5325,
-    "over25": 0.7184,
+    "home": 0.2638,
+    "draw": 0.2041,
+    "away": 0.5322,
+    "over25": 0.7182,
     "btts": 0.6948,
     "top_scores": [
      [
@@ -3536,7 +3536,7 @@
      ],
      [
       "2-1",
-      0.0614
+      0.0615
      ]
     ]
    },
@@ -3640,12 +3640,12 @@
    "away_games": 54,
    "xg": [
     1.515,
-    1.48
+    1.479
    ],
    "model": {
     "home": 0.3862,
     "draw": 0.2432,
-    "away": 0.3706,
+    "away": 0.3705,
     "over25": 0.5756,
     "btts": 0.6025,
     "top_scores": [
@@ -3849,14 +3849,14 @@
    "away_games": 54,
    "xg": [
     0.998,
-    2.246
+    2.245
    ],
    "model": {
-    "home": 0.1549,
-    "draw": 0.1895,
-    "away": 0.6556,
-    "over25": 0.6291,
-    "btts": 0.5644,
+    "home": 0.1551,
+    "draw": 0.1896,
+    "away": 0.6553,
+    "over25": 0.629,
+    "btts": 0.5645,
     "top_scores": [
      [
       "0-2",
@@ -3868,15 +3868,15 @@
      ],
      [
       "0-1",
-      0.0876
+      0.0877
      ],
      [
       "1-1",
-      0.0874
+      0.0875
      ],
      [
       "0-3",
-      0.0737
+      0.0736
      ]
     ]
    },
@@ -4069,7 +4069,7 @@
    "away_games": 68,
    "xg": [
     1.513,
-    0.953
+    0.954
    ],
    "model": {
     "home": 0.5028,
@@ -4092,7 +4092,7 @@
      ],
      [
       "2-1",
-      0.0926
+      0.0927
      ],
      [
       "0-0",
@@ -4227,19 +4227,19 @@
    "home_games": 16,
    "away_games": 54,
    "xg": [
-    1.097,
-    0.915
+    1.098,
+    0.916
    ],
    "model": {
-    "home": 0.3947,
-    "draw": 0.3056,
+    "home": 0.3948,
+    "draw": 0.3055,
     "away": 0.2997,
-    "over25": 0.3267,
-    "btts": 0.3994,
+    "over25": 0.3269,
+    "btts": 0.3996,
     "top_scores": [
      [
       "1-0",
-      0.1467
+      0.1466
      ],
      [
       "1-1",
@@ -4247,7 +4247,7 @@
      ],
      [
       "0-0",
-      0.1337
+      0.1336
      ],
      [
       "0-1",
@@ -4408,19 +4408,19 @@
    "home_games": 54,
    "away_games": 54,
    "xg": [
-    0.81,
+    0.811,
     1.271
    ],
    "model": {
-    "home": 0.2372,
+    "home": 0.2374,
     "draw": 0.2904,
-    "away": 0.4724,
-    "over25": 0.3453,
-    "btts": 0.3994,
+    "away": 0.4722,
+    "over25": 0.3455,
+    "btts": 0.3996,
     "top_scores": [
      [
       "0-1",
-      0.1586
+      0.1585
      ],
      [
       "1-1",
@@ -4428,7 +4428,7 @@
      ],
      [
       "0-0",
-      0.1248
+      0.1247
      ],
      [
       "1-0",
@@ -4648,11 +4648,11 @@
     0.726
    ],
    "model": {
-    "home": 0.6161,
-    "draw": 0.2316,
+    "home": 0.616,
+    "draw": 0.2317,
     "away": 0.1523,
-    "over25": 0.4465,
-    "btts": 0.4251,
+    "over25": 0.4466,
+    "btts": 0.4253,
     "top_scores": [
      [
       "1-0",
@@ -4884,9 +4884,9 @@
     1.425
    ],
    "model": {
-    "home": 0.308,
+    "home": 0.3081,
     "draw": 0.2619,
-    "away": 0.4301,
+    "away": 0.43,
     "over25": 0.4787,
     "btts": 0.5223,
     "top_scores": [
@@ -4908,7 +4908,7 @@
      ],
      [
       "0-2",
-      0.0763
+      0.0762
      ]
     ]
    },
@@ -5319,15 +5319,15 @@
    "home_games": 68,
    "away_games": 22,
    "xg": [
-    0.964,
-    1.706
+    0.965,
+    1.705
    ],
    "model": {
-    "home": 0.2125,
+    "home": 0.2126,
     "draw": 0.2395,
-    "away": 0.548,
+    "away": 0.5478,
     "over25": 0.499,
-    "btts": 0.5064,
+    "btts": 0.5065,
     "top_scores": [
      [
       "0-1",
@@ -5493,7 +5493,7 @@
     0.933
    ],
    "model": {
-    "home": 0.6185,
+    "home": 0.6184,
     "draw": 0.2113,
     "away": 0.1703,
     "over25": 0.558,
@@ -5505,7 +5505,7 @@
      ],
      [
       "2-0",
-      0.1065
+      0.1064
      ],
      [
       "1-1",
@@ -5652,10 +5652,10 @@
     1.273
    ],
    "model": {
-    "home": 0.5054,
+    "home": 0.5053,
     "draw": 0.2286,
-    "away": 0.266,
-    "over25": 0.6001,
+    "away": 0.2661,
+    "over25": 0.6,
     "btts": 0.6048,
     "top_scores": [
      [
@@ -5785,14 +5785,14 @@
    "home_games": 71,
    "away_games": 22,
    "xg": [
-    2.331,
+    2.33,
     1.092
    ],
    "model": {
-    "home": 0.6501,
+    "home": 0.6499,
     "draw": 0.1861,
-    "away": 0.1638,
-    "over25": 0.6646,
+    "away": 0.1639,
+    "over25": 0.6644,
     "btts": 0.5998,
     "top_scores": [
      [
@@ -5805,11 +5805,11 @@
      ],
      [
       "1-1",
-      0.083
+      0.0831
      ],
      [
       "1-0",
-      0.076
+      0.0761
      ],
      [
       "3-1",
@@ -5922,15 +5922,15 @@
    "home_games": 68,
    "away_games": 68,
    "xg": [
-    0.998,
+    0.999,
     1.436
    ],
    "model": {
-    "home": 0.2623,
+    "home": 0.2624,
     "draw": 0.2663,
-    "away": 0.4714,
-    "over25": 0.4391,
-    "btts": 0.4812,
+    "away": 0.4713,
+    "over25": 0.4392,
+    "btts": 0.4813,
     "top_scores": [
      [
       "0-1",
@@ -5942,7 +5942,7 @@
      ],
      [
       "0-2",
-      0.0904
+      0.0903
      ],
      [
       "1-2",
@@ -6159,18 +6159,18 @@
    "away_games": 68,
    "xg": [
     1.243,
-    0.994
+    0.995
    ],
    "model": {
     "home": 0.4192,
     "draw": 0.2855,
     "away": 0.2953,
-    "over25": 0.3873,
-    "btts": 0.4483,
+    "over25": 0.3874,
+    "btts": 0.4484,
     "top_scores": [
      [
       "1-0",
-      0.1327
+      0.1326
      ],
      [
       "1-1",
@@ -6339,15 +6339,15 @@
    "home_games": 68,
    "away_games": 22,
    "xg": [
-    2.201,
+    2.2,
     1.459
    ],
    "model": {
-    "home": 0.5443,
-    "draw": 0.2038,
+    "home": 0.5442,
+    "draw": 0.2039,
     "away": 0.2519,
-    "over25": 0.7077,
-    "btts": 0.6826,
+    "over25": 0.7076,
+    "btts": 0.6825,
     "top_scores": [
      [
       "2-1",
@@ -6355,7 +6355,7 @@
      ],
      [
       "1-1",
-      0.0826
+      0.0827
      ],
      [
       "3-1",
@@ -6363,7 +6363,7 @@
      ],
      [
       "2-2",
-      0.0664
+      0.0663
      ],
      [
       "2-0",
@@ -6564,15 +6564,15 @@
    "home_games": 54,
    "away_games": 54,
    "xg": [
-    1.184,
+    1.185,
     1.748
    ],
    "model": {
-    "home": 0.2585,
+    "home": 0.2587,
     "draw": 0.2356,
-    "away": 0.5059,
+    "away": 0.5057,
     "over25": 0.5615,
-    "btts": 0.5732,
+    "btts": 0.5733,
     "top_scores": [
      [
       "1-1",
@@ -6804,15 +6804,15 @@
     1.405
    ],
    "model": {
-    "home": 0.4576,
+    "home": 0.4577,
     "draw": 0.2325,
     "away": 0.3098,
-    "over25": 0.6106,
-    "btts": 0.6235,
+    "over25": 0.6105,
+    "btts": 0.6234,
     "top_scores": [
      [
       "1-1",
-      0.1048
+      0.1049
      ],
      [
       "2-1",
@@ -6996,6 +6996,1361 @@
        "s": "2-0",
        "opp": "Birmingham",
        "ha": "U"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 560712,
+   "comp": "PL",
+   "date": "2026-12-30T19:30:00Z",
+   "matchday": 18,
+   "stage": "REGULAR_SEASON",
+   "home": "Fulham FC",
+   "away": "Arsenal FC",
+   "home_short": "Fulham",
+   "away_short": "Arsenal",
+   "home_games": 54,
+   "away_games": 54,
+   "xg": [
+    0.781,
+    1.562
+   ],
+   "model": {
+    "home": 0.1866,
+    "draw": 0.2542,
+    "away": 0.5592,
+    "over25": 0.4152,
+    "btts": 0.4282,
+    "top_scores": [
+     [
+      "0-1",
+      0.1501
+     ],
+     [
+      "0-2",
+      0.1172
+     ],
+     [
+      "1-1",
+      0.1171
+     ],
+     [
+      "0-0",
+      0.0961
+     ],
+     [
+      "1-2",
+      0.0915
+     ]
+    ]
+   },
+   "market": null,
+   "home_id": 63,
+   "h2h": [
+    {
+     "date": "2026-05-02",
+     "comp": "Premier League",
+     "home": "Arsenal",
+     "away": "Fulham",
+     "hid": 57,
+     "s": [
+      3,
+      0
+     ]
+    },
+    {
+     "date": "2025-10-18",
+     "comp": "Premier League",
+     "home": "Fulham",
+     "away": "Arsenal",
+     "hid": 63,
+     "s": [
+      0,
+      1
+     ]
+    },
+    {
+     "date": "2025-04-01",
+     "comp": "Premier League",
+     "home": "Arsenal",
+     "away": "Fulham",
+     "hid": 57,
+     "s": [
+      2,
+      1
+     ]
+    },
+    {
+     "date": "2024-12-08",
+     "comp": "Premier League",
+     "home": "Fulham",
+     "away": "Arsenal",
+     "hid": 63,
+     "s": [
+      1,
+      1
+     ]
+    },
+    {
+     "date": "2023-12-31",
+     "comp": "Premier League",
+     "home": "Fulham",
+     "away": "Arsenal",
+     "hid": 63,
+     "s": [
+      2,
+      1
+     ]
+    },
+    {
+     "date": "2023-08-26",
+     "comp": "Premier League",
+     "home": "Arsenal",
+     "away": "Fulham",
+     "hid": 57,
+     "s": [
+      2,
+      2
+     ]
+    },
+    {
+     "date": "2023-03-12",
+     "comp": "Premier League",
+     "home": "Fulham",
+     "away": "Arsenal",
+     "hid": 63,
+     "s": [
+      0,
+      3
+     ]
+    },
+    {
+     "date": "2022-08-27",
+     "comp": "Premier League",
+     "home": "Arsenal",
+     "away": "Fulham",
+     "hid": 57,
+     "s": [
+      2,
+      1
+     ]
+    },
+    {
+     "date": "2021-04-18",
+     "comp": "Premier League",
+     "home": "Arsenal",
+     "away": "Fulham",
+     "hid": 57,
+     "s": [
+      1,
+      1
+     ]
+    },
+    {
+     "date": "2020-09-12",
+     "comp": "Premier League",
+     "home": "Fulham",
+     "away": "Arsenal",
+     "hid": 63,
+     "s": [
+      0,
+      3
+     ]
+    }
+   ],
+   "info": [
+    {
+     "pos": 17,
+     "pts": 13,
+     "played": 16,
+     "form": [
+      {
+       "r": "V",
+       "s": "1-2",
+       "opp": "Bournemouth",
+       "ha": "T"
+      },
+      {
+       "r": "G",
+       "s": "1-1",
+       "opp": "Tottenham",
+       "ha": "U"
+      },
+      {
+       "r": "G",
+       "s": "2-2",
+       "opp": "Everton",
+       "ha": "U"
+      },
+      {
+       "r": "V",
+       "s": "0-2",
+       "opp": "Brentford",
+       "ha": "T"
+      },
+      {
+       "r": "V",
+       "s": "0-3",
+       "opp": "Leeds United",
+       "ha": "U"
+      }
+     ]
+    },
+    {
+     "pos": 1,
+     "pts": 37,
+     "played": 16,
+     "form": [
+      {
+       "r": "G",
+       "s": "2-2",
+       "opp": "Man City",
+       "ha": "T"
+      },
+      {
+       "r": "G",
+       "s": "1-1",
+       "opp": "Brentford",
+       "ha": "U"
+      },
+      {
+       "r": "G",
+       "s": "1-1",
+       "opp": "Tottenham",
+       "ha": "U"
+      },
+      {
+       "r": "W",
+       "s": "4-1",
+       "opp": "Bournemouth",
+       "ha": "T"
+      },
+      {
+       "r": "W",
+       "s": "3-2",
+       "opp": "Man United",
+       "ha": "T"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 560713,
+   "comp": "PL",
+   "date": "2026-12-30T19:30:00Z",
+   "matchday": 18,
+   "stage": "REGULAR_SEASON",
+   "home": "Coventry City FC",
+   "away": "Brentford FC",
+   "home_short": "Coventry City",
+   "away_short": "Brentford",
+   "home_games": 16,
+   "away_games": 54,
+   "xg": [
+    1.1,
+    2.222
+   ],
+   "model": {
+    "home": 0.1771,
+    "draw": 0.1952,
+    "away": 0.6276,
+    "over25": 0.645,
+    "btts": 0.5948,
+    "top_scores": [
+     [
+      "1-2",
+      0.098
+     ],
+     [
+      "0-2",
+      0.0891
+     ],
+     [
+      "1-1",
+      0.0882
+     ],
+     [
+      "0-1",
+      0.0802
+     ],
+     [
+      "1-3",
+      0.0726
+     ]
+    ]
+   },
+   "market": null,
+   "home_id": 1076,
+   "h2h": [
+    {
+     "date": "2021-02-20",
+     "comp": "Championship",
+     "home": "Coventry City",
+     "away": "Brentford",
+     "hid": 1076,
+     "s": [
+      2,
+      0
+     ]
+    },
+    {
+     "date": "2020-10-17",
+     "comp": "Championship",
+     "home": "Brentford",
+     "away": "Coventry City",
+     "hid": 402,
+     "s": [
+      2,
+      0
+     ]
+    }
+   ],
+   "info": [
+    {
+     "pos": 15,
+     "pts": 16,
+     "played": 16,
+     "form": [
+      {
+       "r": "V",
+       "s": "0-3",
+       "opp": "Leeds United",
+       "ha": "U"
+      },
+      {
+       "r": "W",
+       "s": "2-0",
+       "opp": "Ipswich Town",
+       "ha": "T"
+      },
+      {
+       "r": "V",
+       "s": "1-3",
+       "opp": "Man United",
+       "ha": "U"
+      },
+      {
+       "r": "V",
+       "s": "0-6",
+       "opp": "Aston Villa",
+       "ha": "T"
+      },
+      {
+       "r": "G",
+       "s": "1-1",
+       "opp": "Bournemouth",
+       "ha": "U"
+      }
+     ]
+    },
+    {
+     "pos": 6,
+     "pts": 25,
+     "played": 16,
+     "form": [
+      {
+       "r": "W",
+       "s": "4-0",
+       "opp": "Man United",
+       "ha": "U"
+      },
+      {
+       "r": "G",
+       "s": "1-1",
+       "opp": "Arsenal",
+       "ha": "T"
+      },
+      {
+       "r": "G",
+       "s": "1-1",
+       "opp": "Man City",
+       "ha": "T"
+      },
+      {
+       "r": "W",
+       "s": "2-0",
+       "opp": "Fulham",
+       "ha": "U"
+      },
+      {
+       "r": "V",
+       "s": "1-4",
+       "opp": "Newcastle",
+       "ha": "T"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 560715,
+   "comp": "PL",
+   "date": "2026-12-30T19:30:00Z",
+   "matchday": 18,
+   "stage": "REGULAR_SEASON",
+   "home": "Newcastle United FC",
+   "away": "Nottingham Forest FC",
+   "home_short": "Newcastle",
+   "away_short": "Nottingham",
+   "home_games": 54,
+   "away_games": 54,
+   "xg": [
+    1.546,
+    1.093
+   ],
+   "model": {
+    "home": 0.4776,
+    "draw": 0.2538,
+    "away": 0.2686,
+    "over25": 0.4913,
+    "btts": 0.5231,
+    "top_scores": [
+     [
+      "1-1",
+      0.1207
+     ],
+     [
+      "1-0",
+      0.1104
+     ],
+     [
+      "2-1",
+      0.0933
+     ],
+     [
+      "2-0",
+      0.0854
+     ],
+     [
+      "0-1",
+      0.0781
+     ]
+    ]
+   },
+   "market": null,
+   "home_id": 67,
+   "h2h": [
+    {
+     "date": "2026-05-10",
+     "comp": "Premier League",
+     "home": "Nottingham",
+     "away": "Newcastle",
+     "hid": 351,
+     "s": [
+      1,
+      1
+     ]
+    },
+    {
+     "date": "2025-10-05",
+     "comp": "Premier League",
+     "home": "Newcastle",
+     "away": "Nottingham",
+     "hid": 67,
+     "s": [
+      2,
+      0
+     ]
+    },
+    {
+     "date": "2025-02-23",
+     "comp": "Premier League",
+     "home": "Newcastle",
+     "away": "Nottingham",
+     "hid": 67,
+     "s": [
+      4,
+      3
+     ]
+    },
+    {
+     "date": "2024-11-10",
+     "comp": "Premier League",
+     "home": "Nottingham",
+     "away": "Newcastle",
+     "hid": 351,
+     "s": [
+      1,
+      3
+     ]
+    },
+    {
+     "date": "2024-02-10",
+     "comp": "Premier League",
+     "home": "Nottingham",
+     "away": "Newcastle",
+     "hid": 351,
+     "s": [
+      2,
+      3
+     ]
+    },
+    {
+     "date": "2023-12-26",
+     "comp": "Premier League",
+     "home": "Newcastle",
+     "away": "Nottingham",
+     "hid": 67,
+     "s": [
+      1,
+      3
+     ]
+    },
+    {
+     "date": "2023-03-17",
+     "comp": "Premier League",
+     "home": "Nottingham",
+     "away": "Newcastle",
+     "hid": 351,
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "date": "2022-08-06",
+     "comp": "Premier League",
+     "home": "Newcastle",
+     "away": "Nottingham",
+     "hid": 67,
+     "s": [
+      2,
+      0
+     ]
+    }
+   ],
+   "info": [
+    {
+     "pos": 8,
+     "pts": 25,
+     "played": 16,
+     "form": [
+      {
+       "r": "W",
+       "s": "1-0",
+       "opp": "Brighton Hove",
+       "ha": "U"
+      },
+      {
+       "r": "W",
+       "s": "2-1",
+       "opp": "Man United",
+       "ha": "T"
+      },
+      {
+       "r": "V",
+       "s": "0-1",
+       "opp": "Sunderland",
+       "ha": "T"
+      },
+      {
+       "r": "W",
+       "s": "3-0",
+       "opp": "Ipswich Town",
+       "ha": "U"
+      },
+      {
+       "r": "W",
+       "s": "4-1",
+       "opp": "Brentford",
+       "ha": "U"
+      }
+     ]
+    },
+    {
+     "pos": 13,
+     "pts": 18,
+     "played": 16,
+     "form": [
+      {
+       "r": "W",
+       "s": "3-2",
+       "opp": "Chelsea",
+       "ha": "T"
+      },
+      {
+       "r": "G",
+       "s": "1-1",
+       "opp": "Hull City",
+       "ha": "U"
+      },
+      {
+       "r": "G",
+       "s": "0-0",
+       "opp": "Brighton Hove",
+       "ha": "T"
+      },
+      {
+       "r": "G",
+       "s": "2-2",
+       "opp": "Sunderland",
+       "ha": "U"
+      },
+      {
+       "r": "W",
+       "s": "2-1",
+       "opp": "Everton",
+       "ha": "T"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 560717,
+   "comp": "PL",
+   "date": "2026-12-30T19:30:00Z",
+   "matchday": 18,
+   "stage": "REGULAR_SEASON",
+   "home": "Manchester United FC",
+   "away": "Sunderland AFC",
+   "home_short": "Man United",
+   "away_short": "Sunderland",
+   "home_games": 54,
+   "away_games": 54,
+   "xg": [
+    1.678,
+    1.209
+   ],
+   "model": {
+    "home": 0.4834,
+    "draw": 0.2409,
+    "away": 0.2756,
+    "over25": 0.5509,
+    "btts": 0.5705,
+    "top_scores": [
+     [
+      "1-1",
+      0.1131
+     ],
+     [
+      "2-1",
+      0.0949
+     ],
+     [
+      "1-0",
+      0.0936
+     ],
+     [
+      "2-0",
+      0.0785
+     ],
+     [
+      "1-2",
+      0.0684
+     ]
+    ]
+   },
+   "market": null,
+   "home_id": 66,
+   "h2h": [
+    {
+     "date": "2026-05-09",
+     "comp": "Premier League",
+     "home": "Sunderland",
+     "away": "Man United",
+     "hid": 71,
+     "s": [
+      0,
+      0
+     ]
+    },
+    {
+     "date": "2025-10-04",
+     "comp": "Premier League",
+     "home": "Man United",
+     "away": "Sunderland",
+     "hid": 66,
+     "s": [
+      2,
+      0
+     ]
+    }
+   ],
+   "info": [
+    {
+     "pos": 20,
+     "pts": 11,
+     "played": 16,
+     "form": [
+      {
+       "r": "V",
+       "s": "0-4",
+       "opp": "Brentford",
+       "ha": "T"
+      },
+      {
+       "r": "V",
+       "s": "1-2",
+       "opp": "Newcastle",
+       "ha": "U"
+      },
+      {
+       "r": "W",
+       "s": "3-1",
+       "opp": "Coventry City",
+       "ha": "T"
+      },
+      {
+       "r": "V",
+       "s": "1-2",
+       "opp": "Crystal Palace",
+       "ha": "U"
+      },
+      {
+       "r": "V",
+       "s": "2-3",
+       "opp": "Arsenal",
+       "ha": "U"
+      }
+     ]
+    },
+    {
+     "pos": 16,
+     "pts": 14,
+     "played": 16,
+     "form": [
+      {
+       "r": "V",
+       "s": "0-2",
+       "opp": "Tottenham",
+       "ha": "T"
+      },
+      {
+       "r": "V",
+       "s": "1-2",
+       "opp": "Liverpool",
+       "ha": "U"
+      },
+      {
+       "r": "W",
+       "s": "1-0",
+       "opp": "Newcastle",
+       "ha": "U"
+      },
+      {
+       "r": "G",
+       "s": "2-2",
+       "opp": "Nottingham",
+       "ha": "T"
+      },
+      {
+       "r": "G",
+       "s": "2-2",
+       "opp": "Crystal Palace",
+       "ha": "T"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 560721,
+   "comp": "PL",
+   "date": "2026-12-30T19:30:00Z",
+   "matchday": 18,
+   "stage": "REGULAR_SEASON",
+   "home": "Crystal Palace FC",
+   "away": "AFC Bournemouth",
+   "home_short": "Crystal Palace",
+   "away_short": "Bournemouth",
+   "home_games": 54,
+   "away_games": 54,
+   "xg": [
+    1.415,
+    1.785
+   ],
+   "model": {
+    "home": 0.3062,
+    "draw": 0.2302,
+    "away": 0.4637,
+    "over25": 0.62,
+    "btts": 0.6299,
+    "top_scores": [
+     [
+      "1-1",
+      0.103
+     ],
+     [
+      "1-2",
+      0.0919
+     ],
+     [
+      "2-1",
+      0.0728
+     ],
+     [
+      "0-1",
+      0.0728
+     ],
+     [
+      "2-2",
+      0.065
+     ]
+    ]
+   },
+   "market": null,
+   "home_id": 354,
+   "h2h": [
+    {
+     "date": "2026-05-03",
+     "comp": "Premier League",
+     "home": "Bournemouth",
+     "away": "Crystal Palace",
+     "hid": 1044,
+     "s": [
+      3,
+      0
+     ]
+    },
+    {
+     "date": "2025-10-18",
+     "comp": "Premier League",
+     "home": "Crystal Palace",
+     "away": "Bournemouth",
+     "hid": 354,
+     "s": [
+      3,
+      3
+     ]
+    },
+    {
+     "date": "2025-04-19",
+     "comp": "Premier League",
+     "home": "Crystal Palace",
+     "away": "Bournemouth",
+     "hid": 354,
+     "s": [
+      0,
+      0
+     ]
+    },
+    {
+     "date": "2024-12-26",
+     "comp": "Premier League",
+     "home": "Bournemouth",
+     "away": "Crystal Palace",
+     "hid": 1044,
+     "s": [
+      0,
+      0
+     ]
+    },
+    {
+     "date": "2024-04-02",
+     "comp": "Premier League",
+     "home": "Bournemouth",
+     "away": "Crystal Palace",
+     "hid": 1044,
+     "s": [
+      1,
+      0
+     ]
+    },
+    {
+     "date": "2023-12-06",
+     "comp": "Premier League",
+     "home": "Crystal Palace",
+     "away": "Bournemouth",
+     "hid": 354,
+     "s": [
+      0,
+      2
+     ]
+    },
+    {
+     "date": "2023-05-13",
+     "comp": "Premier League",
+     "home": "Crystal Palace",
+     "away": "Bournemouth",
+     "hid": 354,
+     "s": [
+      2,
+      0
+     ]
+    },
+    {
+     "date": "2022-12-31",
+     "comp": "Premier League",
+     "home": "Bournemouth",
+     "away": "Crystal Palace",
+     "hid": 1044,
+     "s": [
+      0,
+      2
+     ]
+    },
+    {
+     "date": "2020-06-20",
+     "comp": "Premier League",
+     "home": "Bournemouth",
+     "away": "Crystal Palace",
+     "hid": 1044,
+     "s": [
+      0,
+      2
+     ]
+    }
+   ],
+   "info": [
+    {
+     "pos": 18,
+     "pts": 12,
+     "played": 16,
+     "form": [
+      {
+       "r": "V",
+       "s": "2-3",
+       "opp": "Hull City",
+       "ha": "T"
+      },
+      {
+       "r": "V",
+       "s": "1-2",
+       "opp": "Chelsea",
+       "ha": "U"
+      },
+      {
+       "r": "G",
+       "s": "3-3",
+       "opp": "Aston Villa",
+       "ha": "U"
+      },
+      {
+       "r": "W",
+       "s": "2-1",
+       "opp": "Man United",
+       "ha": "T"
+      },
+      {
+       "r": "G",
+       "s": "2-2",
+       "opp": "Sunderland",
+       "ha": "U"
+      }
+     ]
+    },
+    {
+     "pos": 11,
+     "pts": 23,
+     "played": 16,
+     "form": [
+      {
+       "r": "W",
+       "s": "2-1",
+       "opp": "Fulham",
+       "ha": "U"
+      },
+      {
+       "r": "G",
+       "s": "0-0",
+       "opp": "Brighton Hove",
+       "ha": "T"
+      },
+      {
+       "r": "V",
+       "s": "0-2",
+       "opp": "Hull City",
+       "ha": "T"
+      },
+      {
+       "r": "V",
+       "s": "1-4",
+       "opp": "Arsenal",
+       "ha": "U"
+      },
+      {
+       "r": "G",
+       "s": "1-1",
+       "opp": "Coventry City",
+       "ha": "T"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 560714,
+   "comp": "PL",
+   "date": "2026-12-30T20:15:00Z",
+   "matchday": 18,
+   "stage": "REGULAR_SEASON",
+   "home": "Aston Villa FC",
+   "away": "Liverpool FC",
+   "home_short": "Aston Villa",
+   "away_short": "Liverpool",
+   "home_games": 54,
+   "away_games": 54,
+   "xg": [
+    1.619,
+    1.342
+   ],
+   "model": {
+    "home": 0.44,
+    "draw": 0.2422,
+    "away": 0.3177,
+    "over25": 0.5681,
+    "btts": 0.5924,
+    "top_scores": [
+     [
+      "1-1",
+      0.1125
+     ],
+     [
+      "2-1",
+      0.0911
+     ],
+     [
+      "1-0",
+      0.0838
+     ],
+     [
+      "1-2",
+      0.0755
+     ],
+     [
+      "0-1",
+      0.0694
+     ]
+    ]
+   },
+   "market": null,
+   "home_id": 58,
+   "h2h": [
+    {
+     "date": "2026-05-15",
+     "comp": "Premier League",
+     "home": "Aston Villa",
+     "away": "Liverpool",
+     "hid": 58,
+     "s": [
+      4,
+      2
+     ]
+    },
+    {
+     "date": "2025-11-01",
+     "comp": "Premier League",
+     "home": "Liverpool",
+     "away": "Aston Villa",
+     "hid": 64,
+     "s": [
+      2,
+      0
+     ]
+    },
+    {
+     "date": "2025-02-19",
+     "comp": "Premier League",
+     "home": "Aston Villa",
+     "away": "Liverpool",
+     "hid": 58,
+     "s": [
+      2,
+      2
+     ]
+    },
+    {
+     "date": "2024-11-09",
+     "comp": "Premier League",
+     "home": "Liverpool",
+     "away": "Aston Villa",
+     "hid": 64,
+     "s": [
+      2,
+      0
+     ]
+    },
+    {
+     "date": "2024-05-13",
+     "comp": "Premier League",
+     "home": "Aston Villa",
+     "away": "Liverpool",
+     "hid": 58,
+     "s": [
+      3,
+      3
+     ]
+    },
+    {
+     "date": "2023-09-03",
+     "comp": "Premier League",
+     "home": "Liverpool",
+     "away": "Aston Villa",
+     "hid": 64,
+     "s": [
+      3,
+      0
+     ]
+    },
+    {
+     "date": "2023-05-20",
+     "comp": "Premier League",
+     "home": "Liverpool",
+     "away": "Aston Villa",
+     "hid": 64,
+     "s": [
+      1,
+      1
+     ]
+    },
+    {
+     "date": "2022-12-26",
+     "comp": "Premier League",
+     "home": "Aston Villa",
+     "away": "Liverpool",
+     "hid": 58,
+     "s": [
+      1,
+      3
+     ]
+    },
+    {
+     "date": "2022-05-10",
+     "comp": "Premier League",
+     "home": "Aston Villa",
+     "away": "Liverpool",
+     "hid": 58,
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "date": "2021-12-11",
+     "comp": "Premier League",
+     "home": "Liverpool",
+     "away": "Aston Villa",
+     "hid": 64,
+     "s": [
+      1,
+      0
+     ]
+    }
+   ],
+   "info": [
+    {
+     "pos": 7,
+     "pts": 25,
+     "played": 16,
+     "form": [
+      {
+       "r": "G",
+       "s": "2-2",
+       "opp": "Ipswich Town",
+       "ha": "U"
+      },
+      {
+       "r": "W",
+       "s": "2-1",
+       "opp": "Everton",
+       "ha": "T"
+      },
+      {
+       "r": "G",
+       "s": "3-3",
+       "opp": "Crystal Palace",
+       "ha": "T"
+      },
+      {
+       "r": "W",
+       "s": "6-0",
+       "opp": "Coventry City",
+       "ha": "U"
+      },
+      {
+       "r": "W",
+       "s": "2-0",
+       "opp": "Chelsea",
+       "ha": "U"
+      }
+     ]
+    },
+    {
+     "pos": 4,
+     "pts": 29,
+     "played": 16,
+     "form": [
+      {
+       "r": "G",
+       "s": "1-1",
+       "opp": "Everton",
+       "ha": "U"
+      },
+      {
+       "r": "W",
+       "s": "2-1",
+       "opp": "Sunderland",
+       "ha": "T"
+      },
+      {
+       "r": "V",
+       "s": "0-3",
+       "opp": "Chelsea",
+       "ha": "U"
+      },
+      {
+       "r": "G",
+       "s": "0-0",
+       "opp": "Leeds United",
+       "ha": "T"
+      },
+      {
+       "r": "W",
+       "s": "2-1",
+       "opp": "Tottenham",
+       "ha": "T"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 560718,
+   "comp": "PL",
+   "date": "2026-12-30T20:15:00Z",
+   "matchday": 18,
+   "stage": "REGULAR_SEASON",
+   "home": "Ipswich Town FC",
+   "away": "Chelsea FC",
+   "home_short": "Ipswich Town",
+   "away_short": "Chelsea",
+   "home_games": 16,
+   "away_games": 54,
+   "xg": [
+    1.493,
+    2.211
+   ],
+   "model": {
+    "home": 0.2574,
+    "draw": 0.2034,
+    "away": 0.5391,
+    "over25": 0.7152,
+    "btts": 0.6904,
+    "top_scores": [
+     [
+      "1-2",
+      0.0899
+     ],
+     [
+      "1-1",
+      0.0813
+     ],
+     [
+      "2-2",
+      0.0671
+     ],
+     [
+      "1-3",
+      0.0662
+     ],
+     [
+      "2-1",
+      0.0607
+     ]
+    ]
+   },
+   "market": null,
+   "home_id": 349,
+   "h2h": [
+    {
+     "date": "2025-04-13",
+     "comp": "Premier League",
+     "home": "Chelsea",
+     "away": "Ipswich Town",
+     "hid": 61,
+     "s": [
+      2,
+      2
+     ]
+    },
+    {
+     "date": "2024-12-30",
+     "comp": "Premier League",
+     "home": "Ipswich Town",
+     "away": "Chelsea",
+     "hid": 349,
+     "s": [
+      2,
+      0
+     ]
+    }
+   ],
+   "info": [
+    {
+     "pos": 19,
+     "pts": 12,
+     "played": 16,
+     "form": [
+      {
+       "r": "G",
+       "s": "2-2",
+       "opp": "Aston Villa",
+       "ha": "T"
+      },
+      {
+       "r": "V",
+       "s": "0-2",
+       "opp": "Coventry City",
+       "ha": "U"
+      },
+      {
+       "r": "V",
+       "s": "1-2",
+       "opp": "Leeds United",
+       "ha": "U"
+      },
+      {
+       "r": "V",
+       "s": "0-3",
+       "opp": "Newcastle",
+       "ha": "T"
+      },
+      {
+       "r": "V",
+       "s": "0-4",
+       "opp": "Brighton Hove",
+       "ha": "U"
+      }
+     ]
+    },
+    {
+     "pos": 10,
+     "pts": 23,
+     "played": 16,
+     "form": [
+      {
+       "r": "V",
+       "s": "2-3",
+       "opp": "Nottingham",
+       "ha": "U"
+      },
+      {
+       "r": "W",
+       "s": "2-1",
+       "opp": "Crystal Palace",
+       "ha": "T"
+      },
+      {
+       "r": "W",
+       "s": "3-0",
+       "opp": "Liverpool",
+       "ha": "T"
+      },
+      {
+       "r": "G",
+       "s": "3-3",
+       "opp": "Man City",
+       "ha": "U"
+      },
+      {
+       "r": "V",
+       "s": "0-2",
+       "opp": "Aston Villa",
+       "ha": "T"
       }
      ]
     }
