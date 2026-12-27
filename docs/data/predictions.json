@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-26T05:55+00:00",
+ "updated": "2026-12-27T05:56+00:00",
  "competitions": [
   {
    "code": "PL",
    "name": "Premier League",
-   "played": 540,
-   "avg_goals": 2.82
+   "played": 547,
+   "avg_goals": 2.78
   },
   {
    "code": "DED",
@@ -22,8 +22,8 @@
   {
    "code": "ELC",
    "name": "Championship",
-   "played": 821,
-   "avg_goals": 2.76
+   "played": 833,
+   "avg_goals": 2.75
   },
   {
    "code": "SA",
@@ -52,3522 +52,6 @@
  ],
  "matches": [
   {
-   "id": 560702,
-   "comp": "PL",
-   "date": "2026-12-26T12:30:00Z",
-   "matchday": 17,
-   "stage": "REGULAR_SEASON",
-   "home": "Aston Villa FC",
-   "away": "Leeds United FC",
-   "home_short": "Aston Villa",
-   "away_short": "Leeds United",
-   "home_games": 54,
-   "away_games": 54,
-   "xg": [
-    1.363,
-    1.203
-   ],
-   "model": {
-    "home": 0.4051,
-    "draw": 0.2649,
-    "away": 0.33,
-    "over25": 0.4731,
-    "btts": 0.5207,
-    "top_scores": [
-     [
-      "1-1",
-      0.126
-     ],
-     [
-      "1-0",
-      0.1047
-     ],
-     [
-      "0-1",
-      0.0924
-     ],
-     [
-      "2-1",
-      0.0859
-     ],
-     [
-      "0-0",
-      0.0768
-     ]
-    ]
-   },
-   "market": {
-    "home": 0.4466,
-    "draw": 0.2719,
-    "away": 0.2815,
-    "books": 25,
-    "over25": 0.5226
-   },
-   "home_id": 58,
-   "h2h": [
-    {
-     "date": "2026-02-21",
-     "comp": "Premier League",
-     "home": "Aston Villa",
-     "away": "Leeds United",
-     "hid": 58,
-     "s": [
-      1,
-      1
-     ]
-    },
-    {
-     "date": "2025-11-23",
-     "comp": "Premier League",
-     "home": "Leeds United",
-     "away": "Aston Villa",
-     "hid": 341,
-     "s": [
-      1,
-      2
-     ]
-    },
-    {
-     "date": "2023-01-13",
-     "comp": "Premier League",
-     "home": "Aston Villa",
-     "away": "Leeds United",
-     "hid": 58,
-     "s": [
-      2,
-      1
-     ]
-    },
-    {
-     "date": "2022-10-02",
-     "comp": "Premier League",
-     "home": "Leeds United",
-     "away": "Aston Villa",
-     "hid": 341,
-     "s": [
-      0,
-      0
-     ]
-    },
-    {
-     "date": "2022-03-10",
-     "comp": "Premier League",
-     "home": "Leeds United",
-     "away": "Aston Villa",
-     "hid": 341,
-     "s": [
-      0,
-      3
-     ]
-    },
-    {
-     "date": "2022-02-09",
-     "comp": "Premier League",
-     "home": "Aston Villa",
-     "away": "Leeds United",
-     "hid": 58,
-     "s": [
-      3,
-      3
-     ]
-    },
-    {
-     "date": "2021-02-27",
-     "comp": "Premier League",
-     "home": "Leeds United",
-     "away": "Aston Villa",
-     "hid": 341,
-     "s": [
-      0,
-      1
-     ]
-    },
-    {
-     "date": "2020-10-23",
-     "comp": "Premier League",
-     "home": "Aston Villa",
-     "away": "Leeds United",
-     "hid": 58,
-     "s": [
-      0,
-      3
-     ]
-    }
-   ],
-   "info": [
-    {
-     "pos": 7,
-     "pts": 25,
-     "played": 16,
-     "form": [
-      {
-       "r": "G",
-       "s": "2-2",
-       "opp": "Ipswich Town",
-       "ha": "U"
-      },
-      {
-       "r": "W",
-       "s": "2-1",
-       "opp": "Everton",
-       "ha": "T"
-      },
-      {
-       "r": "G",
-       "s": "3-3",
-       "opp": "Crystal Palace",
-       "ha": "T"
-      },
-      {
-       "r": "W",
-       "s": "6-0",
-       "opp": "Coventry City",
-       "ha": "U"
-      },
-      {
-       "r": "W",
-       "s": "2-0",
-       "opp": "Chelsea",
-       "ha": "U"
-      }
-     ]
-    },
-    {
-     "pos": 5,
-     "pts": 27,
-     "played": 16,
-     "form": [
-      {
-       "r": "W",
-       "s": "3-0",
-       "opp": "Coventry City",
-       "ha": "T"
-      },
-      {
-       "r": "V",
-       "s": "0-2",
-       "opp": "Man City",
-       "ha": "U"
-      },
-      {
-       "r": "W",
-       "s": "2-1",
-       "opp": "Ipswich Town",
-       "ha": "T"
-      },
-      {
-       "r": "G",
-       "s": "0-0",
-       "opp": "Liverpool",
-       "ha": "U"
-      },
-      {
-       "r": "W",
-       "s": "3-0",
-       "opp": "Fulham",
-       "ha": "T"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": 562025,
-   "comp": "ELC",
-   "date": "2026-12-26T12:30:00Z",
-   "matchday": 23,
-   "stage": "REGULAR_SEASON",
-   "home": "Bolton Wanderers FC",
-   "away": "Burnley FC",
-   "home_short": "Bolton",
-   "away_short": "Burnley",
-   "home_games": 22,
-   "away_games": 22,
-   "xg": [
-    2.381,
-    1.559
-   ],
-   "model": {
-    "home": 0.5595,
-    "draw": 0.1937,
-    "away": 0.2468,
-    "over25": 0.753,
-    "btts": 0.7166,
-    "top_scores": [
-     [
-      "2-1",
-      0.0859
-     ],
-     [
-      "1-1",
-      0.0722
-     ],
-     [
-      "3-1",
-      0.0682
-     ],
-     [
-      "2-2",
-      0.067
-     ],
-     [
-      "1-2",
-      0.0563
-     ]
-    ]
-   },
-   "market": {
-    "home": 0.4089,
-    "draw": 0.2579,
-    "away": 0.3332,
-    "books": 22,
-    "over25": 0.5845
-   },
-   "home_id": 60,
-   "h2h": [],
-   "info": [
-    {
-     "pos": 13,
-     "pts": 30,
-     "played": 22,
-     "form": [
-      {
-       "r": "W",
-       "s": "4-2",
-       "opp": "Birmingham",
-       "ha": "U"
-      },
-      {
-       "r": "W",
-       "s": "3-1",
-       "opp": "Blackburn",
-       "ha": "T"
-      },
-      {
-       "r": "W",
-       "s": "2-1",
-       "opp": "Swansea",
-       "ha": "U"
-      },
-      {
-       "r": "W",
-       "s": "1-0",
-       "opp": "Wrexham",
-       "ha": "T"
-      },
-      {
-       "r": "V",
-       "s": "2-3",
-       "opp": "Watford",
-       "ha": "U"
-      }
-     ]
-    },
-    {
-     "pos": 23,
-     "pts": 17,
-     "played": 22,
-     "form": [
-      {
-       "r": "W",
-       "s": "1-0",
-       "opp": "Millwall",
-       "ha": "U"
-      },
-      {
-       "r": "G",
-       "s": "1-1",
-       "opp": "Preston NE",
-       "ha": "T"
-      },
-      {
-       "r": "G",
-       "s": "1-1",
-       "opp": "Southampton",
-       "ha": "U"
-      },
-      {
-       "r": "V",
-       "s": "0-3",
-       "opp": "Sheffield Utd",
-       "ha": "U"
-      },
-      {
-       "r": "G",
-       "s": "3-3",
-       "opp": "Stoke",
-       "ha": "T"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": 562026,
-   "comp": "ELC",
-   "date": "2026-12-26T12:30:00Z",
-   "matchday": 23,
-   "stage": "REGULAR_SEASON",
-   "home": "Sheffield United FC",
-   "away": "Middlesbrough FC",
-   "home_short": "Sheffield Utd",
-   "away_short": "Middlesbrough",
-   "home_games": 68,
-   "away_games": 71,
-   "xg": [
-    1.285,
-    1.364
-   ],
-   "model": {
-    "home": 0.3512,
-    "draw": 0.2608,
-    "away": 0.388,
-    "over25": 0.4938,
-    "btts": 0.5384,
-    "top_scores": [
-     [
-      "1-1",
-      0.124
-     ],
-     [
-      "0-1",
-      0.0965
-     ],
-     [
-      "1-0",
-      0.0909
-     ],
-     [
-      "1-2",
-      0.0845
-     ],
-     [
-      "2-1",
-      0.0796
-     ]
-    ]
-   },
-   "market": {
-    "home": 0.2883,
-    "draw": 0.2707,
-    "away": 0.441,
-    "books": 22,
-    "over25": 0.5071
-   },
-   "home_id": 356,
-   "h2h": [
-    {
-     "date": "2026-02-09",
-     "comp": "Championship",
-     "home": "Sheffield Utd",
-     "away": "Middlesbrough",
-     "hid": 356,
-     "s": [
-      1,
-      2
-     ]
-    },
-    {
-     "date": "2025-08-30",
-     "comp": "Championship",
-     "home": "Middlesbrough",
-     "away": "Sheffield Utd",
-     "hid": 343,
-     "s": [
-      1,
-      0
-     ]
-    },
-    {
-     "date": "2025-02-12",
-     "comp": "Championship",
-     "home": "Sheffield Utd",
-     "away": "Middlesbrough",
-     "hid": 356,
-     "s": [
-      3,
-      1
-     ]
-    },
-    {
-     "date": "2024-10-23",
-     "comp": "Championship",
-     "home": "Middlesbrough",
-     "away": "Sheffield Utd",
-     "hid": 343,
-     "s": [
-      1,
-      0
-     ]
-    },
-    {
-     "date": "2023-02-15",
-     "comp": "Championship",
-     "home": "Sheffield Utd",
-     "away": "Middlesbrough",
-     "hid": 356,
-     "s": [
-      1,
-      3
-     ]
-    },
-    {
-     "date": "2022-08-14",
-     "comp": "Championship",
-     "home": "Middlesbrough",
-     "away": "Sheffield Utd",
-     "hid": 343,
-     "s": [
-      2,
-      2
-     ]
-    },
-    {
-     "date": "2022-03-08",
-     "comp": "Championship",
-     "home": "Sheffield Utd",
-     "away": "Middlesbrough",
-     "hid": 356,
-     "s": [
-      4,
-      1
-     ]
-    },
-    {
-     "date": "2021-09-28",
-     "comp": "Championship",
-     "home": "Middlesbrough",
-     "away": "Sheffield Utd",
-     "hid": 343,
-     "s": [
-      2,
-      0
-     ]
-    }
-   ],
-   "info": [
-    {
-     "pos": 10,
-     "pts": 32,
-     "played": 22,
-     "form": [
-      {
-       "r": "G",
-       "s": "1-1",
-       "opp": "QPR",
-       "ha": "U"
-      },
-      {
-       "r": "G",
-       "s": "1-1",
-       "opp": "West Ham",
-       "ha": "T"
-      },
-      {
-       "r": "G",
-       "s": "2-2",
-       "opp": "Millwall",
-       "ha": "U"
-      },
-      {
-       "r": "W",
-       "s": "3-0",
-       "opp": "Burnley",
-       "ha": "T"
-      },
-      {
-       "r": "V",
-       "s": "0-2",
-       "opp": "West Brom",
-       "ha": "U"
-      }
-     ]
-    },
-    {
-     "pos": 1,
-     "pts": 45,
-     "played": 22,
-     "form": [
-      {
-       "r": "V",
-       "s": "0-2",
-       "opp": "Southampton",
-       "ha": "U"
-      },
-      {
-       "r": "G",
-       "s": "1-1",
-       "opp": "Derby County",
-       "ha": "T"
-      },
-      {
-       "r": "W",
-       "s": "2-0",
-       "opp": "West Ham",
-       "ha": "U"
-      },
-      {
-       "r": "W",
-       "s": "3-1",
-       "opp": "Preston NE",
-       "ha": "U"
-      },
-      {
-       "r": "W",
-       "s": "1-0",
-       "opp": "Portsmouth",
-       "ha": "T"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": 560705,
-   "comp": "PL",
-   "date": "2026-12-26T15:00:00Z",
-   "matchday": 17,
-   "stage": "REGULAR_SEASON",
-   "home": "Everton FC",
-   "away": "Sunderland AFC",
-   "home_short": "Everton",
-   "away_short": "Sunderland",
-   "home_games": 54,
-   "away_games": 54,
-   "xg": [
-    1.37,
-    0.975
-   ],
-   "model": {
-    "home": 0.4594,
-    "draw": 0.2735,
-    "away": 0.2671,
-    "over25": 0.416,
-    "btts": 0.4646,
-    "top_scores": [
-     [
-      "1-0",
-      0.1313
-     ],
-     [
-      "1-1",
-      0.128
-     ],
-     [
-      "0-0",
-      0.0958
-     ],
-     [
-      "0-1",
-      0.0934
-     ],
-     [
-      "2-0",
-      0.09
-     ]
-    ]
-   },
-   "market": {
-    "home": 0.5031,
-    "draw": 0.2787,
-    "away": 0.2181,
-    "books": 25,
-    "over25": 0.4403
-   },
-   "home_id": 62,
-   "h2h": [
-    {
-     "date": "2026-05-17",
-     "comp": "Premier League",
-     "home": "Everton",
-     "away": "Sunderland",
-     "hid": 62,
-     "s": [
-      1,
-      3
-     ]
-    },
-    {
-     "date": "2025-11-03",
-     "comp": "Premier League",
-     "home": "Sunderland",
-     "away": "Everton",
-     "hid": 71,
-     "s": [
-      1,
-      1
-     ]
-    }
-   ],
-   "info": [
-    {
-     "pos": 14,
-     "pts": 18,
-     "played": 16,
-     "form": [
-      {
-       "r": "G",
-       "s": "1-1",
-       "opp": "Liverpool",
-       "ha": "T"
-      },
-      {
-       "r": "V",
-       "s": "1-2",
-       "opp": "Aston Villa",
-       "ha": "U"
-      },
-      {
-       "r": "G",
-       "s": "2-2",
-       "opp": "Fulham",
-       "ha": "T"
-      },
-      {
-       "r": "V",
-       "s": "1-2",
-       "opp": "Brighton Hove",
-       "ha": "U"
-      },
-      {
-       "r": "V",
-       "s": "1-2",
-       "opp": "Nottingham",
-       "ha": "U"
-      }
-     ]
-    },
-    {
-     "pos": 16,
-     "pts": 14,
-     "played": 16,
-     "form": [
-      {
-       "r": "V",
-       "s": "0-2",
-       "opp": "Tottenham",
-       "ha": "T"
-      },
-      {
-       "r": "V",
-       "s": "1-2",
-       "opp": "Liverpool",
-       "ha": "U"
-      },
-      {
-       "r": "W",
-       "s": "1-0",
-       "opp": "Newcastle",
-       "ha": "U"
-      },
-      {
-       "r": "G",
-       "s": "2-2",
-       "opp": "Nottingham",
-       "ha": "T"
-      },
-      {
-       "r": "G",
-       "s": "2-2",
-       "opp": "Crystal Palace",
-       "ha": "T"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": 560708,
-   "comp": "PL",
-   "date": "2026-12-26T15:00:00Z",
-   "matchday": 17,
-   "stage": "REGULAR_SEASON",
-   "home": "Fulham FC",
-   "away": "Brighton & Hove Albion FC",
-   "home_short": "Fulham",
-   "away_short": "Brighton Hove",
-   "home_games": 54,
-   "away_games": 54,
-   "xg": [
-    0.745,
-    1.423
-   ],
-   "model": {
-    "home": 0.196,
-    "draw": 0.2719,
-    "away": 0.5321,
-    "over25": 0.3686,
-    "btts": 0.3986,
-    "top_scores": [
-     [
-      "0-1",
-      0.1628
-     ],
-     [
-      "1-1",
-      0.1213
-     ],
-     [
-      "0-2",
-      0.1158
-     ],
-     [
-      "0-0",
-      0.1144
-     ],
-     [
-      "1-2",
-      0.0863
-     ]
-    ]
-   },
-   "market": {
-    "home": 0.2227,
-    "draw": 0.2572,
-    "away": 0.5201,
-    "books": 25,
-    "over25": 0.5303
-   },
-   "home_id": 63,
-   "h2h": [
-    {
-     "date": "2026-01-24",
-     "comp": "Premier League",
-     "home": "Fulham",
-     "away": "Brighton Hove",
-     "hid": 63,
-     "s": [
-      2,
-      1
-     ]
-    },
-    {
-     "date": "2025-08-16",
-     "comp": "Premier League",
-     "home": "Brighton Hove",
-     "away": "Fulham",
-     "hid": 397,
-     "s": [
-      1,
-      1
-     ]
-    },
-    {
-     "date": "2025-03-08",
-     "comp": "Premier League",
-     "home": "Brighton Hove",
-     "away": "Fulham",
-     "hid": 397,
-     "s": [
-      2,
-      1
-     ]
-    },
-    {
-     "date": "2024-12-05",
-     "comp": "Premier League",
-     "home": "Fulham",
-     "away": "Brighton Hove",
-     "hid": 63,
-     "s": [
-      3,
-      1
-     ]
-    },
-    {
-     "date": "2024-03-02",
-     "comp": "Premier League",
-     "home": "Fulham",
-     "away": "Brighton Hove",
-     "hid": 63,
-     "s": [
-      3,
-      0
-     ]
-    },
-    {
-     "date": "2023-10-29",
-     "comp": "Premier League",
-     "home": "Brighton Hove",
-     "away": "Fulham",
-     "hid": 397,
-     "s": [
-      1,
-      1
-     ]
-    },
-    {
-     "date": "2023-02-18",
-     "comp": "Premier League",
-     "home": "Brighton Hove",
-     "away": "Fulham",
-     "hid": 397,
-     "s": [
-      0,
-      1
-     ]
-    },
-    {
-     "date": "2022-08-30",
-     "comp": "Premier League",
-     "home": "Fulham",
-     "away": "Brighton Hove",
-     "hid": 63,
-     "s": [
-      2,
-      1
-     ]
-    },
-    {
-     "date": "2021-01-27",
-     "comp": "Premier League",
-     "home": "Brighton Hove",
-     "away": "Fulham",
-     "hid": 397,
-     "s": [
-      0,
-      0
-     ]
-    },
-    {
-     "date": "2020-12-16",
-     "comp": "Premier League",
-     "home": "Fulham",
-     "away": "Brighton Hove",
-     "hid": 63,
-     "s": [
-      0,
-      0
-     ]
-    }
-   ],
-   "info": [
-    {
-     "pos": 17,
-     "pts": 13,
-     "played": 16,
-     "form": [
-      {
-       "r": "V",
-       "s": "1-2",
-       "opp": "Bournemouth",
-       "ha": "T"
-      },
-      {
-       "r": "G",
-       "s": "1-1",
-       "opp": "Tottenham",
-       "ha": "U"
-      },
-      {
-       "r": "G",
-       "s": "2-2",
-       "opp": "Everton",
-       "ha": "U"
-      },
-      {
-       "r": "V",
-       "s": "0-2",
-       "opp": "Brentford",
-       "ha": "T"
-      },
-      {
-       "r": "V",
-       "s": "0-3",
-       "opp": "Leeds United",
-       "ha": "U"
-      }
-     ]
-    },
-    {
-     "pos": 3,
-     "pts": 30,
-     "played": 16,
-     "form": [
-      {
-       "r": "V",
-       "s": "0-1",
-       "opp": "Newcastle",
-       "ha": "T"
-      },
-      {
-       "r": "G",
-       "s": "0-0",
-       "opp": "Bournemouth",
-       "ha": "U"
-      },
-      {
-       "r": "G",
-       "s": "0-0",
-       "opp": "Nottingham",
-       "ha": "U"
-      },
-      {
-       "r": "W",
-       "s": "2-1",
-       "opp": "Everton",
-       "ha": "T"
-      },
-      {
-       "r": "W",
-       "s": "4-0",
-       "opp": "Ipswich Town",
-       "ha": "T"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": 560709,
-   "comp": "PL",
-   "date": "2026-12-26T15:00:00Z",
-   "matchday": 17,
-   "stage": "REGULAR_SEASON",
-   "home": "Tottenham Hotspur FC",
-   "away": "AFC Bournemouth",
-   "home_short": "Tottenham",
-   "away_short": "Bournemouth",
-   "home_games": 54,
-   "away_games": 54,
-   "xg": [
-    1.207,
-    1.109
-   ],
-   "model": {
-    "home": 0.3829,
-    "draw": 0.2821,
-    "away": 0.335,
-    "over25": 0.4082,
-    "btts": 0.4697,
-    "top_scores": [
-     [
-      "1-1",
-      0.1321
-     ],
-     [
-      "1-0",
-      0.1191
-     ],
-     [
-      "0-1",
-      0.1095
-     ],
-     [
-      "0-0",
-      0.0987
-     ],
-     [
-      "2-1",
-      0.0797
-     ]
-    ]
-   },
-   "market": {
-    "home": 0.4275,
-    "draw": 0.2714,
-    "away": 0.3011,
-    "books": 25,
-    "over25": 0.5456
-   },
-   "home_id": 73,
-   "h2h": [
-    {
-     "date": "2026-01-07",
-     "comp": "Premier League",
-     "home": "Bournemouth",
-     "away": "Tottenham",
-     "hid": 1044,
-     "s": [
-      3,
-      2
-     ]
-    },
-    {
-     "date": "2025-08-30",
-     "comp": "Premier League",
-     "home": "Tottenham",
-     "away": "Bournemouth",
-     "hid": 73,
-     "s": [
-      0,
-      1
-     ]
-    },
-    {
-     "date": "2025-03-09",
-     "comp": "Premier League",
-     "home": "Tottenham",
-     "away": "Bournemouth",
-     "hid": 73,
-     "s": [
-      2,
-      2
-     ]
-    },
-    {
-     "date": "2024-12-05",
-     "comp": "Premier League",
-     "home": "Bournemouth",
-     "away": "Tottenham",
-     "hid": 1044,
-     "s": [
-      1,
-      0
-     ]
-    },
-    {
-     "date": "2023-12-31",
-     "comp": "Premier League",
-     "home": "Tottenham",
-     "away": "Bournemouth",
-     "hid": 73,
-     "s": [
-      3,
-      1
-     ]
-    },
-    {
-     "date": "2023-08-26",
-     "comp": "Premier League",
-     "home": "Bournemouth",
-     "away": "Tottenham",
-     "hid": 1044,
-     "s": [
-      0,
-      2
-     ]
-    },
-    {
-     "date": "2023-04-15",
-     "comp": "Premier League",
-     "home": "Tottenham",
-     "away": "Bournemouth",
-     "hid": 73,
-     "s": [
-      2,
-      3
-     ]
-    },
-    {
-     "date": "2022-10-29",
-     "comp": "Premier League",
-     "home": "Bournemouth",
-     "away": "Tottenham",
-     "hid": 1044,
-     "s": [
-      2,
-      3
-     ]
-    },
-    {
-     "date": "2020-07-09",
-     "comp": "Premier League",
-     "home": "Bournemouth",
-     "away": "Tottenham",
-     "hid": 1044,
-     "s": [
-      0,
-      0
-     ]
-    }
-   ],
-   "info": [
-    {
-     "pos": 12,
-     "pts": 20,
-     "played": 16,
-     "form": [
-      {
-       "r": "W",
-       "s": "2-0",
-       "opp": "Sunderland",
-       "ha": "U"
-      },
-      {
-       "r": "G",
-       "s": "1-1",
-       "opp": "Fulham",
-       "ha": "T"
-      },
-      {
-       "r": "G",
-       "s": "1-1",
-       "opp": "Arsenal",
-       "ha": "T"
-      },
-      {
-       "r": "V",
-       "s": "0-2",
-       "opp": "Hull City",
-       "ha": "U"
-      },
-      {
-       "r": "V",
-       "s": "1-2",
-       "opp": "Liverpool",
-       "ha": "U"
-      }
-     ]
-    },
-    {
-     "pos": 11,
-     "pts": 23,
-     "played": 16,
-     "form": [
-      {
-       "r": "W",
-       "s": "2-1",
-       "opp": "Fulham",
-       "ha": "U"
-      },
-      {
-       "r": "G",
-       "s": "0-0",
-       "opp": "Brighton Hove",
-       "ha": "T"
-      },
-      {
-       "r": "V",
-       "s": "0-2",
-       "opp": "Hull City",
-       "ha": "T"
-      },
-      {
-       "r": "V",
-       "s": "1-4",
-       "opp": "Arsenal",
-       "ha": "U"
-      },
-      {
-       "r": "G",
-       "s": "1-1",
-       "opp": "Coventry City",
-       "ha": "T"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": 560711,
-   "comp": "PL",
-   "date": "2026-12-26T15:00:00Z",
-   "matchday": 17,
-   "stage": "REGULAR_SEASON",
-   "home": "Ipswich Town FC",
-   "away": "Brentford FC",
-   "home_short": "Ipswich Town",
-   "away_short": "Brentford",
-   "home_games": 16,
-   "away_games": 54,
-   "xg": [
-    1.082,
-    2.228
-   ],
-   "model": {
-    "home": 0.1731,
-    "draw": 0.1942,
-    "away": 0.6327,
-    "over25": 0.6425,
-    "btts": 0.5899,
-    "top_scores": [
-     [
-      "1-2",
-      0.0981
-     ],
-     [
-      "0-2",
-      0.0906
-     ],
-     [
-      "1-1",
-      0.0881
-     ],
-     [
-      "0-1",
-      0.0814
-     ],
-     [
-      "1-3",
-      0.0728
-     ]
-    ]
-   },
-   "market": {
-    "home": 0.201,
-    "draw": 0.2269,
-    "away": 0.5721,
-    "books": 25,
-    "over25": 0.5987
-   },
-   "home_id": 349,
-   "h2h": [
-    {
-     "date": "2025-05-10",
-     "comp": "Premier League",
-     "home": "Ipswich Town",
-     "away": "Brentford",
-     "hid": 349,
-     "s": [
-      0,
-      1
-     ]
-    },
-    {
-     "date": "2024-10-26",
-     "comp": "Premier League",
-     "home": "Brentford",
-     "away": "Ipswich Town",
-     "hid": 402,
-     "s": [
-      4,
-      3
-     ]
-    }
-   ],
-   "info": [
-    {
-     "pos": 19,
-     "pts": 12,
-     "played": 16,
-     "form": [
-      {
-       "r": "G",
-       "s": "2-2",
-       "opp": "Aston Villa",
-       "ha": "T"
-      },
-      {
-       "r": "V",
-       "s": "0-2",
-       "opp": "Coventry City",
-       "ha": "U"
-      },
-      {
-       "r": "V",
-       "s": "1-2",
-       "opp": "Leeds United",
-       "ha": "U"
-      },
-      {
-       "r": "V",
-       "s": "0-3",
-       "opp": "Newcastle",
-       "ha": "T"
-      },
-      {
-       "r": "V",
-       "s": "0-4",
-       "opp": "Brighton Hove",
-       "ha": "U"
-      }
-     ]
-    },
-    {
-     "pos": 6,
-     "pts": 25,
-     "played": 16,
-     "form": [
-      {
-       "r": "W",
-       "s": "4-0",
-       "opp": "Man United",
-       "ha": "U"
-      },
-      {
-       "r": "G",
-       "s": "1-1",
-       "opp": "Arsenal",
-       "ha": "T"
-      },
-      {
-       "r": "G",
-       "s": "1-1",
-       "opp": "Man City",
-       "ha": "T"
-      },
-      {
-       "r": "W",
-       "s": "2-0",
-       "opp": "Fulham",
-       "ha": "U"
-      },
-      {
-       "r": "V",
-       "s": "1-4",
-       "opp": "Newcastle",
-       "ha": "T"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": 562027,
-   "comp": "ELC",
-   "date": "2026-12-26T15:00:00Z",
-   "matchday": 23,
-   "stage": "REGULAR_SEASON",
-   "home": "Portsmouth FC",
-   "away": "Watford FC",
-   "home_short": "Portsmouth",
-   "away_short": "Watford",
-   "home_games": 68,
-   "away_games": 68,
-   "xg": [
-    1.452,
-    0.807
-   ],
-   "model": {
-    "home": 0.5235,
-    "draw": 0.2678,
-    "away": 0.2087,
-    "over25": 0.393,
-    "btts": 0.4242,
-    "top_scores": [
-     [
-      "1-0",
-      0.1517
-     ],
-     [
-      "1-1",
-      0.1224
-     ],
-     [
-      "2-0",
-      0.1101
-     ],
-     [
-      "0-0",
-      0.1045
-     ],
-     [
-      "2-1",
-      0.0889
-     ]
-    ]
-   },
-   "market": {
-    "home": 0.4908,
-    "draw": 0.2711,
-    "away": 0.2381,
-    "books": 22,
-    "over25": 0.4732
-   },
-   "home_id": 325,
-   "h2h": [
-    {
-     "date": "2026-01-21",
-     "comp": "Championship",
-     "home": "Watford",
-     "away": "Portsmouth",
-     "hid": 346,
-     "s": [
-      1,
-      1
-     ]
-    },
-    {
-     "date": "2025-10-01",
-     "comp": "Championship",
-     "home": "Portsmouth",
-     "away": "Watford",
-     "hid": 325,
-     "s": [
-      2,
-      2
-     ]
-    },
-    {
-     "date": "2025-04-21",
-     "comp": "Championship",
-     "home": "Portsmouth",
-     "away": "Watford",
-     "hid": 325,
-     "s": [
-      1,
-      0
-     ]
-    },
-    {
-     "date": "2024-12-26",
-     "comp": "Championship",
-     "home": "Watford",
-     "away": "Portsmouth",
-     "hid": 346,
-     "s": [
-      2,
-      1
-     ]
-    }
-   ],
-   "info": [
-    {
-     "pos": 14,
-     "pts": 29,
-     "played": 22,
-     "form": [
-      {
-       "r": "V",
-       "s": "0-1",
-       "opp": "Wrexham",
-       "ha": "U"
-      },
-      {
-       "r": "V",
-       "s": "0-2",
-       "opp": "West Brom",
-       "ha": "T"
-      },
-      {
-       "r": "W",
-       "s": "1-0",
-       "opp": "Preston NE",
-       "ha": "U"
-      },
-      {
-       "r": "V",
-       "s": "0-1",
-       "opp": "Birmingham",
-       "ha": "T"
-      },
-      {
-       "r": "V",
-       "s": "0-1",
-       "opp": "Middlesbrough",
-       "ha": "U"
-      }
-     ]
-    },
-    {
-     "pos": 20,
-     "pts": 20,
-     "played": 22,
-     "form": [
-      {
-       "r": "G",
-       "s": "0-0",
-       "opp": "Derby County",
-       "ha": "U"
-      },
-      {
-       "r": "V",
-       "s": "1-2",
-       "opp": "Millwall",
-       "ha": "T"
-      },
-      {
-       "r": "G",
-       "s": "3-3",
-       "opp": "Birmingham",
-       "ha": "U"
-      },
-      {
-       "r": "V",
-       "s": "2-3",
-       "opp": "QPR",
-       "ha": "U"
-      },
-      {
-       "r": "W",
-       "s": "3-2",
-       "opp": "Bolton",
-       "ha": "T"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": 562028,
-   "comp": "ELC",
-   "date": "2026-12-26T15:00:00Z",
-   "matchday": 23,
-   "stage": "REGULAR_SEASON",
-   "home": "Blackburn Rovers FC",
-   "away": "Birmingham City FC",
-   "home_short": "Blackburn",
-   "away_short": "Birmingham",
-   "home_games": 68,
-   "away_games": 68,
-   "xg": [
-    1.269,
-    1.396
-   ],
-   "model": {
-    "home": 0.3407,
-    "draw": 0.2595,
-    "away": 0.3997,
-    "over25": 0.4977,
-    "btts": 0.5408,
-    "top_scores": [
-     [
-      "1-1",
-      0.1233
-     ],
-     [
-      "0-1",
-      0.0972
-     ],
-     [
-      "1-0",
-      0.0883
-     ],
-     [
-      "1-2",
-      0.0861
-     ],
-     [
-      "2-1",
-      0.0782
-     ]
-    ]
-   },
-   "market": {
-    "home": 0.2807,
-    "draw": 0.271,
-    "away": 0.4482,
-    "books": 22,
-    "over25": 0.5146
-   },
-   "home_id": 59,
-   "h2h": [
-    {
-     "date": "2026-04-03",
-     "comp": "Championship",
-     "home": "Birmingham",
-     "away": "Blackburn",
-     "hid": 332,
-     "s": [
-      0,
-      1
-     ]
-    },
-    {
-     "date": "2025-08-16",
-     "comp": "Championship",
-     "home": "Blackburn",
-     "away": "Birmingham",
-     "hid": 59,
-     "s": [
-      1,
-      2
-     ]
-    },
-    {
-     "date": "2024-02-13",
-     "comp": "Championship",
-     "home": "Birmingham",
-     "away": "Blackburn",
-     "hid": 332,
-     "s": [
-      1,
-      0
-     ]
-    },
-    {
-     "date": "2023-11-29",
-     "comp": "Championship",
-     "home": "Blackburn",
-     "away": "Birmingham",
-     "hid": 59,
-     "s": [
-      4,
-      2
-     ]
-    },
-    {
-     "date": "2023-04-01",
-     "comp": "Championship",
-     "home": "Birmingham",
-     "away": "Blackburn",
-     "hid": 332,
-     "s": [
-      1,
-      0
-     ]
-    },
-    {
-     "date": "2022-10-22",
-     "comp": "Championship",
-     "home": "Blackburn",
-     "away": "Birmingham",
-     "hid": 59,
-     "s": [
-      2,
-      1
-     ]
-    },
-    {
-     "date": "2022-05-07",
-     "comp": "Championship",
-     "home": "Birmingham",
-     "away": "Blackburn",
-     "hid": 332,
-     "s": [
-      1,
-      2
-     ]
-    },
-    {
-     "date": "2021-12-18",
-     "comp": "Championship",
-     "home": "Blackburn",
-     "away": "Birmingham",
-     "hid": 59,
-     "s": [
-      4,
-      0
-     ]
-    }
-   ],
-   "info": [
-    {
-     "pos": 15,
-     "pts": 29,
-     "played": 22,
-     "form": [
-      {
-       "r": "W",
-       "s": "1-0",
-       "opp": "Charlton",
-       "ha": "T"
-      },
-      {
-       "r": "V",
-       "s": "1-3",
-       "opp": "Bolton",
-       "ha": "U"
-      },
-      {
-       "r": "G",
-       "s": "2-2",
-       "opp": "Norwich",
-       "ha": "T"
-      },
-      {
-       "r": "V",
-       "s": "0-1",
-       "opp": "Derby County",
-       "ha": "T"
-      },
-      {
-       "r": "V",
-       "s": "2-3",
-       "opp": "Southampton",
-       "ha": "U"
-      }
-     ]
-    },
-    {
-     "pos": 5,
-     "pts": 36,
-     "played": 22,
-     "form": [
-      {
-       "r": "V",
-       "s": "2-4",
-       "opp": "Bolton",
-       "ha": "T"
-      },
-      {
-       "r": "V",
-       "s": "1-2",
-       "opp": "Charlton",
-       "ha": "U"
-      },
-      {
-       "r": "G",
-       "s": "3-3",
-       "opp": "Watford",
-       "ha": "T"
-      },
-      {
-       "r": "W",
-       "s": "1-0",
-       "opp": "Portsmouth",
-       "ha": "U"
-      },
-      {
-       "r": "V",
-       "s": "0-2",
-       "opp": "West Ham",
-       "ha": "T"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": 562029,
-   "comp": "ELC",
-   "date": "2026-12-26T15:00:00Z",
-   "matchday": 23,
-   "stage": "REGULAR_SEASON",
-   "home": "West Ham United FC",
-   "away": "Norwich City FC",
-   "home_short": "West Ham",
-   "away_short": "Norwich",
-   "home_games": 22,
-   "away_games": 68,
-   "xg": [
-    2.006,
-    1.456
-   ],
-   "model": {
-    "home": 0.504,
-    "draw": 0.2161,
-    "away": 0.2799,
-    "over25": 0.6721,
-    "btts": 0.6637,
-    "top_scores": [
-     [
-      "2-1",
-      0.0919
-     ],
-     [
-      "1-1",
-      0.0916
-     ],
-     [
-      "2-2",
-      0.0669
-     ],
-     [
-      "1-2",
-      0.0667
-     ],
-     [
-      "2-0",
-      0.0631
-     ]
-    ]
-   },
-   "market": {
-    "home": 0.5493,
-    "draw": 0.2356,
-    "away": 0.2152,
-    "books": 22,
-    "over25": 0.5954
-   },
-   "home_id": 563,
-   "h2h": [
-    {
-     "date": "2022-05-08",
-     "comp": "Premier League",
-     "home": "Norwich",
-     "away": "West Ham",
-     "hid": 68,
-     "s": [
-      0,
-      4
-     ]
-    },
-    {
-     "date": "2022-01-12",
-     "comp": "Premier League",
-     "home": "West Ham",
-     "away": "Norwich",
-     "hid": 563,
-     "s": [
-      2,
-      0
-     ]
-    },
-    {
-     "date": "2020-07-11",
-     "comp": "Premier League",
-     "home": "Norwich",
-     "away": "West Ham",
-     "hid": 68,
-     "s": [
-      0,
-      4
-     ]
-    }
-   ],
-   "info": [
-    {
-     "pos": 8,
-     "pts": 34,
-     "played": 22,
-     "form": [
-      {
-       "r": "W",
-       "s": "1-0",
-       "opp": "Stoke",
-       "ha": "T"
-      },
-      {
-       "r": "G",
-       "s": "1-1",
-       "opp": "Sheffield Utd",
-       "ha": "U"
-      },
-      {
-       "r": "V",
-       "s": "0-2",
-       "opp": "Middlesbrough",
-       "ha": "T"
-      },
-      {
-       "r": "W",
-       "s": "2-0",
-       "opp": "Bristol City",
-       "ha": "T"
-      },
-      {
-       "r": "W",
-       "s": "2-0",
-       "opp": "Birmingham",
-       "ha": "U"
-      }
-     ]
-    },
-    {
-     "pos": 9,
-     "pts": 32,
-     "played": 22,
-     "form": [
-      {
-       "r": "G",
-       "s": "1-1",
-       "opp": "Preston NE",
-       "ha": "U"
-      },
-      {
-       "r": "G",
-       "s": "1-1",
-       "opp": "Wrexham",
-       "ha": "T"
-      },
-      {
-       "r": "G",
-       "s": "2-2",
-       "opp": "Blackburn",
-       "ha": "U"
-      },
-      {
-       "r": "G",
-       "s": "2-2",
-       "opp": "Lincoln City",
-       "ha": "U"
-      },
-      {
-       "r": "W",
-       "s": "3-1",
-       "opp": "Wolverhampton",
-       "ha": "T"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": 562030,
-   "comp": "ELC",
-   "date": "2026-12-26T15:00:00Z",
-   "matchday": 23,
-   "stage": "REGULAR_SEASON",
-   "home": "Wolverhampton Wanderers FC",
-   "away": "Swansea City AFC",
-   "home_short": "Wolverhampton",
-   "away_short": "Swansea",
-   "home_games": 22,
-   "away_games": 68,
-   "xg": [
-    1.747,
-    1.057
-   ],
-   "model": {
-    "home": 0.5355,
-    "draw": 0.2359,
-    "away": 0.2286,
-    "over25": 0.5315,
-    "btts": 0.5387,
-    "top_scores": [
-     [
-      "1-1",
-      0.1118
-     ],
-     [
-      "1-0",
-      0.1058
-     ],
-     [
-      "2-1",
-      0.0977
-     ],
-     [
-      "2-0",
-      0.0925
-     ],
-     [
-      "0-1",
-      0.064
-     ]
-    ]
-   },
-   "market": {
-    "home": 0.6103,
-    "draw": 0.218,
-    "away": 0.1717,
-    "books": 22,
-    "over25": 0.5855
-   },
-   "home_id": 76,
-   "h2h": [],
-   "info": [
-    {
-     "pos": 2,
-     "pts": 42,
-     "played": 22,
-     "form": [
-      {
-       "r": "G",
-       "s": "0-0",
-       "opp": "Lincoln City",
-       "ha": "U"
-      },
-      {
-       "r": "W",
-       "s": "4-1",
-       "opp": "Southampton",
-       "ha": "T"
-      },
-      {
-       "r": "W",
-       "s": "1-0",
-       "opp": "QPR",
-       "ha": "U"
-      },
-      {
-       "r": "G",
-       "s": "1-1",
-       "opp": "Millwall",
-       "ha": "T"
-      },
-      {
-       "r": "V",
-       "s": "1-3",
-       "opp": "Norwich",
-       "ha": "U"
-      }
-     ]
-    },
-    {
-     "pos": 7,
-     "pts": 35,
-     "played": 22,
-     "form": [
-      {
-       "r": "W",
-       "s": "3-0",
-       "opp": "Cardiff",
-       "ha": "T"
-      },
-      {
-       "r": "W",
-       "s": "4-2",
-       "opp": "Bristol City",
-       "ha": "U"
-      },
-      {
-       "r": "V",
-       "s": "1-2",
-       "opp": "Bolton",
-       "ha": "T"
-      },
-      {
-       "r": "G",
-       "s": "1-1",
-       "opp": "Charlton",
-       "ha": "U"
-      },
-      {
-       "r": "G",
-       "s": "1-1",
-       "opp": "Preston NE",
-       "ha": "T"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": 562031,
-   "comp": "ELC",
-   "date": "2026-12-26T15:00:00Z",
-   "matchday": 23,
-   "stage": "REGULAR_SEASON",
-   "home": "Queens Park Rangers FC",
-   "away": "Bristol City FC",
-   "home_short": "QPR",
-   "away_short": "Bristol City",
-   "home_games": 68,
-   "away_games": 68,
-   "xg": [
-    1.872,
-    0.875
-   ],
-   "model": {
-    "home": 0.6084,
-    "draw": 0.2209,
-    "away": 0.1707,
-    "over25": 0.5178,
-    "btts": 0.4935,
-    "top_scores": [
-     [
-      "1-0",
-      0.12
-     ],
-     [
-      "2-0",
-      0.1123
-     ],
-     [
-      "1-1",
-      0.105
-     ],
-     [
-      "2-1",
-      0.0983
-     ],
-     [
-      "3-0",
-      0.0701
-     ]
-    ]
-   },
-   "market": {
-    "home": 0.5746,
-    "draw": 0.234,
-    "away": 0.1914,
-    "books": 22,
-    "over25": 0.5581
-   },
-   "home_id": 69,
-   "h2h": [
-    {
-     "date": "2026-04-11",
-     "comp": "Championship",
-     "home": "QPR",
-     "away": "Bristol City",
-     "hid": 69,
-     "s": [
-      0,
-      0
-     ]
-    },
-    {
-     "date": "2025-10-04",
-     "comp": "Championship",
-     "home": "Bristol City",
-     "away": "QPR",
-     "hid": 387,
-     "s": [
-      1,
-      2
-     ]
-    },
-    {
-     "date": "2025-04-12",
-     "comp": "Championship",
-     "home": "QPR",
-     "away": "Bristol City",
-     "hid": 69,
-     "s": [
-      1,
-      1
-     ]
-    },
-    {
-     "date": "2024-12-14",
-     "comp": "Championship",
-     "home": "Bristol City",
-     "away": "QPR",
-     "hid": 387,
-     "s": [
-      1,
-      1
-     ]
-    },
-    {
-     "date": "2024-02-17",
-     "comp": "Championship",
-     "home": "Bristol City",
-     "away": "QPR",
-     "hid": 387,
-     "s": [
-      0,
-      1
-     ]
-    },
-    {
-     "date": "2023-11-11",
-     "comp": "Championship",
-     "home": "QPR",
-     "away": "Bristol City",
-     "hid": 69,
-     "s": [
-      0,
-      0
-     ]
-    },
-    {
-     "date": "2023-05-08",
-     "comp": "Championship",
-     "home": "QPR",
-     "away": "Bristol City",
-     "hid": 69,
-     "s": [
-      0,
-      2
-     ]
-    },
-    {
-     "date": "2022-10-01",
-     "comp": "Championship",
-     "home": "Bristol City",
-     "away": "QPR",
-     "hid": 387,
-     "s": [
-      1,
-      2
-     ]
-    },
-    {
-     "date": "2021-12-30",
-     "comp": "Championship",
-     "home": "Bristol City",
-     "away": "QPR",
-     "hid": 387,
-     "s": [
-      1,
-      2
-     ]
-    },
-    {
-     "date": "2021-09-18",
-     "comp": "Championship",
-     "home": "QPR",
-     "away": "Bristol City",
-     "hid": 69,
-     "s": [
-      1,
-      2
-     ]
-    }
-   ],
-   "info": [
-    {
-     "pos": 11,
-     "pts": 32,
-     "played": 22,
-     "form": [
-      {
-       "r": "G",
-       "s": "1-1",
-       "opp": "Sheffield Utd",
-       "ha": "T"
-      },
-      {
-       "r": "V",
-       "s": "0-1",
-       "opp": "Stoke",
-       "ha": "U"
-      },
-      {
-       "r": "V",
-       "s": "0-1",
-       "opp": "Wolverhampton",
-       "ha": "T"
-      },
-      {
-       "r": "W",
-       "s": "3-2",
-       "opp": "Watford",
-       "ha": "T"
-      },
-      {
-       "r": "V",
-       "s": "1-2",
-       "opp": "Wrexham",
-       "ha": "U"
-      }
-     ]
-    },
-    {
-     "pos": 22,
-     "pts": 19,
-     "played": 22,
-     "form": [
-      {
-       "r": "V",
-       "s": "0-1",
-       "opp": "West Brom",
-       "ha": "U"
-      },
-      {
-       "r": "V",
-       "s": "2-4",
-       "opp": "Swansea",
-       "ha": "T"
-      },
-      {
-       "r": "V",
-       "s": "0-3",
-       "opp": "Derby County",
-       "ha": "U"
-      },
-      {
-       "r": "V",
-       "s": "0-2",
-       "opp": "West Ham",
-       "ha": "U"
-      },
-      {
-       "r": "V",
-       "s": "1-4",
-       "opp": "Cardiff",
-       "ha": "T"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": 562032,
-   "comp": "ELC",
-   "date": "2026-12-26T15:00:00Z",
-   "matchday": 23,
-   "stage": "REGULAR_SEASON",
-   "home": "Stoke City FC",
-   "away": "Wrexham AFC",
-   "home_short": "Stoke",
-   "away_short": "Wrexham",
-   "home_games": 68,
-   "away_games": 68,
-   "xg": [
-    1.249,
-    1.014
-   ],
-   "model": {
-    "home": 0.4164,
-    "draw": 0.2838,
-    "away": 0.2998,
-    "over25": 0.3943,
-    "btts": 0.4546,
-    "top_scores": [
-     [
-      "1-1",
-      0.1318
-     ],
-     [
-      "1-0",
-      0.1299
-     ],
-     [
-      "0-1",
-      0.1055
-     ],
-     [
-      "0-0",
-      0.104
-     ],
-     [
-      "2-1",
-      0.0823
-     ]
-    ]
-   },
-   "market": {
-    "home": 0.4232,
-    "draw": 0.308,
-    "away": 0.2688,
-    "books": 22,
-    "over25": 0.3928
-   },
-   "home_id": 70,
-   "h2h": [
-    {
-     "date": "2026-04-18",
-     "comp": "Championship",
-     "home": "Wrexham",
-     "away": "Stoke",
-     "hid": 404,
-     "s": [
-      2,
-      0
-     ]
-    },
-    {
-     "date": "2025-10-18",
-     "comp": "Championship",
-     "home": "Stoke",
-     "away": "Wrexham",
-     "hid": 70,
-     "s": [
-      1,
-      0
-     ]
-    }
-   ],
-   "info": [
-    {
-     "pos": 4,
-     "pts": 42,
-     "played": 22,
-     "form": [
-      {
-       "r": "V",
-       "s": "0-1",
-       "opp": "West Ham",
-       "ha": "U"
-      },
-      {
-       "r": "W",
-       "s": "1-0",
-       "opp": "QPR",
-       "ha": "T"
-      },
-      {
-       "r": "V",
-       "s": "0-2",
-       "opp": "Lincoln City",
-       "ha": "U"
-      },
-      {
-       "r": "W",
-       "s": "1-0",
-       "opp": "West Brom",
-       "ha": "T"
-      },
-      {
-       "r": "G",
-       "s": "3-3",
-       "opp": "Burnley",
-       "ha": "U"
-      }
-     ]
-    },
-    {
-     "pos": 12,
-     "pts": 32,
-     "played": 22,
-     "form": [
-      {
-       "r": "W",
-       "s": "1-0",
-       "opp": "Portsmouth",
-       "ha": "T"
-      },
-      {
-       "r": "G",
-       "s": "1-1",
-       "opp": "Norwich",
-       "ha": "U"
-      },
-      {
-       "r": "W",
-       "s": "2-0",
-       "opp": "Charlton",
-       "ha": "T"
-      },
-      {
-       "r": "V",
-       "s": "0-1",
-       "opp": "Bolton",
-       "ha": "U"
-      },
-      {
-       "r": "W",
-       "s": "2-1",
-       "opp": "QPR",
-       "ha": "T"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": 562033,
-   "comp": "ELC",
-   "date": "2026-12-26T15:00:00Z",
-   "matchday": 23,
-   "stage": "REGULAR_SEASON",
-   "home": "Cardiff City FC",
-   "away": "Millwall FC",
-   "home_short": "Cardiff",
-   "away_short": "Millwall",
-   "home_games": 22,
-   "away_games": 70,
-   "xg": [
-    2.099,
-    1.558
-   ],
-   "model": {
-    "home": 0.5026,
-    "draw": 0.2102,
-    "away": 0.2872,
-    "over25": 0.707,
-    "btts": 0.6925,
-    "top_scores": [
-     [
-      "2-1",
-      0.0886
-     ],
-     [
-      "1-1",
-      0.0844
-     ],
-     [
-      "2-2",
-      0.069
-     ],
-     [
-      "1-2",
-      0.0658
-     ],
-     [
-      "3-1",
-      0.062
-     ]
-    ]
-   },
-   "market": {
-    "home": 0.4646,
-    "draw": 0.2402,
-    "away": 0.2953,
-    "books": 22,
-    "over25": 0.6698
-   },
-   "home_id": 715,
-   "h2h": [
-    {
-     "date": "2025-01-21",
-     "comp": "Championship",
-     "home": "Millwall",
-     "away": "Cardiff",
-     "hid": 384,
-     "s": [
-      2,
-      2
-     ]
-    },
-    {
-     "date": "2024-10-01",
-     "comp": "Championship",
-     "home": "Cardiff",
-     "away": "Millwall",
-     "hid": 715,
-     "s": [
-      1,
-      0
-     ]
-    },
-    {
-     "date": "2024-04-13",
-     "comp": "Championship",
-     "home": "Millwall",
-     "away": "Cardiff",
-     "hid": 384,
-     "s": [
-      3,
-      1
-     ]
-    },
-    {
-     "date": "2023-12-09",
-     "comp": "Championship",
-     "home": "Cardiff",
-     "away": "Millwall",
-     "hid": 715,
-     "s": [
-      1,
-      0
-     ]
-    },
-    {
-     "date": "2023-01-21",
-     "comp": "Championship",
-     "home": "Cardiff",
-     "away": "Millwall",
-     "hid": 715,
-     "s": [
-      0,
-      1
-     ]
-    },
-    {
-     "date": "2022-09-03",
-     "comp": "Championship",
-     "home": "Millwall",
-     "away": "Cardiff",
-     "hid": 384,
-     "s": [
-      2,
-      0
-     ]
-    },
-    {
-     "date": "2022-02-12",
-     "comp": "Championship",
-     "home": "Millwall",
-     "away": "Cardiff",
-     "hid": 384,
-     "s": [
-      2,
-      1
-     ]
-    },
-    {
-     "date": "2021-08-21",
-     "comp": "Championship",
-     "home": "Cardiff",
-     "away": "Millwall",
-     "hid": 715,
-     "s": [
-      3,
-      1
-     ]
-    },
-    {
-     "date": "2021-01-30",
-     "comp": "Championship",
-     "home": "Cardiff",
-     "away": "Millwall",
-     "hid": 715,
-     "s": [
-      1,
-      1
-     ]
-    },
-    {
-     "date": "2020-11-21",
-     "comp": "Championship",
-     "home": "Millwall",
-     "away": "Cardiff",
-     "hid": 384,
-     "s": [
-      1,
-      1
-     ]
-    }
-   ],
-   "info": [
-    {
-     "pos": 16,
-     "pts": 28,
-     "played": 22,
-     "form": [
-      {
-       "r": "V",
-       "s": "0-3",
-       "opp": "Swansea",
-       "ha": "U"
-      },
-      {
-       "r": "W",
-       "s": "3-2",
-       "opp": "Lincoln City",
-       "ha": "T"
-      },
-      {
-       "r": "G",
-       "s": "1-1",
-       "opp": "West Brom",
-       "ha": "U"
-      },
-      {
-       "r": "W",
-       "s": "4-1",
-       "opp": "Southampton",
-       "ha": "T"
-      },
-      {
-       "r": "W",
-       "s": "4-1",
-       "opp": "Bristol City",
-       "ha": "U"
-      }
-     ]
-    },
-    {
-     "pos": 18,
-     "pts": 24,
-     "played": 22,
-     "form": [
-      {
-       "r": "V",
-       "s": "0-1",
-       "opp": "Burnley",
-       "ha": "T"
-      },
-      {
-       "r": "W",
-       "s": "2-1",
-       "opp": "Watford",
-       "ha": "U"
-      },
-      {
-       "r": "G",
-       "s": "2-2",
-       "opp": "Sheffield Utd",
-       "ha": "T"
-      },
-      {
-       "r": "G",
-       "s": "1-1",
-       "opp": "Wolverhampton",
-       "ha": "U"
-      },
-      {
-       "r": "G",
-       "s": "1-1",
-       "opp": "Charlton",
-       "ha": "T"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": 562034,
-   "comp": "ELC",
-   "date": "2026-12-26T15:00:00Z",
-   "matchday": 23,
-   "stage": "REGULAR_SEASON",
-   "home": "Lincoln City FC",
-   "away": "West Bromwich Albion FC",
-   "home_short": "Lincoln City",
-   "away_short": "West Brom",
-   "home_games": 22,
-   "away_games": 68,
-   "xg": [
-    0.872,
-    1.466
-   ],
-   "model": {
-    "home": 0.2239,
-    "draw": 0.2654,
-    "away": 0.5107,
-    "over25": 0.4142,
-    "btts": 0.4477,
-    "top_scores": [
-     [
-      "0-1",
-      0.1414
-     ],
-     [
-      "1-1",
-      0.1234
-     ],
-     [
-      "0-2",
-      0.1037
-     ],
-     [
-      "0-0",
-      0.0964
-     ],
-     [
-      "1-2",
-      0.0905
-     ]
-    ]
-   },
-   "market": {
-    "home": 0.2388,
-    "draw": 0.2825,
-    "away": 0.4787,
-    "books": 22,
-    "over25": 0.4417
-   },
-   "home_id": 1126,
-   "h2h": [],
-   "info": [
-    {
-     "pos": 19,
-     "pts": 21,
-     "played": 22,
-     "form": [
-      {
-       "r": "G",
-       "s": "0-0",
-       "opp": "Wolverhampton",
-       "ha": "T"
-      },
-      {
-       "r": "V",
-       "s": "2-3",
-       "opp": "Cardiff",
-       "ha": "U"
-      },
-      {
-       "r": "W",
-       "s": "2-0",
-       "opp": "Stoke",
-       "ha": "T"
-      },
-      {
-       "r": "G",
-       "s": "2-2",
-       "opp": "Norwich",
-       "ha": "T"
-      },
-      {
-       "r": "G",
-       "s": "1-1",
-       "opp": "Derby County",
-       "ha": "U"
-      }
-     ]
-    },
-    {
-     "pos": 3,
-     "pts": 42,
-     "played": 22,
-     "form": [
-      {
-       "r": "W",
-       "s": "1-0",
-       "opp": "Bristol City",
-       "ha": "T"
-      },
-      {
-       "r": "W",
-       "s": "2-0",
-       "opp": "Portsmouth",
-       "ha": "U"
-      },
-      {
-       "r": "G",
-       "s": "1-1",
-       "opp": "Cardiff",
-       "ha": "T"
-      },
-      {
-       "r": "V",
-       "s": "0-1",
-       "opp": "Stoke",
-       "ha": "U"
-      },
-      {
-       "r": "W",
-       "s": "2-0",
-       "opp": "Sheffield Utd",
-       "ha": "T"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": 562035,
-   "comp": "ELC",
-   "date": "2026-12-26T15:00:00Z",
-   "matchday": 23,
-   "stage": "REGULAR_SEASON",
-   "home": "Preston North End FC",
-   "away": "Derby County FC",
-   "home_short": "Preston NE",
-   "away_short": "Derby County",
-   "home_games": 68,
-   "away_games": 68,
-   "xg": [
-    1.34,
-    1.113
-   ],
-   "model": {
-    "home": 0.4192,
-    "draw": 0.2709,
-    "away": 0.3099,
-    "over25": 0.4441,
-    "btts": 0.4956,
-    "top_scores": [
-     [
-      "1-1",
-      0.1283
-     ],
-     [
-      "1-0",
-      0.1153
-     ],
-     [
-      "0-1",
-      0.0957
-     ],
-     [
-      "0-0",
-      0.086
-     ],
-     [
-      "2-1",
-      0.086
-     ]
-    ]
-   },
-   "market": {
-    "home": 0.3664,
-    "draw": 0.2852,
-    "away": 0.3485,
-    "books": 22,
-    "over25": 0.4905
-   },
-   "home_id": 1081,
-   "h2h": [
-    {
-     "date": "2026-01-17",
-     "comp": "Championship",
-     "home": "Preston NE",
-     "away": "Derby County",
-     "hid": 1081,
-     "s": [
-      0,
-      1
-     ]
-    },
-    {
-     "date": "2025-09-20",
-     "comp": "Championship",
-     "home": "Derby County",
-     "away": "Preston NE",
-     "hid": 342,
-     "s": [
-      0,
-      1
-     ]
-    },
-    {
-     "date": "2025-04-02",
-     "comp": "Championship",
-     "home": "Derby County",
-     "away": "Preston NE",
-     "hid": 342,
-     "s": [
-      2,
-      0
-     ]
-    },
-    {
-     "date": "2024-11-23",
-     "comp": "Championship",
-     "home": "Preston NE",
-     "away": "Derby County",
-     "hid": 1081,
-     "s": [
-      1,
-      1
-     ]
-    },
-    {
-     "date": "2022-04-02",
-     "comp": "Championship",
-     "home": "Derby County",
-     "away": "Preston NE",
-     "hid": 342,
-     "s": [
-      1,
-      0
-     ]
-    },
-    {
-     "date": "2021-10-16",
-     "comp": "Championship",
-     "home": "Preston NE",
-     "away": "Derby County",
-     "hid": 1081,
-     "s": [
-      0,
-      0
-     ]
-    },
-    {
-     "date": "2021-04-20",
-     "comp": "Championship",
-     "home": "Preston NE",
-     "away": "Derby County",
-     "hid": 1081,
-     "s": [
-      3,
-      0
-     ]
-    },
-    {
-     "date": "2020-12-26",
-     "comp": "Championship",
-     "home": "Derby County",
-     "away": "Preston NE",
-     "hid": 342,
-     "s": [
-      0,
-      1
-     ]
-    },
-    {
-     "date": "2020-07-01",
-     "comp": "Championship",
-     "home": "Preston NE",
-     "away": "Derby County",
-     "hid": 1081,
-     "s": [
-      0,
-      1
-     ]
-    }
-   ],
-   "info": [
-    {
-     "pos": 24,
-     "pts": 15,
-     "played": 22,
-     "form": [
-      {
-       "r": "G",
-       "s": "1-1",
-       "opp": "Norwich",
-       "ha": "T"
-      },
-      {
-       "r": "G",
-       "s": "1-1",
-       "opp": "Burnley",
-       "ha": "U"
-      },
-      {
-       "r": "V",
-       "s": "0-1",
-       "opp": "Portsmouth",
-       "ha": "T"
-      },
-      {
-       "r": "V",
-       "s": "1-3",
-       "opp": "Middlesbrough",
-       "ha": "T"
-      },
-      {
-       "r": "G",
-       "s": "1-1",
-       "opp": "Swansea",
-       "ha": "U"
-      }
-     ]
-    },
-    {
-     "pos": 21,
-     "pts": 19,
-     "played": 22,
-     "form": [
-      {
-       "r": "G",
-       "s": "0-0",
-       "opp": "Watford",
-       "ha": "T"
-      },
-      {
-       "r": "G",
-       "s": "1-1",
-       "opp": "Middlesbrough",
-       "ha": "U"
-      },
-      {
-       "r": "W",
-       "s": "3-0",
-       "opp": "Bristol City",
-       "ha": "T"
-      },
-      {
-       "r": "W",
-       "s": "1-0",
-       "opp": "Blackburn",
-       "ha": "U"
-      },
-      {
-       "r": "G",
-       "s": "1-1",
-       "opp": "Lincoln City",
-       "ha": "T"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": 562036,
-   "comp": "ELC",
-   "date": "2026-12-26T15:00:00Z",
-   "matchday": 23,
-   "stage": "REGULAR_SEASON",
-   "home": "Charlton Athletic FC",
-   "away": "Southampton FC",
-   "home_short": "Charlton",
-   "away_short": "Southampton",
-   "home_games": 68,
-   "away_games": 70,
-   "xg": [
-    1.031,
-    1.511
-   ],
-   "model": {
-    "home": 0.2583,
-    "draw": 0.2582,
-    "away": 0.4835,
-    "over25": 0.4669,
-    "btts": 0.5013,
-    "top_scores": [
-     [
-      "1-1",
-      0.1226
-     ],
-     [
-      "0-1",
-      0.1189
-     ],
-     [
-      "1-2",
-      0.0926
-     ],
-     [
-      "0-2",
-      0.0899
-     ],
-     [
-      "1-0",
-      0.0811
-     ]
-    ]
-   },
-   "market": {
-    "home": 0.2498,
-    "draw": 0.2508,
-    "away": 0.4994,
-    "books": 22,
-    "over25": 0.5761
-   },
-   "home_id": 348,
-   "h2h": [
-    {
-     "date": "2026-02-21",
-     "comp": "Championship",
-     "home": "Southampton",
-     "away": "Charlton",
-     "hid": 340,
-     "s": [
-      1,
-      1
-     ]
-    },
-    {
-     "date": "2025-11-22",
-     "comp": "Championship",
-     "home": "Charlton",
-     "away": "Southampton",
-     "hid": 348,
-     "s": [
-      1,
-      5
-     ]
-    }
-   ],
-   "info": [
-    {
-     "pos": 17,
-     "pts": 25,
-     "played": 22,
-     "form": [
-      {
-       "r": "V",
-       "s": "0-1",
-       "opp": "Blackburn",
-       "ha": "U"
-      },
-      {
-       "r": "W",
-       "s": "2-1",
-       "opp": "Birmingham",
-       "ha": "T"
-      },
-      {
-       "r": "V",
-       "s": "0-2",
-       "opp": "Wrexham",
-       "ha": "U"
-      },
-      {
-       "r": "G",
-       "s": "1-1",
-       "opp": "Swansea",
-       "ha": "T"
-      },
-      {
-       "r": "G",
-       "s": "1-1",
-       "opp": "Millwall",
-       "ha": "U"
-      }
-     ]
-    },
-    {
-     "pos": 6,
-     "pts": 35,
-     "played": 22,
-     "form": [
-      {
-       "r": "W",
-       "s": "2-0",
-       "opp": "Middlesbrough",
-       "ha": "T"
-      },
-      {
-       "r": "V",
-       "s": "1-4",
-       "opp": "Wolverhampton",
-       "ha": "U"
-      },
-      {
-       "r": "G",
-       "s": "1-1",
-       "opp": "Burnley",
-       "ha": "T"
-      },
-      {
-       "r": "V",
-       "s": "1-4",
-       "opp": "Cardiff",
-       "ha": "U"
-      },
-      {
-       "r": "W",
-       "s": "3-2",
-       "opp": "Blackburn",
-       "ha": "T"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": 560710,
-   "comp": "PL",
-   "date": "2026-12-26T17:30:00Z",
-   "matchday": 17,
-   "stage": "REGULAR_SEASON",
-   "home": "Hull City AFC",
-   "away": "Liverpool FC",
-   "home_short": "Hull City",
-   "away_short": "Liverpool",
-   "home_games": 16,
-   "away_games": 54,
-   "xg": [
-    1.305,
-    1.022
-   ],
-   "model": {
-    "home": 0.4304,
-    "draw": 0.2781,
-    "away": 0.2915,
-    "over25": 0.4111,
-    "btts": 0.4665,
-    "top_scores": [
-     [
-      "1-1",
-      0.1301
-     ],
-     [
-      "1-0",
-      0.1274
-     ],
-     [
-      "0-1",
-      0.0997
-     ],
-     [
-      "0-0",
-      0.0976
-     ],
-     [
-      "2-1",
-      0.0849
-     ]
-    ]
-   },
-   "market": {
-    "home": 0.1684,
-    "draw": 0.1994,
-    "away": 0.6322,
-    "books": 25,
-    "over25": 0.6728
-   },
-   "home_id": 322,
-   "h2h": [],
-   "info": [
-    {
-     "pos": 9,
-     "pts": 24,
-     "played": 16,
-     "form": [
-      {
-       "r": "W",
-       "s": "3-2",
-       "opp": "Crystal Palace",
-       "ha": "U"
-      },
-      {
-       "r": "G",
-       "s": "1-1",
-       "opp": "Nottingham",
-       "ha": "T"
-      },
-      {
-       "r": "W",
-       "s": "2-0",
-       "opp": "Bournemouth",
-       "ha": "U"
-      },
-      {
-       "r": "W",
-       "s": "2-0",
-       "opp": "Tottenham",
-       "ha": "T"
-      },
-      {
-       "r": "V",
-       "s": "1-2",
-       "opp": "Man City",
-       "ha": "U"
-      }
-     ]
-    },
-    {
-     "pos": 4,
-     "pts": 29,
-     "played": 16,
-     "form": [
-      {
-       "r": "G",
-       "s": "1-1",
-       "opp": "Everton",
-       "ha": "U"
-      },
-      {
-       "r": "W",
-       "s": "2-1",
-       "opp": "Sunderland",
-       "ha": "T"
-      },
-      {
-       "r": "V",
-       "s": "0-3",
-       "opp": "Chelsea",
-       "ha": "U"
-      },
-      {
-       "r": "G",
-       "s": "0-0",
-       "opp": "Leeds United",
-       "ha": "T"
-      },
-      {
-       "r": "W",
-       "s": "2-1",
-       "opp": "Tottenham",
-       "ha": "T"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": 560707,
-   "comp": "PL",
-   "date": "2026-12-26T20:00:00Z",
-   "matchday": 17,
-   "stage": "REGULAR_SEASON",
-   "home": "Newcastle United FC",
-   "away": "Manchester City FC",
-   "home_short": "Newcastle",
-   "away_short": "Man City",
-   "home_games": 54,
-   "away_games": 54,
-   "xg": [
-    1.48,
-    1.601
-   ],
-   "model": {
-    "home": 0.3543,
-    "draw": 0.2388,
-    "away": 0.4068,
-    "over25": 0.5949,
-    "btts": 0.6167,
-    "top_scores": [
-     [
-      "1-1",
-      0.1088
-     ],
-     [
-      "1-2",
-      0.0871
-     ],
-     [
-      "2-1",
-      0.0805
-     ],
-     [
-      "0-1",
-      0.0735
-     ],
-     [
-      "1-0",
-      0.0679
-     ]
-    ]
-   },
-   "market": {
-    "home": 0.2573,
-    "draw": 0.241,
-    "away": 0.5017,
-    "books": 25,
-    "over25": 0.6185
-   },
-   "home_id": 67,
-   "h2h": [
-    {
-     "date": "2026-02-21",
-     "comp": "Premier League",
-     "home": "Man City",
-     "away": "Newcastle",
-     "hid": 65,
-     "s": [
-      2,
-      1
-     ]
-    },
-    {
-     "date": "2025-11-22",
-     "comp": "Premier League",
-     "home": "Newcastle",
-     "away": "Man City",
-     "hid": 67,
-     "s": [
-      2,
-      1
-     ]
-    },
-    {
-     "date": "2025-02-15",
-     "comp": "Premier League",
-     "home": "Man City",
-     "away": "Newcastle",
-     "hid": 65,
-     "s": [
-      4,
-      0
-     ]
-    },
-    {
-     "date": "2024-09-28",
-     "comp": "Premier League",
-     "home": "Newcastle",
-     "away": "Man City",
-     "hid": 67,
-     "s": [
-      1,
-      1
-     ]
-    },
-    {
-     "date": "2024-01-13",
-     "comp": "Premier League",
-     "home": "Newcastle",
-     "away": "Man City",
-     "hid": 67,
-     "s": [
-      2,
-      3
-     ]
-    }
-   ],
-   "info": [
-    {
-     "pos": 8,
-     "pts": 25,
-     "played": 16,
-     "form": [
-      {
-       "r": "W",
-       "s": "1-0",
-       "opp": "Brighton Hove",
-       "ha": "U"
-      },
-      {
-       "r": "W",
-       "s": "2-1",
-       "opp": "Man United",
-       "ha": "T"
-      },
-      {
-       "r": "V",
-       "s": "0-1",
-       "opp": "Sunderland",
-       "ha": "T"
-      },
-      {
-       "r": "W",
-       "s": "3-0",
-       "opp": "Ipswich Town",
-       "ha": "U"
-      },
-      {
-       "r": "W",
-       "s": "4-1",
-       "opp": "Brentford",
-       "ha": "U"
-      }
-     ]
-    },
-    {
-     "pos": 2,
-     "pts": 31,
-     "played": 16,
-     "form": [
-      {
-       "r": "G",
-       "s": "2-2",
-       "opp": "Arsenal",
-       "ha": "U"
-      },
-      {
-       "r": "W",
-       "s": "2-0",
-       "opp": "Leeds United",
-       "ha": "T"
-      },
-      {
-       "r": "G",
-       "s": "1-1",
-       "opp": "Brentford",
-       "ha": "U"
-      },
-      {
-       "r": "G",
-       "s": "3-3",
-       "opp": "Chelsea",
-       "ha": "T"
-      },
-      {
-       "r": "W",
-       "s": "2-1",
-       "opp": "Hull City",
-       "ha": "T"
-      }
-     ]
-    }
-   ]
-  },
-  {
    "id": 560706,
    "comp": "PL",
    "date": "2026-12-27T14:00:00Z",
@@ -3581,49 +65,49 @@
    "away_games": 54,
    "xg": [
     1.519,
-    2.2
+    2.231
    ],
    "model": {
-    "home": 0.2642,
-    "draw": 0.2042,
-    "away": 0.5316,
-    "over25": 0.7179,
-    "btts": 0.6946,
+    "home": 0.2597,
+    "draw": 0.2024,
+    "away": 0.5379,
+    "over25": 0.7229,
+    "btts": 0.6972,
     "top_scores": [
      [
       "1-2",
-      0.0892
+      0.0889
      ],
      [
       "1-1",
-      0.081
+      0.0797
      ],
      [
       "2-2",
-      0.0677
+      0.0675
      ],
      [
       "1-3",
-      0.0654
+      0.0661
      ],
      [
       "2-1",
-      0.0616
+      0.0605
      ]
     ]
    },
    "market": {
-    "home": 0.202,
-    "draw": 0.2224,
-    "away": 0.5755,
+    "home": 0.199,
+    "draw": 0.2331,
+    "away": 0.5679,
     "books": 25,
-    "over25": 0.606
+    "over25": 0.5611
    },
    "home_id": 1076,
    "h2h": [],
    "info": [
     {
-     "pos": 15,
+     "pos": 16,
      "pts": 16,
      "played": 16,
      "form": [
@@ -3711,44 +195,44 @@
    "home_games": 54,
    "away_games": 54,
    "xg": [
-    1.515,
-    1.479
+    1.516,
+    1.509
    ],
    "model": {
-    "home": 0.3863,
-    "draw": 0.2432,
-    "away": 0.3704,
-    "over25": 0.5756,
-    "btts": 0.6025,
+    "home": 0.3805,
+    "draw": 0.2418,
+    "away": 0.3776,
+    "over25": 0.5825,
+    "btts": 0.6079,
     "top_scores": [
      [
       "1-1",
-      0.1122
+      0.1111
      ],
      [
       "2-1",
-      0.085
+      0.0842
      ],
      [
       "1-2",
-      0.083
+      0.0838
      ],
      [
       "1-0",
-      0.0759
+      0.0736
      ],
      [
       "0-1",
-      0.0741
+      0.0733
      ]
     ]
    },
    "market": {
-    "home": 0.4647,
-    "draw": 0.2536,
-    "away": 0.2817,
+    "home": 0.461,
+    "draw": 0.2567,
+    "away": 0.2823,
     "books": 25,
-    "over25": 0.587
+    "over25": 0.5925
    },
    "home_id": 66,
    "h2h": [
@@ -3920,44 +404,44 @@
    "home_games": 54,
    "away_games": 54,
    "xg": [
-    0.999,
-    2.243
+    1.0,
+    2.26
    ],
    "model": {
-    "home": 0.1555,
-    "draw": 0.1898,
-    "away": 0.6547,
-    "over25": 0.6288,
-    "btts": 0.5647,
+    "home": 0.1539,
+    "draw": 0.1884,
+    "away": 0.6577,
+    "over25": 0.6323,
+    "btts": 0.566,
     "top_scores": [
      [
       "0-2",
-      0.0983
+      0.0981
      ],
      [
       "1-2",
-      0.0982
+      0.098
      ],
      [
       "0-1",
-      0.0877
+      0.0868
      ],
      [
       "1-1",
-      0.0876
+      0.0868
      ],
      [
       "0-3",
-      0.0735
+      0.0739
      ]
     ]
    },
    "market": {
-    "home": 0.1268,
-    "draw": 0.1914,
-    "away": 0.6818,
+    "home": 0.1238,
+    "draw": 0.1921,
+    "away": 0.6841,
     "books": 25,
-    "over25": 0.6015
+    "over25": 0.5942
    },
    "home_id": 354,
    "h2h": [
@@ -4052,7 +536,7 @@
    ],
    "info": [
     {
-     "pos": 18,
+     "pos": 19,
      "pts": 12,
      "played": 16,
      "form": [
@@ -4137,38 +621,38 @@
    "away": "Blackburn Rovers FC",
    "home_short": "Wrexham",
    "away_short": "Blackburn",
-   "home_games": 68,
-   "away_games": 68,
+   "home_games": 69,
+   "away_games": 69,
    "xg": [
-    1.514,
-    0.954
+    1.574,
+    0.92
    ],
    "model": {
-    "home": 0.5027,
-    "draw": 0.2592,
-    "away": 0.2381,
-    "over25": 0.4478,
-    "btts": 0.4795,
+    "home": 0.5266,
+    "draw": 0.2531,
+    "away": 0.2203,
+    "over25": 0.4545,
+    "btts": 0.4767,
     "top_scores": [
      [
       "1-0",
-      0.1283
+      0.13
      ],
      [
       "1-1",
-      0.1224
+      0.1196
      ],
      [
       "2-0",
-      0.0971
+      0.1023
      ],
      [
       "2-1",
-      0.0927
+      0.0941
      ],
      [
       "0-0",
-      0.0848
+      0.0826
      ]
     ]
    },
@@ -4217,16 +701,10 @@
    ],
    "info": [
     {
-     "pos": 12,
-     "pts": 32,
-     "played": 22,
+     "pos": 10,
+     "pts": 35,
+     "played": 23,
      "form": [
-      {
-       "r": "W",
-       "s": "1-0",
-       "opp": "Portsmouth",
-       "ha": "T"
-      },
       {
        "r": "G",
        "s": "1-1",
@@ -4250,20 +728,20 @@
        "s": "2-1",
        "opp": "QPR",
        "ha": "T"
+      },
+      {
+       "r": "W",
+       "s": "2-1",
+       "opp": "Stoke",
+       "ha": "U"
       }
      ]
     },
     {
      "pos": 15,
      "pts": 29,
-     "played": 22,
+     "played": 23,
      "form": [
-      {
-       "r": "W",
-       "s": "1-0",
-       "opp": "Charlton",
-       "ha": "T"
-      },
       {
        "r": "V",
        "s": "1-3",
@@ -4287,6 +765,12 @@
        "s": "2-3",
        "opp": "Southampton",
        "ha": "U"
+      },
+      {
+       "r": "V",
+       "s": "0-2",
+       "opp": "Birmingham",
+       "ha": "T"
       }
      ]
     }
@@ -4302,47 +786,47 @@
    "away": "Leeds United FC",
    "home_short": "Hull City",
    "away_short": "Leeds United",
-   "home_games": 16,
-   "away_games": 54,
+   "home_games": 17,
+   "away_games": 55,
    "xg": [
-    1.099,
-    0.916
+    1.116,
+    0.89
    ],
    "model": {
-    "home": 0.3948,
-    "draw": 0.3054,
-    "away": 0.2998,
-    "over25": 0.3274,
-    "btts": 0.4,
+    "home": 0.4066,
+    "draw": 0.3052,
+    "away": 0.2882,
+    "over25": 0.325,
+    "btts": 0.3963,
     "top_scores": [
      [
       "1-0",
-      0.1465
-     ],
-     [
-      "1-1",
-      0.1342
+      0.1502
      ],
      [
       "0-0",
-      0.1333
+      0.1345
+     ],
+     [
+      "1-1",
+      0.1336
      ],
      [
       "0-1",
-      0.1222
+      0.1197
      ],
      [
       "2-0",
-      0.0805
+      0.0838
      ]
     ]
    },
    "market": {
-    "home": 0.1962,
-    "draw": 0.2588,
-    "away": 0.545,
-    "books": 22,
-    "over25": 0.4641
+    "home": 0.2104,
+    "draw": 0.2659,
+    "away": 0.5237,
+    "books": 24,
+    "over25": 0.4594
    },
    "home_id": 322,
    "h2h": [
@@ -4404,16 +888,10 @@
    ],
    "info": [
     {
-     "pos": 9,
-     "pts": 24,
-     "played": 16,
+     "pos": 8,
+     "pts": 25,
+     "played": 17,
      "form": [
-      {
-       "r": "W",
-       "s": "3-2",
-       "opp": "Crystal Palace",
-       "ha": "U"
-      },
       {
        "r": "G",
        "s": "1-1",
@@ -4437,20 +915,20 @@
        "s": "1-2",
        "opp": "Man City",
        "ha": "U"
+      },
+      {
+       "r": "G",
+       "s": "1-1",
+       "opp": "Liverpool",
+       "ha": "T"
       }
      ]
     },
     {
-     "pos": 5,
+     "pos": 6,
      "pts": 27,
-     "played": 16,
+     "played": 17,
      "form": [
-      {
-       "r": "W",
-       "s": "3-0",
-       "opp": "Coventry City",
-       "ha": "T"
-      },
       {
        "r": "V",
        "s": "0-2",
@@ -4474,6 +952,12 @@
        "s": "3-0",
        "opp": "Fulham",
        "ha": "T"
+      },
+      {
+       "r": "V",
+       "s": "0-2",
+       "opp": "Aston Villa",
+       "ha": "U"
       }
      ]
     }
@@ -4489,47 +973,47 @@
    "away": "Brighton & Hove Albion FC",
    "home_short": "Tottenham",
    "away_short": "Brighton Hove",
-   "home_games": 54,
-   "away_games": 54,
+   "home_games": 55,
+   "away_games": 55,
    "xg": [
-    0.812,
-    1.271
+    0.776,
+    1.326
    ],
    "model": {
-    "home": 0.2377,
-    "draw": 0.2903,
-    "away": 0.472,
-    "over25": 0.3458,
-    "btts": 0.4,
+    "home": 0.2189,
+    "draw": 0.2843,
+    "away": 0.4968,
+    "over25": 0.3509,
+    "btts": 0.3965,
     "top_scores": [
      [
       "0-1",
-      0.1583
+      0.162
      ],
      [
       "1-1",
-      0.1285
+      0.1258
      ],
      [
       "0-0",
-      0.1246
-     ],
-     [
-      "1-0",
-      0.1011
+      0.1222
      ],
      [
       "0-2",
-      0.1006
+      0.1074
+     ],
+     [
+      "1-0",
+      0.0949
      ]
     ]
    },
    "market": {
-    "home": 0.3733,
-    "draw": 0.272,
-    "away": 0.3547,
-    "books": 22,
-    "over25": 0.5392
+    "home": 0.3391,
+    "draw": 0.2759,
+    "away": 0.385,
+    "books": 24,
+    "over25": 0.5365
    },
    "home_id": 73,
    "h2h": [
@@ -4646,16 +1130,10 @@
    ],
    "info": [
     {
-     "pos": 12,
-     "pts": 20,
-     "played": 16,
+     "pos": 11,
+     "pts": 23,
+     "played": 17,
      "form": [
-      {
-       "r": "W",
-       "s": "2-0",
-       "opp": "Sunderland",
-       "ha": "U"
-      },
       {
        "r": "G",
        "s": "1-1",
@@ -4679,20 +1157,20 @@
        "s": "1-2",
        "opp": "Liverpool",
        "ha": "U"
+      },
+      {
+       "r": "W",
+       "s": "1-0",
+       "opp": "Bournemouth",
+       "ha": "T"
       }
      ]
     },
     {
      "pos": 3,
-     "pts": 30,
-     "played": 16,
+     "pts": 33,
+     "played": 17,
      "form": [
-      {
-       "r": "V",
-       "s": "0-1",
-       "opp": "Newcastle",
-       "ha": "T"
-      },
       {
        "r": "G",
        "s": "0-0",
@@ -4716,6 +1194,12 @@
        "s": "4-0",
        "opp": "Ipswich Town",
        "ha": "T"
+      },
+      {
+       "r": "W",
+       "s": "4-0",
+       "opp": "Fulham",
+       "ha": "U"
       }
      ]
     }
@@ -4731,38 +1215,38 @@
    "away": "Preston North End FC",
    "home_short": "West Brom",
    "away_short": "Preston NE",
-   "home_games": 68,
-   "away_games": 68,
+   "home_games": 69,
+   "away_games": 69,
    "xg": [
-    1.736,
-    0.727
+    1.657,
+    0.699
    ],
    "model": {
-    "home": 0.6158,
-    "draw": 0.2317,
-    "away": 0.1525,
-    "over25": 0.4467,
-    "btts": 0.4255,
+    "home": 0.6046,
+    "draw": 0.2407,
+    "away": 0.1547,
+    "over25": 0.4187,
+    "btts": 0.4069,
     "top_scores": [
      [
       "1-0",
-      0.1479
+      0.1571
      ],
      [
       "2-0",
-      0.1284
+      0.1302
      ],
      [
       "1-1",
-      0.1075
-     ],
-     [
-      "2-1",
-      0.0933
+      0.1098
      ],
      [
       "0-0",
-      0.0852
+      0.0948
+     ],
+     [
+      "2-1",
+      0.091
      ]
     ]
    },
@@ -4889,15 +1373,9 @@
    "info": [
     {
      "pos": 3,
-     "pts": 42,
-     "played": 22,
+     "pts": 43,
+     "played": 23,
      "form": [
-      {
-       "r": "W",
-       "s": "1-0",
-       "opp": "Bristol City",
-       "ha": "T"
-      },
       {
        "r": "W",
        "s": "2-0",
@@ -4921,20 +1399,20 @@
        "s": "2-0",
        "opp": "Sheffield Utd",
        "ha": "T"
+      },
+      {
+       "r": "G",
+       "s": "0-0",
+       "opp": "Lincoln City",
+       "ha": "U"
       }
      ]
     },
     {
      "pos": 24,
-     "pts": 15,
-     "played": 22,
+     "pts": 16,
+     "played": 23,
      "form": [
-      {
-       "r": "G",
-       "s": "1-1",
-       "opp": "Norwich",
-       "ha": "T"
-      },
       {
        "r": "G",
        "s": "1-1",
@@ -4958,6 +1436,12 @@
        "s": "1-1",
        "opp": "Swansea",
        "ha": "U"
+      },
+      {
+       "r": "G",
+       "s": "1-1",
+       "opp": "Derby County",
+       "ha": "T"
       }
      ]
     }
@@ -4973,38 +1457,38 @@
    "away": "Sheffield United FC",
    "home_short": "Derby County",
    "away_short": "Sheffield Utd",
-   "home_games": 68,
-   "away_games": 68,
+   "home_games": 69,
+   "away_games": 69,
    "xg": [
-    1.165,
-    1.424
+    1.108,
+    1.413
    ],
    "model": {
-    "home": 0.3082,
-    "draw": 0.2619,
-    "away": 0.4299,
-    "over25": 0.4788,
-    "btts": 0.5224,
+    "home": 0.2952,
+    "draw": 0.2649,
+    "away": 0.4398,
+    "over25": 0.4615,
+    "btts": 0.5067,
     "top_scores": [
      [
       "1-1",
-      0.1246
+      0.1258
      ],
      [
       "0-1",
-      0.107
-     ],
-     [
-      "1-2",
-      0.0887
+      0.1136
      ],
      [
       "1-0",
-      0.0875
+      0.089
      ],
      [
-      "0-2",
-      0.0762
+      "1-2",
+      0.0889
+     ],
+     [
+      "0-0",
+      0.0804
      ]
     ]
    },
@@ -5098,15 +1582,9 @@
    "info": [
     {
      "pos": 21,
-     "pts": 19,
-     "played": 22,
+     "pts": 20,
+     "played": 23,
      "form": [
-      {
-       "r": "G",
-       "s": "0-0",
-       "opp": "Watford",
-       "ha": "T"
-      },
       {
        "r": "G",
        "s": "1-1",
@@ -5130,20 +1608,20 @@
        "s": "1-1",
        "opp": "Lincoln City",
        "ha": "T"
+      },
+      {
+       "r": "G",
+       "s": "1-1",
+       "opp": "Preston NE",
+       "ha": "U"
       }
      ]
     },
     {
-     "pos": 10,
-     "pts": 32,
-     "played": 22,
+     "pos": 9,
+     "pts": 35,
+     "played": 23,
      "form": [
-      {
-       "r": "G",
-       "s": "1-1",
-       "opp": "QPR",
-       "ha": "U"
-      },
       {
        "r": "G",
        "s": "1-1",
@@ -5167,6 +1645,12 @@
        "s": "0-2",
        "opp": "West Brom",
        "ha": "U"
+      },
+      {
+       "r": "W",
+       "s": "1-0",
+       "opp": "Middlesbrough",
+       "ha": "T"
       }
      ]
     }
@@ -5182,38 +1666,38 @@
    "away": "Queens Park Rangers FC",
    "home_short": "Swansea",
    "away_short": "QPR",
-   "home_games": 68,
-   "away_games": 68,
+   "home_games": 69,
+   "away_games": 69,
    "xg": [
-    1.616,
-    1.189
+    1.656,
+    1.18
    ],
    "model": {
-    "home": 0.473,
-    "draw": 0.2461,
-    "away": 0.2809,
-    "over25": 0.5317,
-    "btts": 0.5573,
+    "home": 0.4847,
+    "draw": 0.2431,
+    "away": 0.2722,
+    "over25": 0.5391,
+    "btts": 0.5606,
     "top_scores": [
      [
       "1-1",
-      0.1163
+      0.1146
      ],
      [
       "1-0",
-      0.0978
+      0.0971
      ],
      [
       "2-1",
-      0.0939
+      0.0949
      ],
      [
       "2-0",
-      0.079
+      0.0804
      ],
      [
       "0-1",
-      0.0719
+      0.0692
      ]
     ]
    },
@@ -5339,16 +1823,10 @@
    ],
    "info": [
     {
-     "pos": 7,
-     "pts": 35,
-     "played": 22,
+     "pos": 6,
+     "pts": 36,
+     "played": 23,
      "form": [
-      {
-       "r": "W",
-       "s": "3-0",
-       "opp": "Cardiff",
-       "ha": "T"
-      },
       {
        "r": "W",
        "s": "4-2",
@@ -5372,20 +1850,20 @@
        "s": "1-1",
        "opp": "Preston NE",
        "ha": "T"
+      },
+      {
+       "r": "G",
+       "s": "2-2",
+       "opp": "Wolverhampton",
+       "ha": "U"
       }
      ]
     },
     {
-     "pos": 11,
-     "pts": 32,
-     "played": 22,
+     "pos": 12,
+     "pts": 33,
+     "played": 23,
      "form": [
-      {
-       "r": "G",
-       "s": "1-1",
-       "opp": "Sheffield Utd",
-       "ha": "T"
-      },
       {
        "r": "V",
        "s": "0-1",
@@ -5409,6 +1887,12 @@
        "s": "1-2",
        "opp": "Wrexham",
        "ha": "U"
+      },
+      {
+       "r": "G",
+       "s": "1-1",
+       "opp": "Bristol City",
+       "ha": "T"
       }
      ]
     }
@@ -5424,38 +1908,38 @@
    "away": "Wolverhampton Wanderers FC",
    "home_short": "Watford",
    "away_short": "Wolverhampton",
-   "home_games": 68,
-   "away_games": 22,
+   "home_games": 69,
+   "away_games": 23,
    "xg": [
-    0.966,
-    1.705
+    1.13,
+    1.846
    ],
    "model": {
-    "home": 0.2129,
-    "draw": 0.2396,
-    "away": 0.5475,
-    "over25": 0.4991,
-    "btts": 0.5067,
+    "home": 0.2313,
+    "draw": 0.2275,
+    "away": 0.5412,
+    "over25": 0.5715,
+    "btts": 0.5701,
     "top_scores": [
      [
-      "0-1",
-      0.118
-     ],
-     [
       "1-1",
-      0.114
-     ],
-     [
-      "0-2",
-      0.1006
+      0.1064
      ],
      [
       "1-2",
-      0.0971
+      0.0982
      ],
      [
-      "0-0",
-      0.0692
+      "0-1",
+      0.0941
+     ],
+     [
+      "0-2",
+      0.0869
+     ],
+     [
+      "1-3",
+      0.0604
      ]
     ]
    },
@@ -5516,15 +2000,9 @@
    "info": [
     {
      "pos": 20,
-     "pts": 20,
-     "played": 22,
+     "pts": 21,
+     "played": 23,
      "form": [
-      {
-       "r": "G",
-       "s": "0-0",
-       "opp": "Derby County",
-       "ha": "U"
-      },
       {
        "r": "V",
        "s": "1-2",
@@ -5548,20 +2026,20 @@
        "s": "3-2",
        "opp": "Bolton",
        "ha": "T"
+      },
+      {
+       "r": "G",
+       "s": "4-4",
+       "opp": "Portsmouth",
+       "ha": "U"
       }
      ]
     },
     {
      "pos": 2,
-     "pts": 42,
-     "played": 22,
+     "pts": 43,
+     "played": 23,
      "form": [
-      {
-       "r": "G",
-       "s": "0-0",
-       "opp": "Lincoln City",
-       "ha": "U"
-      },
       {
        "r": "W",
        "s": "4-1",
@@ -5585,6 +2063,12 @@
        "s": "1-3",
        "opp": "Norwich",
        "ha": "U"
+      },
+      {
+       "r": "G",
+       "s": "2-2",
+       "opp": "Swansea",
+       "ha": "T"
       }
      ]
     }
@@ -5600,30 +2084,30 @@
    "away": "Charlton Athletic FC",
    "home_short": "Norwich",
    "away_short": "Charlton",
-   "home_games": 68,
-   "away_games": 68,
+   "home_games": 69,
+   "away_games": 69,
    "xg": [
-    1.983,
-    0.934
+    1.925,
+    0.949
    ],
    "model": {
-    "home": 0.6181,
-    "draw": 0.2114,
-    "away": 0.1705,
-    "over25": 0.558,
-    "btts": 0.5234,
+    "home": 0.6019,
+    "draw": 0.2175,
+    "away": 0.1806,
+    "over25": 0.5481,
+    "btts": 0.5235,
     "top_scores": [
      [
       "1-0",
-      0.1073
+      0.1087
      ],
      [
       "2-0",
-      0.1064
+      0.1046
      ],
      [
       "1-1",
-      0.1002
+      0.1032
      ],
      [
       "2-1",
@@ -5631,7 +2115,7 @@
      ],
      [
       "3-0",
-      0.0703
+      0.0671
      ]
     ]
    },
@@ -5680,16 +2164,10 @@
    ],
    "info": [
     {
-     "pos": 9,
-     "pts": 32,
-     "played": 22,
+     "pos": 11,
+     "pts": 33,
+     "played": 23,
      "form": [
-      {
-       "r": "G",
-       "s": "1-1",
-       "opp": "Preston NE",
-       "ha": "U"
-      },
       {
        "r": "G",
        "s": "1-1",
@@ -5713,20 +2191,20 @@
        "s": "3-1",
        "opp": "Wolverhampton",
        "ha": "T"
+      },
+      {
+       "r": "G",
+       "s": "1-1",
+       "opp": "West Ham",
+       "ha": "U"
       }
      ]
     },
     {
      "pos": 17,
-     "pts": 25,
-     "played": 22,
+     "pts": 28,
+     "played": 23,
      "form": [
-      {
-       "r": "V",
-       "s": "0-1",
-       "opp": "Blackburn",
-       "ha": "U"
-      },
       {
        "r": "W",
        "s": "2-1",
@@ -5750,6 +2228,12 @@
        "s": "1-1",
        "opp": "Millwall",
        "ha": "U"
+      },
+      {
+       "r": "W",
+       "s": "2-1",
+       "opp": "Southampton",
+       "ha": "T"
       }
      ]
     }
@@ -5765,38 +2249,38 @@
    "away": "Lincoln City FC",
    "home_short": "Burnley",
    "away_short": "Lincoln City",
-   "home_games": 22,
-   "away_games": 22,
+   "home_games": 23,
+   "away_games": 23,
    "xg": [
-    1.832,
-    1.273
+    1.704,
+    1.219
    ],
    "model": {
-    "home": 0.5052,
-    "draw": 0.2287,
-    "away": 0.2662,
-    "over25": 0.5999,
-    "btts": 0.6048,
+    "home": 0.4877,
+    "draw": 0.2387,
+    "away": 0.2736,
+    "over25": 0.5594,
+    "btts": 0.5763,
     "top_scores": [
      [
       "1-1",
-      0.1045
+      0.1117
      ],
      [
       "2-1",
-      0.0957
+      0.0952
      ],
      [
       "1-0",
-      0.0821
+      0.0916
      ],
      [
       "2-0",
-      0.0752
+      0.0781
      ],
      [
       "1-2",
-      0.0666
+      0.0681
      ]
     ]
    },
@@ -5825,14 +2309,8 @@
     {
      "pos": 23,
      "pts": 17,
-     "played": 22,
+     "played": 23,
      "form": [
-      {
-       "r": "W",
-       "s": "1-0",
-       "opp": "Millwall",
-       "ha": "U"
-      },
       {
        "r": "G",
        "s": "1-1",
@@ -5856,20 +2334,20 @@
        "s": "3-3",
        "opp": "Stoke",
        "ha": "T"
+      },
+      {
+       "r": "V",
+       "s": "1-2",
+       "opp": "Bolton",
+       "ha": "U"
       }
      ]
     },
     {
      "pos": 19,
-     "pts": 21,
-     "played": 22,
+     "pts": 22,
+     "played": 23,
      "form": [
-      {
-       "r": "G",
-       "s": "0-0",
-       "opp": "Wolverhampton",
-       "ha": "T"
-      },
       {
        "r": "V",
        "s": "2-3",
@@ -5893,6 +2371,12 @@
        "s": "1-1",
        "opp": "Derby County",
        "ha": "U"
+      },
+      {
+       "r": "G",
+       "s": "0-0",
+       "opp": "West Brom",
+       "ha": "T"
       }
      ]
     }
@@ -5908,38 +2392,38 @@
    "away": "Bolton Wanderers FC",
    "home_short": "Middlesbrough",
    "away_short": "Bolton",
-   "home_games": 71,
-   "away_games": 22,
+   "home_games": 72,
+   "away_games": 23,
    "xg": [
-    2.329,
-    1.092
+    2.195,
+    1.07
    ],
    "model": {
-    "home": 0.6496,
-    "draw": 0.1862,
-    "away": 0.1641,
-    "over25": 0.6642,
-    "btts": 0.5997,
+    "home": 0.6291,
+    "draw": 0.1965,
+    "away": 0.1744,
+    "over25": 0.6337,
+    "btts": 0.584,
     "top_scores": [
      [
       "2-1",
-      0.0968
+      0.0985
      ],
      [
       "2-0",
-      0.0886
+      0.092
      ],
      [
       "1-1",
-      0.0831
+      0.0897
      ],
      [
       "1-0",
-      0.0761
+      0.0838
      ],
      [
       "3-1",
-      0.0751
+      0.072
      ]
     ]
    },
@@ -5967,14 +2451,8 @@
     {
      "pos": 1,
      "pts": 45,
-     "played": 22,
+     "played": 23,
      "form": [
-      {
-       "r": "V",
-       "s": "0-2",
-       "opp": "Southampton",
-       "ha": "U"
-      },
       {
        "r": "G",
        "s": "1-1",
@@ -5998,20 +2476,20 @@
        "s": "1-0",
        "opp": "Portsmouth",
        "ha": "T"
+      },
+      {
+       "r": "V",
+       "s": "0-1",
+       "opp": "Sheffield Utd",
+       "ha": "U"
       }
      ]
     },
     {
      "pos": 13,
-     "pts": 30,
-     "played": 22,
+     "pts": 33,
+     "played": 23,
      "form": [
-      {
-       "r": "W",
-       "s": "4-2",
-       "opp": "Birmingham",
-       "ha": "U"
-      },
       {
        "r": "W",
        "s": "3-1",
@@ -6035,6 +2513,12 @@
        "s": "2-3",
        "opp": "Watford",
        "ha": "U"
+      },
+      {
+       "r": "W",
+       "s": "2-1",
+       "opp": "Burnley",
+       "ha": "T"
       }
      ]
     }
@@ -6050,38 +2534,38 @@
    "away": "Stoke City FC",
    "home_short": "Bristol City",
    "away_short": "Stoke",
-   "home_games": 68,
-   "away_games": 68,
+   "home_games": 69,
+   "away_games": 69,
    "xg": [
-    0.999,
-    1.435
+    1.034,
+    1.418
    ],
    "model": {
-    "home": 0.2626,
-    "draw": 0.2663,
-    "away": 0.4711,
-    "over25": 0.4393,
-    "btts": 0.4814,
+    "home": 0.2749,
+    "draw": 0.2669,
+    "away": 0.4582,
+    "over25": 0.4439,
+    "btts": 0.4884,
     "top_scores": [
      [
-      "0-1",
-      0.1258
-     ],
-     [
       "1-1",
-      0.1257
+      0.1263
      ],
      [
-      "0-2",
-      0.0903
+      "0-1",
+      0.1221
      ],
      [
       "1-2",
-      0.0902
+      0.0895
      ],
      [
-      "0-0",
-      0.0876
+      "1-0",
+      0.089
+     ],
+     [
+      "0-2",
+      0.0866
      ]
     ]
    },
@@ -6208,15 +2692,9 @@
    "info": [
     {
      "pos": 22,
-     "pts": 19,
-     "played": 22,
+     "pts": 20,
+     "played": 23,
      "form": [
-      {
-       "r": "V",
-       "s": "0-1",
-       "opp": "West Brom",
-       "ha": "U"
-      },
       {
        "r": "V",
        "s": "2-4",
@@ -6240,20 +2718,20 @@
        "s": "1-4",
        "opp": "Cardiff",
        "ha": "T"
+      },
+      {
+       "r": "G",
+       "s": "1-1",
+       "opp": "QPR",
+       "ha": "U"
       }
      ]
     },
     {
      "pos": 4,
      "pts": 42,
-     "played": 22,
+     "played": 23,
      "form": [
-      {
-       "r": "V",
-       "s": "0-1",
-       "opp": "West Ham",
-       "ha": "U"
-      },
       {
        "r": "W",
        "s": "1-0",
@@ -6277,6 +2755,12 @@
        "s": "3-3",
        "opp": "Burnley",
        "ha": "U"
+      },
+      {
+       "r": "V",
+       "s": "1-2",
+       "opp": "Wrexham",
+       "ha": "T"
       }
      ]
     }
@@ -6292,38 +2776,38 @@
    "away": "Portsmouth FC",
    "home_short": "Millwall",
    "away_short": "Portsmouth",
-   "home_games": 70,
-   "away_games": 68,
+   "home_games": 71,
+   "away_games": 69,
    "xg": [
-    1.244,
-    0.995
+    1.351,
+    1.036
    ],
    "model": {
-    "home": 0.4193,
-    "draw": 0.2854,
-    "away": 0.2953,
-    "over25": 0.3876,
-    "btts": 0.4485,
+    "home": 0.4396,
+    "draw": 0.2732,
+    "away": 0.2873,
+    "over25": 0.427,
+    "btts": 0.4781,
     "top_scores": [
      [
-      "1-0",
-      0.1326
-     ],
-     [
       "1-1",
-      0.1319
+      0.1286
      ],
      [
-      "0-0",
-      0.1066
+      "1-0",
+      0.1241
      ],
      [
       "0-1",
-      0.1061
+      0.0952
      ],
      [
-      "2-0",
-      0.0824
+      "0-0",
+      0.0919
+     ],
+     [
+      "2-1",
+      0.0869
      ]
     ]
    },
@@ -6395,15 +2879,9 @@
    "info": [
     {
      "pos": 18,
-     "pts": 24,
-     "played": 22,
+     "pts": 27,
+     "played": 23,
      "form": [
-      {
-       "r": "V",
-       "s": "0-1",
-       "opp": "Burnley",
-       "ha": "T"
-      },
       {
        "r": "W",
        "s": "2-1",
@@ -6427,20 +2905,20 @@
        "s": "1-1",
        "opp": "Charlton",
        "ha": "T"
+      },
+      {
+       "r": "W",
+       "s": "1-0",
+       "opp": "Cardiff",
+       "ha": "U"
       }
      ]
     },
     {
      "pos": 14,
-     "pts": 29,
-     "played": 22,
+     "pts": 30,
+     "played": 23,
      "form": [
-      {
-       "r": "V",
-       "s": "0-1",
-       "opp": "Wrexham",
-       "ha": "U"
-      },
       {
        "r": "V",
        "s": "0-2",
@@ -6464,6 +2942,12 @@
        "s": "0-1",
        "opp": "Middlesbrough",
        "ha": "U"
+      },
+      {
+       "r": "G",
+       "s": "4-4",
+       "opp": "Watford",
+       "ha": "T"
       }
      ]
     }
@@ -6479,38 +2963,38 @@
    "away": "Cardiff City FC",
    "home_short": "Birmingham",
    "away_short": "Cardiff",
-   "home_games": 68,
-   "away_games": 22,
+   "home_games": 69,
+   "away_games": 23,
    "xg": [
-    2.199,
-    1.459
+    2.187,
+    1.331
    ],
    "model": {
-    "home": 0.5441,
-    "draw": 0.2039,
-    "away": 0.252,
-    "over25": 0.7073,
-    "btts": 0.6823,
+    "home": 0.5691,
+    "draw": 0.2033,
+    "away": 0.2276,
+    "over25": 0.6826,
+    "btts": 0.6533,
     "top_scores": [
      [
       "2-1",
-      0.091
+      0.0944
      ],
      [
       "1-1",
-      0.0827
-     ],
-     [
-      "3-1",
-      0.0667
-     ],
-     [
-      "2-2",
-      0.0663
+      0.0863
      ],
      [
       "2-0",
-      0.0624
+      0.0709
+     ],
+     [
+      "3-1",
+      0.0688
+     ],
+     [
+      "1-0",
+      0.0648
      ]
     ]
    },
@@ -6625,15 +3109,9 @@
    "info": [
     {
      "pos": 5,
-     "pts": 36,
-     "played": 22,
+     "pts": 39,
+     "played": 23,
      "form": [
-      {
-       "r": "V",
-       "s": "2-4",
-       "opp": "Bolton",
-       "ha": "T"
-      },
       {
        "r": "V",
        "s": "1-2",
@@ -6657,20 +3135,20 @@
        "s": "0-2",
        "opp": "West Ham",
        "ha": "T"
+      },
+      {
+       "r": "W",
+       "s": "2-0",
+       "opp": "Blackburn",
+       "ha": "U"
       }
      ]
     },
     {
      "pos": 16,
      "pts": 28,
-     "played": 22,
+     "played": 23,
      "form": [
-      {
-       "r": "V",
-       "s": "0-3",
-       "opp": "Swansea",
-       "ha": "U"
-      },
       {
        "r": "W",
        "s": "3-2",
@@ -6694,6 +3172,12 @@
        "s": "4-1",
        "opp": "Bristol City",
        "ha": "U"
+      },
+      {
+       "r": "V",
+       "s": "0-1",
+       "opp": "Millwall",
+       "ha": "T"
       }
      ]
     }
@@ -6709,47 +3193,47 @@
    "away": "Manchester City FC",
    "home_short": "Everton",
    "away_short": "Man City",
-   "home_games": 54,
-   "away_games": 54,
+   "home_games": 55,
+   "away_games": 55,
    "xg": [
-    1.185,
-    1.747
+    1.106,
+    1.838
    ],
    "model": {
-    "home": 0.2589,
-    "draw": 0.2357,
-    "away": 0.5054,
-    "over25": 0.5614,
-    "btts": 0.5733,
+    "home": 0.227,
+    "draw": 0.2281,
+    "away": 0.5449,
+    "over25": 0.5641,
+    "btts": 0.5626,
     "top_scores": [
      [
       "1-1",
-      0.1103
+      0.107
      ],
      [
       "1-2",
-      0.0964
+      0.0984
      ],
      [
       "0-1",
-      0.0931
+      0.0968
      ],
      [
       "0-2",
-      0.0813
+      0.0889
      ],
      [
-      "2-1",
-      0.0654
+      "1-3",
+      0.0603
      ]
     ]
    },
    "market": {
-    "home": 0.2007,
-    "draw": 0.229,
-    "away": 0.5703,
-    "books": 22,
-    "over25": 0.592
+    "home": 0.2017,
+    "draw": 0.2287,
+    "away": 0.5696,
+    "books": 24,
+    "over25": 0.5924
    },
    "home_id": 62,
    "h2h": [
@@ -6868,14 +3352,8 @@
     {
      "pos": 14,
      "pts": 18,
-     "played": 16,
+     "played": 17,
      "form": [
-      {
-       "r": "G",
-       "s": "1-1",
-       "opp": "Liverpool",
-       "ha": "T"
-      },
       {
        "r": "V",
        "s": "1-2",
@@ -6899,20 +3377,20 @@
        "s": "1-2",
        "opp": "Nottingham",
        "ha": "U"
+      },
+      {
+       "r": "V",
+       "s": "0-2",
+       "opp": "Sunderland",
+       "ha": "T"
       }
      ]
     },
     {
      "pos": 2,
-     "pts": 31,
-     "played": 16,
+     "pts": 34,
+     "played": 17,
      "form": [
-      {
-       "r": "G",
-       "s": "2-2",
-       "opp": "Arsenal",
-       "ha": "U"
-      },
       {
        "r": "W",
        "s": "2-0",
@@ -6936,6 +3414,12 @@
        "s": "2-1",
        "opp": "Hull City",
        "ha": "T"
+      },
+      {
+       "r": "W",
+       "s": "2-1",
+       "opp": "Newcastle",
+       "ha": "U"
       }
      ]
     }
@@ -6951,38 +3435,38 @@
    "away": "West Ham United FC",
    "home_short": "Southampton",
    "away_short": "West Ham",
-   "home_games": 70,
-   "away_games": 22,
+   "home_games": 71,
+   "away_games": 23,
    "xg": [
-    1.75,
-    1.404
+    1.697,
+    1.422
    ],
    "model": {
-    "home": 0.4577,
-    "draw": 0.2325,
-    "away": 0.3098,
-    "over25": 0.6104,
-    "btts": 0.6233,
+    "home": 0.4414,
+    "draw": 0.2353,
+    "away": 0.3232,
+    "over25": 0.603,
+    "btts": 0.6198,
     "top_scores": [
      [
       "1-1",
-      0.1049
+      0.1067
      ],
      [
       "2-1",
-      0.0917
-     ],
-     [
-      "1-0",
-      0.0747
+      0.0905
      ],
      [
       "1-2",
-      0.0736
+      0.0759
      ],
      [
-      "2-0",
-      0.0653
+      "1-0",
+      0.075
+     ],
+     [
+      "2-2",
+      0.0644
      ]
     ]
    },
@@ -7086,16 +3570,10 @@
    ],
    "info": [
     {
-     "pos": 6,
+     "pos": 8,
      "pts": 35,
-     "played": 22,
+     "played": 23,
      "form": [
-      {
-       "r": "W",
-       "s": "2-0",
-       "opp": "Middlesbrough",
-       "ha": "T"
-      },
       {
        "r": "V",
        "s": "1-4",
@@ -7119,20 +3597,20 @@
        "s": "3-2",
        "opp": "Blackburn",
        "ha": "T"
+      },
+      {
+       "r": "V",
+       "s": "1-2",
+       "opp": "Charlton",
+       "ha": "U"
       }
      ]
     },
     {
-     "pos": 8,
-     "pts": 34,
-     "played": 22,
+     "pos": 7,
+     "pts": 35,
+     "played": 23,
      "form": [
-      {
-       "r": "W",
-       "s": "1-0",
-       "opp": "Stoke",
-       "ha": "T"
-      },
       {
        "r": "G",
        "s": "1-1",
@@ -7156,6 +3634,12 @@
        "s": "2-0",
        "opp": "Birmingham",
        "ha": "U"
+      },
+      {
+       "r": "G",
+       "s": "1-1",
+       "opp": "Norwich",
+       "ha": "T"
       }
      ]
     }
@@ -7171,47 +3655,47 @@
    "away": "Arsenal FC",
    "home_short": "Fulham",
    "away_short": "Arsenal",
-   "home_games": 54,
+   "home_games": 55,
    "away_games": 54,
    "xg": [
-    0.782,
-    1.561
+    0.758,
+    1.721
    ],
    "model": {
-    "home": 0.187,
-    "draw": 0.2543,
-    "away": 0.5588,
-    "over25": 0.4153,
-    "btts": 0.4285,
+    "home": 0.1617,
+    "draw": 0.2345,
+    "away": 0.6039,
+    "over25": 0.4509,
+    "btts": 0.4365,
     "top_scores": [
      [
       "0-1",
-      0.1499
-     ],
-     [
-      "1-1",
-      0.1172
+      0.1442
      ],
      [
       "0-2",
-      0.1171
+      0.1241
      ],
      [
-      "0-0",
-      0.096
+      "1-1",
+      0.1094
      ],
      [
       "1-2",
-      0.0915
+      0.0941
+     ],
+     [
+      "0-0",
+      0.0838
      ]
     ]
    },
    "market": {
-    "home": 0.1729,
-    "draw": 0.2288,
-    "away": 0.5983,
-    "books": 22,
-    "over25": 0.5414
+    "home": 0.1529,
+    "draw": 0.2145,
+    "away": 0.6325,
+    "books": 23,
+    "over25": 0.5527
    },
    "home_id": 63,
    "h2h": [
@@ -7330,14 +3814,8 @@
     {
      "pos": 17,
      "pts": 13,
-     "played": 16,
+     "played": 17,
      "form": [
-      {
-       "r": "V",
-       "s": "1-2",
-       "opp": "Bournemouth",
-       "ha": "T"
-      },
       {
        "r": "G",
        "s": "1-1",
@@ -7361,6 +3839,12 @@
        "s": "0-3",
        "opp": "Leeds United",
        "ha": "U"
+      },
+      {
+       "r": "V",
+       "s": "0-4",
+       "opp": "Brighton Hove",
+       "ha": "T"
       }
      ]
     },
@@ -7414,46 +3898,46 @@
    "home_short": "Coventry City",
    "away_short": "Brentford",
    "home_games": 16,
-   "away_games": 54,
+   "away_games": 55,
    "xg": [
-    1.101,
-    2.22
+    1.054,
+    2.099
    ],
    "model": {
-    "home": 0.1776,
-    "draw": 0.1955,
-    "away": 0.6269,
-    "over25": 0.6446,
-    "btts": 0.5948,
+    "home": 0.1821,
+    "draw": 0.2043,
+    "away": 0.6136,
+    "over25": 0.6102,
+    "btts": 0.5716,
     "top_scores": [
      [
       "1-2",
-      0.098
-     ],
-     [
-      "0-2",
-      0.089
+      0.0992
      ],
      [
       "1-1",
-      0.0883
+      0.0945
+     ],
+     [
+      "0-2",
+      0.0941
      ],
      [
       "0-1",
-      0.0802
+      0.0897
      ],
      [
       "1-3",
-      0.0725
+      0.0694
      ]
     ]
    },
    "market": {
-    "home": 0.2437,
-    "draw": 0.2383,
-    "away": 0.518,
-    "books": 22,
-    "over25": 0.5966
+    "home": 0.2463,
+    "draw": 0.2397,
+    "away": 0.5141,
+    "books": 23,
+    "over25": 0.5978
    },
    "home_id": 1076,
    "h2h": [
@@ -7482,7 +3966,7 @@
    ],
    "info": [
     {
-     "pos": 15,
+     "pos": 16,
      "pts": 16,
      "played": 16,
      "form": [
@@ -7519,16 +4003,10 @@
      ]
     },
     {
-     "pos": 6,
-     "pts": 25,
-     "played": 16,
+     "pos": 7,
+     "pts": 26,
+     "played": 17,
      "form": [
-      {
-       "r": "W",
-       "s": "4-0",
-       "opp": "Man United",
-       "ha": "U"
-      },
       {
        "r": "G",
        "s": "1-1",
@@ -7552,6 +4030,12 @@
        "s": "1-4",
        "opp": "Newcastle",
        "ha": "T"
+      },
+      {
+       "r": "G",
+       "s": "0-0",
+       "opp": "Ipswich Town",
+       "ha": "U"
       }
      ]
     }
@@ -7567,47 +4051,47 @@
    "away": "Nottingham Forest FC",
    "home_short": "Newcastle",
    "away_short": "Nottingham",
-   "home_games": 54,
+   "home_games": 55,
    "away_games": 54,
    "xg": [
-    1.546,
-    1.093
+    1.526,
+    1.126
    ],
    "model": {
-    "home": 0.4776,
-    "draw": 0.2538,
-    "away": 0.2686,
-    "over25": 0.4914,
-    "btts": 0.5232,
+    "home": 0.4649,
+    "draw": 0.2548,
+    "away": 0.2803,
+    "over25": 0.4946,
+    "btts": 0.5288,
     "top_scores": [
      [
       "1-1",
-      0.1207
+      0.1211
      ],
      [
       "1-0",
-      0.1104
+      0.1076
      ],
      [
       "2-1",
-      0.0933
+      0.0924
      ],
      [
       "2-0",
-      0.0853
+      0.0821
      ],
      [
       "0-1",
-      0.0781
+      0.0794
      ]
     ]
    },
    "market": {
-    "home": 0.4484,
-    "draw": 0.2644,
-    "away": 0.2872,
-    "books": 22,
-    "over25": 0.5332
+    "home": 0.4444,
+    "draw": 0.2661,
+    "away": 0.2895,
+    "books": 23,
+    "over25": 0.5336
    },
    "home_id": 67,
    "h2h": [
@@ -7702,16 +4186,10 @@
    ],
    "info": [
     {
-     "pos": 8,
+     "pos": 9,
      "pts": 25,
-     "played": 16,
+     "played": 17,
      "form": [
-      {
-       "r": "W",
-       "s": "1-0",
-       "opp": "Brighton Hove",
-       "ha": "U"
-      },
       {
        "r": "W",
        "s": "2-1",
@@ -7735,6 +4213,12 @@
        "s": "4-1",
        "opp": "Brentford",
        "ha": "U"
+      },
+      {
+       "r": "V",
+       "s": "1-2",
+       "opp": "Man City",
+       "ha": "T"
       }
      ]
     },
@@ -7788,46 +4272,46 @@
    "home_short": "Man United",
    "away_short": "Sunderland",
    "home_games": 54,
-   "away_games": 54,
+   "away_games": 55,
    "xg": [
-    1.677,
-    1.209
+    1.607,
+    1.284
    ],
    "model": {
-    "home": 0.4834,
-    "draw": 0.2409,
-    "away": 0.2757,
-    "over25": 0.551,
-    "btts": 0.5705,
+    "home": 0.4496,
+    "draw": 0.2446,
+    "away": 0.3057,
+    "over25": 0.552,
+    "btts": 0.5781,
     "top_scores": [
      [
       "1-1",
-      0.1131
+      0.1146
      ],
      [
       "2-1",
-      0.0949
+      0.0921
      ],
      [
       "1-0",
-      0.0935
-     ],
-     [
-      "2-0",
-      0.0784
+      0.0892
      ],
      [
       "1-2",
-      0.0684
+      0.0735
+     ],
+     [
+      "2-0",
+      0.0717
      ]
     ]
    },
    "market": {
-    "home": 0.5815,
-    "draw": 0.2338,
-    "away": 0.1848,
-    "books": 22,
-    "over25": 0.5481
+    "home": 0.5808,
+    "draw": 0.2323,
+    "away": 0.187,
+    "books": 23,
+    "over25": 0.564
    },
    "home_id": 66,
    "h2h": [
@@ -7893,16 +4377,10 @@
      ]
     },
     {
-     "pos": 16,
-     "pts": 14,
-     "played": 16,
+     "pos": 15,
+     "pts": 17,
+     "played": 17,
      "form": [
-      {
-       "r": "V",
-       "s": "0-2",
-       "opp": "Tottenham",
-       "ha": "T"
-      },
       {
        "r": "V",
        "s": "1-2",
@@ -7926,6 +4404,12 @@
        "s": "2-2",
        "opp": "Crystal Palace",
        "ha": "T"
+      },
+      {
+       "r": "W",
+       "s": "2-0",
+       "opp": "Everton",
+       "ha": "U"
       }
      ]
     }
@@ -7942,46 +4426,46 @@
    "home_short": "Crystal Palace",
    "away_short": "Bournemouth",
    "home_games": 54,
-   "away_games": 54,
+   "away_games": 55,
    "xg": [
-    1.415,
-    1.784
+    1.404,
+    1.727
    ],
    "model": {
-    "home": 0.3064,
-    "draw": 0.2302,
-    "away": 0.4634,
-    "over25": 0.6198,
-    "btts": 0.6299,
+    "home": 0.3136,
+    "draw": 0.234,
+    "away": 0.4524,
+    "over25": 0.6053,
+    "btts": 0.6201,
     "top_scores": [
      [
       "1-1",
-      0.103
+      0.1059
      ],
      [
       "1-2",
-      0.0919
-     ],
-     [
-      "2-1",
-      0.0729
+      0.0914
      ],
      [
       "0-1",
-      0.0728
+      0.0755
      ],
      [
-      "2-2",
-      0.065
+      "2-1",
+      0.0743
+     ],
+     [
+      "0-2",
+      0.0651
      ]
     ]
    },
    "market": {
-    "home": 0.2626,
-    "draw": 0.2508,
-    "away": 0.4866,
-    "books": 22,
-    "over25": 0.5697
+    "home": 0.2619,
+    "draw": 0.2521,
+    "away": 0.4861,
+    "books": 23,
+    "over25": 0.5727
    },
    "home_id": 354,
    "h2h": [
@@ -8087,7 +4571,7 @@
    ],
    "info": [
     {
-     "pos": 18,
+     "pos": 19,
      "pts": 12,
      "played": 16,
      "form": [
@@ -8124,16 +4608,10 @@
      ]
     },
     {
-     "pos": 11,
+     "pos": 12,
      "pts": 23,
-     "played": 16,
+     "played": 17,
      "form": [
-      {
-       "r": "W",
-       "s": "2-1",
-       "opp": "Fulham",
-       "ha": "U"
-      },
       {
        "r": "G",
        "s": "0-0",
@@ -8157,6 +4635,12 @@
        "s": "1-1",
        "opp": "Coventry City",
        "ha": "T"
+      },
+      {
+       "r": "V",
+       "s": "0-1",
+       "opp": "Tottenham",
+       "ha": "U"
       }
      ]
     }
@@ -8172,46 +4656,46 @@
    "away": "Liverpool FC",
    "home_short": "Aston Villa",
    "away_short": "Liverpool",
-   "home_games": 54,
-   "away_games": 54,
+   "home_games": 55,
+   "away_games": 55,
    "xg": [
-    1.619,
-    1.342
+    1.627,
+    1.3
    ],
    "model": {
-    "home": 0.4401,
-    "draw": 0.2422,
-    "away": 0.3176,
-    "over25": 0.5681,
-    "btts": 0.5924,
+    "home": 0.451,
+    "draw": 0.2429,
+    "away": 0.3061,
+    "over25": 0.5601,
+    "btts": 0.5844,
     "top_scores": [
      [
       "1-1",
-      0.1125
+      0.1133
      ],
      [
       "2-1",
-      0.0911
+      0.0922
      ],
      [
       "1-0",
-      0.0838
+      0.0872
      ],
      [
       "1-2",
-      0.0754
+      0.0736
      ],
      [
-      "0-1",
-      0.0694
+      "2-0",
+      0.0709
      ]
     ]
    },
    "market": {
-    "home": 0.3545,
-    "draw": 0.2426,
-    "away": 0.4028,
-    "books": 22,
+    "home": 0.3586,
+    "draw": 0.2436,
+    "away": 0.3978,
+    "books": 23,
     "over25": 0.6663
    },
    "home_id": 58,
@@ -8329,16 +4813,10 @@
    ],
    "info": [
     {
-     "pos": 7,
-     "pts": 25,
-     "played": 16,
+     "pos": 5,
+     "pts": 28,
+     "played": 17,
      "form": [
-      {
-       "r": "G",
-       "s": "2-2",
-       "opp": "Ipswich Town",
-       "ha": "U"
-      },
       {
        "r": "W",
        "s": "2-1",
@@ -8362,20 +4840,20 @@
        "s": "2-0",
        "opp": "Chelsea",
        "ha": "U"
+      },
+      {
+       "r": "W",
+       "s": "2-0",
+       "opp": "Leeds United",
+       "ha": "T"
       }
      ]
     },
     {
      "pos": 4,
-     "pts": 29,
-     "played": 16,
+     "pts": 30,
+     "played": 17,
      "form": [
-      {
-       "r": "G",
-       "s": "1-1",
-       "opp": "Everton",
-       "ha": "U"
-      },
       {
        "r": "W",
        "s": "2-1",
@@ -8399,6 +4877,12 @@
        "s": "2-1",
        "opp": "Tottenham",
        "ha": "T"
+      },
+      {
+       "r": "G",
+       "s": "1-1",
+       "opp": "Hull City",
+       "ha": "U"
       }
      ]
     }
@@ -8414,47 +4898,47 @@
    "away": "Chelsea FC",
    "home_short": "Ipswich Town",
    "away_short": "Chelsea",
-   "home_games": 16,
+   "home_games": 17,
    "away_games": 54,
    "xg": [
-    1.494,
-    2.208
+    1.393,
+    2.078
    ],
    "model": {
-    "home": 0.2579,
-    "draw": 0.2036,
-    "away": 0.5385,
-    "over25": 0.7149,
-    "btts": 0.6903,
+    "home": 0.2555,
+    "draw": 0.2114,
+    "away": 0.5331,
+    "over25": 0.6736,
+    "btts": 0.6574,
     "top_scores": [
      [
       "1-2",
-      0.0899
+      0.0935
      ],
      [
       "1-1",
-      0.0814
+      0.09
      ],
      [
-      "2-2",
+      "0-2",
       0.0671
      ],
      [
-      "1-3",
-      0.0661
+      "2-2",
+      0.0651
      ],
      [
-      "2-1",
-      0.0608
+      "1-3",
+      0.0648
      ]
     ]
    },
    "market": {
-    "home": 0.21,
-    "draw": 0.2231,
-    "away": 0.5669,
-    "books": 22,
-    "over25": 0.6055
+    "home": 0.2097,
+    "draw": 0.2235,
+    "away": 0.5668,
+    "books": 23,
+    "over25": 0.6058
    },
    "home_id": 349,
    "h2h": [
@@ -8483,16 +4967,10 @@
    ],
    "info": [
     {
-     "pos": 19,
-     "pts": 12,
-     "played": 16,
+     "pos": 18,
+     "pts": 13,
+     "played": 17,
      "form": [
-      {
-       "r": "G",
-       "s": "2-2",
-       "opp": "Aston Villa",
-       "ha": "T"
-      },
       {
        "r": "V",
        "s": "0-2",
@@ -8516,6 +4994,12 @@
        "s": "0-4",
        "opp": "Brighton Hove",
        "ha": "U"
+      },
+      {
+       "r": "G",
+       "s": "0-0",
+       "opp": "Brentford",
+       "ha": "T"
       }
      ]
     },
@@ -8568,38 +5052,38 @@
    "away": "Wolverhampton Wanderers FC",
    "home_short": "Millwall",
    "away_short": "Wolverhampton",
-   "home_games": 70,
-   "away_games": 22,
+   "home_games": 71,
+   "away_games": 23,
    "xg": [
-    1.185,
-    1.467
+    1.215,
+    1.409
    ],
    "model": {
-    "home": 0.3058,
-    "draw": 0.2578,
-    "away": 0.4364,
-    "over25": 0.4945,
-    "btts": 0.5341,
+    "home": 0.3243,
+    "draw": 0.2611,
+    "away": 0.4147,
+    "over25": 0.4875,
+    "btts": 0.5314,
     "top_scores": [
      [
       "1-1",
-      0.1226
+      0.1241
      ],
      [
       "0-1",
-      0.1035
-     ],
-     [
-      "1-2",
-      0.0899
+      0.1022
      ],
      [
       "1-0",
-      0.0836
+      0.0881
      ],
      [
-      "0-2",
-      0.0759
+      "1-2",
+      0.0875
+     ],
+     [
+      "2-1",
+      0.0754
      ]
     ]
    },
@@ -8627,15 +5111,9 @@
    "info": [
     {
      "pos": 18,
-     "pts": 24,
-     "played": 22,
+     "pts": 27,
+     "played": 23,
      "form": [
-      {
-       "r": "V",
-       "s": "0-1",
-       "opp": "Burnley",
-       "ha": "T"
-      },
       {
        "r": "W",
        "s": "2-1",
@@ -8659,20 +5137,20 @@
        "s": "1-1",
        "opp": "Charlton",
        "ha": "T"
+      },
+      {
+       "r": "W",
+       "s": "1-0",
+       "opp": "Cardiff",
+       "ha": "U"
       }
      ]
     },
     {
      "pos": 2,
-     "pts": 42,
-     "played": 22,
+     "pts": 43,
+     "played": 23,
      "form": [
-      {
-       "r": "G",
-       "s": "0-0",
-       "opp": "Lincoln City",
-       "ha": "U"
-      },
       {
        "r": "W",
        "s": "4-1",
@@ -8696,6 +5174,12 @@
        "s": "1-3",
        "opp": "Norwich",
        "ha": "U"
+      },
+      {
+       "r": "G",
+       "s": "2-2",
+       "opp": "Swansea",
+       "ha": "T"
       }
      ]
     }
@@ -8711,38 +5195,38 @@
    "away": "Preston North End FC",
    "home_short": "Middlesbrough",
    "away_short": "Preston NE",
-   "home_games": 71,
-   "away_games": 68,
+   "home_games": 72,
+   "away_games": 69,
    "xg": [
-    2.055,
-    0.767
+    1.974,
+    0.754
    ],
    "model": {
-    "home": 0.6737,
-    "draw": 0.1974,
-    "away": 0.129,
-    "over25": 0.5357,
-    "btts": 0.4669,
+    "home": 0.6605,
+    "draw": 0.2054,
+    "away": 0.134,
+    "over25": 0.5131,
+    "btts": 0.4559,
     "top_scores": [
      [
-      "2-0",
-      0.1256
-     ],
-     [
       "1-0",
-      0.1223
+      0.129
      ],
      [
-      "2-1",
-      0.0963
+      "2-0",
+      0.1273
      ],
      [
       "1-1",
-      0.0938
+      0.0973
+     ],
+     [
+      "2-1",
+      0.096
      ],
      [
       "3-0",
-      0.086
+      0.0838
      ]
     ]
    },
@@ -8869,14 +5353,8 @@
     {
      "pos": 1,
      "pts": 45,
-     "played": 22,
+     "played": 23,
      "form": [
-      {
-       "r": "V",
-       "s": "0-2",
-       "opp": "Southampton",
-       "ha": "U"
-      },
       {
        "r": "G",
        "s": "1-1",
@@ -8900,20 +5378,20 @@
        "s": "1-0",
        "opp": "Portsmouth",
        "ha": "T"
+      },
+      {
+       "r": "V",
+       "s": "0-1",
+       "opp": "Sheffield Utd",
+       "ha": "U"
       }
      ]
     },
     {
      "pos": 24,
-     "pts": 15,
-     "played": 22,
+     "pts": 16,
+     "played": 23,
      "form": [
-      {
-       "r": "G",
-       "s": "1-1",
-       "opp": "Norwich",
-       "ha": "T"
-      },
       {
        "r": "G",
        "s": "1-1",
@@ -8937,6 +5415,12 @@
        "s": "1-1",
        "opp": "Swansea",
        "ha": "U"
+      },
+      {
+       "r": "G",
+       "s": "1-1",
+       "opp": "Derby County",
+       "ha": "T"
       }
      ]
     }
@@ -8952,38 +5436,38 @@
    "away": "Cardiff City FC",
    "home_short": "Southampton",
    "away_short": "Cardiff",
-   "home_games": 70,
-   "away_games": 22,
+   "home_games": 71,
+   "away_games": 23,
    "xg": [
-    2.509,
-    1.432
+    2.44,
+    1.408
    ],
    "model": {
-    "home": 0.6098,
-    "draw": 0.1835,
-    "away": 0.2067,
-    "over25": 0.753,
-    "btts": 0.6992,
+    "home": 0.6018,
+    "draw": 0.1875,
+    "away": 0.2107,
+    "over25": 0.7387,
+    "btts": 0.6895,
     "top_scores": [
      [
       "2-1",
-      0.0876
-     ],
-     [
-      "3-1",
-      0.0732
+      0.0894
      ],
      [
       "1-1",
-      0.0698
+      0.0733
      ],
      [
-      "2-2",
-      0.0627
+      "3-1",
+      0.0727
      ],
      [
       "2-0",
-      0.0612
+      0.0635
+     ],
+     [
+      "2-2",
+      0.0629
      ]
     ]
    },
@@ -9031,16 +5515,10 @@
    ],
    "info": [
     {
-     "pos": 6,
+     "pos": 8,
      "pts": 35,
-     "played": 22,
+     "played": 23,
      "form": [
-      {
-       "r": "W",
-       "s": "2-0",
-       "opp": "Middlesbrough",
-       "ha": "T"
-      },
       {
        "r": "V",
        "s": "1-4",
@@ -9064,20 +5542,20 @@
        "s": "3-2",
        "opp": "Blackburn",
        "ha": "T"
+      },
+      {
+       "r": "V",
+       "s": "1-2",
+       "opp": "Charlton",
+       "ha": "U"
       }
      ]
     },
     {
      "pos": 16,
      "pts": 28,
-     "played": 22,
+     "played": 23,
      "form": [
-      {
-       "r": "V",
-       "s": "0-3",
-       "opp": "Swansea",
-       "ha": "U"
-      },
       {
        "r": "W",
        "s": "3-2",
@@ -9101,6 +5579,12 @@
        "s": "4-1",
        "opp": "Bristol City",
        "ha": "U"
+      },
+      {
+       "r": "V",
+       "s": "0-1",
+       "opp": "Millwall",
+       "ha": "T"
       }
      ]
     }
@@ -9116,38 +5600,38 @@
    "away": "Queens Park Rangers FC",
    "home_short": "Watford",
    "away_short": "QPR",
-   "home_games": 68,
-   "away_games": 68,
+   "home_games": 69,
+   "away_games": 69,
    "xg": [
-    1.176,
-    1.457
+    1.317,
+    1.524
    ],
    "model": {
-    "home": 0.3053,
-    "draw": 0.259,
-    "away": 0.4357,
-    "over25": 0.4898,
-    "btts": 0.5304,
+    "home": 0.3287,
+    "draw": 0.2492,
+    "away": 0.4221,
+    "over25": 0.5403,
+    "btts": 0.5726,
     "top_scores": [
      [
       "1-1",
-      0.1231
-     ],
-     [
-      "0-1",
-      0.1047
+      0.1171
      ],
      [
       "1-2",
-      0.0897
+      0.0893
+     ],
+     [
+      "0-1",
+      0.089
+     ],
+     [
+      "2-1",
+      0.0771
      ],
      [
       "1-0",
-      0.0845
-     ],
-     [
-      "0-2",
-      0.0763
+      0.0768
      ]
     ]
    },
@@ -9274,15 +5758,9 @@
    "info": [
     {
      "pos": 20,
-     "pts": 20,
-     "played": 22,
+     "pts": 21,
+     "played": 23,
      "form": [
-      {
-       "r": "G",
-       "s": "0-0",
-       "opp": "Derby County",
-       "ha": "U"
-      },
       {
        "r": "V",
        "s": "1-2",
@@ -9306,20 +5784,20 @@
        "s": "3-2",
        "opp": "Bolton",
        "ha": "T"
+      },
+      {
+       "r": "G",
+       "s": "4-4",
+       "opp": "Portsmouth",
+       "ha": "U"
       }
      ]
     },
     {
-     "pos": 11,
-     "pts": 32,
-     "played": 22,
+     "pos": 12,
+     "pts": 33,
+     "played": 23,
      "form": [
-      {
-       "r": "G",
-       "s": "1-1",
-       "opp": "Sheffield Utd",
-       "ha": "T"
-      },
       {
        "r": "V",
        "s": "0-1",
@@ -9343,6 +5821,12 @@
        "s": "1-2",
        "opp": "Wrexham",
        "ha": "U"
+      },
+      {
+       "r": "G",
+       "s": "1-1",
+       "opp": "Bristol City",
+       "ha": "T"
       }
      ]
     }
@@ -9358,38 +5842,38 @@
    "away": "Blackburn Rovers FC",
    "home_short": "Derby County",
    "away_short": "Blackburn",
-   "home_games": 68,
-   "away_games": 68,
+   "home_games": 69,
+   "away_games": 69,
    "xg": [
-    1.308,
-    1.192
+    1.318,
+    1.148
    ],
    "model": {
-    "home": 0.3928,
-    "draw": 0.2695,
-    "away": 0.3377,
-    "over25": 0.4563,
-    "btts": 0.5082,
+    "home": 0.4052,
+    "draw": 0.271,
+    "away": 0.3238,
+    "over25": 0.4474,
+    "btts": 0.4999,
     "top_scores": [
      [
       "1-1",
-      0.128
+      0.1285
      ],
      [
       "1-0",
-      0.1073
+      0.112
      ],
      [
       "0-1",
-      0.0978
-     ],
-     [
-      "2-1",
-      0.0837
+      0.0975
      ],
      [
       "0-0",
-      0.082
+      0.0849
+     ],
+     [
+      "2-1",
+      0.0847
      ]
     ]
    },
@@ -9516,15 +6000,9 @@
    "info": [
     {
      "pos": 21,
-     "pts": 19,
-     "played": 22,
+     "pts": 20,
+     "played": 23,
      "form": [
-      {
-       "r": "G",
-       "s": "0-0",
-       "opp": "Watford",
-       "ha": "T"
-      },
       {
        "r": "G",
        "s": "1-1",
@@ -9548,20 +6026,20 @@
        "s": "1-1",
        "opp": "Lincoln City",
        "ha": "T"
+      },
+      {
+       "r": "G",
+       "s": "1-1",
+       "opp": "Preston NE",
+       "ha": "U"
       }
      ]
     },
     {
      "pos": 15,
      "pts": 29,
-     "played": 22,
+     "played": 23,
      "form": [
-      {
-       "r": "W",
-       "s": "1-0",
-       "opp": "Charlton",
-       "ha": "T"
-      },
       {
        "r": "V",
        "s": "1-3",
@@ -9585,6 +6063,12 @@
        "s": "2-3",
        "opp": "Southampton",
        "ha": "U"
+      },
+      {
+       "r": "V",
+       "s": "0-2",
+       "opp": "Birmingham",
+       "ha": "T"
       }
      ]
     }
@@ -9600,38 +6084,38 @@
    "away": "Portsmouth FC",
    "home_short": "Birmingham",
    "away_short": "Portsmouth",
-   "home_games": 68,
-   "away_games": 68,
+   "home_games": 69,
+   "away_games": 69,
    "xg": [
-    1.398,
-    0.868
+    1.566,
+    0.92
    ],
    "model": {
-    "home": 0.4933,
-    "draw": 0.2733,
-    "away": 0.2334,
-    "over25": 0.3951,
-    "btts": 0.437,
+    "home": 0.5245,
+    "draw": 0.2539,
+    "away": 0.2215,
+    "over25": 0.4527,
+    "btts": 0.4759,
     "top_scores": [
      [
       "1-0",
-      0.1449
+      0.1303
      ],
      [
       "1-1",
-      0.1259
-     ],
-     [
-      "0-0",
-      0.1037
+      0.1199
      ],
      [
       "2-0",
-      0.1013
+      0.102
      ],
      [
-      "0-1",
-      0.09
+      "2-1",
+      0.0939
+     ],
+     [
+      "0-0",
+      0.0832
      ]
     ]
    },
@@ -9681,15 +6165,9 @@
    "info": [
     {
      "pos": 5,
-     "pts": 36,
-     "played": 22,
+     "pts": 39,
+     "played": 23,
      "form": [
-      {
-       "r": "V",
-       "s": "2-4",
-       "opp": "Bolton",
-       "ha": "T"
-      },
       {
        "r": "V",
        "s": "1-2",
@@ -9713,20 +6191,20 @@
        "s": "0-2",
        "opp": "West Ham",
        "ha": "T"
+      },
+      {
+       "r": "W",
+       "s": "2-0",
+       "opp": "Blackburn",
+       "ha": "U"
       }
      ]
     },
     {
      "pos": 14,
-     "pts": 29,
-     "played": 22,
+     "pts": 30,
+     "played": 23,
      "form": [
-      {
-       "r": "V",
-       "s": "0-1",
-       "opp": "Wrexham",
-       "ha": "U"
-      },
       {
        "r": "V",
        "s": "0-2",
@@ -9750,6 +6228,12 @@
        "s": "0-1",
        "opp": "Middlesbrough",
        "ha": "U"
+      },
+      {
+       "r": "G",
+       "s": "4-4",
+       "opp": "Watford",
+       "ha": "T"
       }
      ]
     }
@@ -9765,38 +6249,38 @@
    "away": "Stoke City FC",
    "home_short": "West Brom",
    "away_short": "Stoke",
-   "home_games": 68,
-   "away_games": 68,
+   "home_games": 69,
+   "away_games": 69,
    "xg": [
-    1.368,
-    0.846
+    1.352,
+    0.82
    ],
    "model": {
-    "home": 0.4907,
-    "draw": 0.2773,
-    "away": 0.232,
-    "over25": 0.3813,
-    "btts": 0.4257,
+    "home": 0.493,
+    "draw": 0.2799,
+    "away": 0.2272,
+    "over25": 0.37,
+    "btts": 0.415,
     "top_scores": [
      [
       "1-0",
-      0.1494
+      0.154
      ],
      [
       "1-1",
-      0.1265
+      0.1263
      ],
      [
       "0-0",
-      0.1092
+      0.1139
      ],
      [
       "2-0",
-      0.1022
+      0.1041
      ],
      [
       "0-1",
-      0.0924
+      0.0934
      ]
     ]
    },
@@ -9912,15 +6396,9 @@
    "info": [
     {
      "pos": 3,
-     "pts": 42,
-     "played": 22,
+     "pts": 43,
+     "played": 23,
      "form": [
-      {
-       "r": "W",
-       "s": "1-0",
-       "opp": "Bristol City",
-       "ha": "T"
-      },
       {
        "r": "W",
        "s": "2-0",
@@ -9944,20 +6422,20 @@
        "s": "2-0",
        "opp": "Sheffield Utd",
        "ha": "T"
+      },
+      {
+       "r": "G",
+       "s": "0-0",
+       "opp": "Lincoln City",
+       "ha": "U"
       }
      ]
     },
     {
      "pos": 4,
      "pts": 42,
-     "played": 22,
+     "played": 23,
      "form": [
-      {
-       "r": "V",
-       "s": "0-1",
-       "opp": "West Ham",
-       "ha": "U"
-      },
       {
        "r": "W",
        "s": "1-0",
@@ -9981,6 +6459,12 @@
        "s": "3-3",
        "opp": "Burnley",
        "ha": "U"
+      },
+      {
+       "r": "V",
+       "s": "1-2",
+       "opp": "Wrexham",
+       "ha": "T"
       }
      ]
     }
@@ -9996,38 +6480,38 @@
    "away": "Lincoln City FC",
    "home_short": "Norwich",
    "away_short": "Lincoln City",
-   "home_games": 68,
-   "away_games": 22,
+   "home_games": 69,
+   "away_games": 23,
    "xg": [
-    2.367,
-    0.965
+    2.224,
+    0.905
    ],
    "model": {
-    "home": 0.6852,
-    "draw": 0.1776,
-    "away": 0.1372,
-    "over25": 0.6471,
-    "btts": 0.5611,
+    "home": 0.6729,
+    "draw": 0.1874,
+    "away": 0.1397,
+    "over25": 0.6051,
+    "btts": 0.5311,
     "top_scores": [
      [
       "2-0",
-      0.1
+      0.1082
      ],
      [
       "2-1",
-      0.0966
+      0.0979
      ],
      [
       "1-0",
-      0.0845
+      0.0973
      ],
      [
       "1-1",
-      0.0816
+      0.0881
      ],
      [
       "3-0",
-      0.0789
+      0.0802
      ]
     ]
    },
@@ -10054,16 +6538,10 @@
    ],
    "info": [
     {
-     "pos": 9,
-     "pts": 32,
-     "played": 22,
+     "pos": 11,
+     "pts": 33,
+     "played": 23,
      "form": [
-      {
-       "r": "G",
-       "s": "1-1",
-       "opp": "Preston NE",
-       "ha": "U"
-      },
       {
        "r": "G",
        "s": "1-1",
@@ -10087,20 +6565,20 @@
        "s": "3-1",
        "opp": "Wolverhampton",
        "ha": "T"
+      },
+      {
+       "r": "G",
+       "s": "1-1",
+       "opp": "West Ham",
+       "ha": "U"
       }
      ]
     },
     {
      "pos": 19,
-     "pts": 21,
-     "played": 22,
+     "pts": 22,
+     "played": 23,
      "form": [
-      {
-       "r": "G",
-       "s": "0-0",
-       "opp": "Wolverhampton",
-       "ha": "T"
-      },
       {
        "r": "V",
        "s": "2-3",
@@ -10124,6 +6602,12 @@
        "s": "1-1",
        "opp": "Derby County",
        "ha": "U"
+      },
+      {
+       "r": "G",
+       "s": "0-0",
+       "opp": "West Brom",
+       "ha": "T"
       }
      ]
     }
@@ -10139,38 +6623,38 @@
    "away": "Charlton Athletic FC",
    "home_short": "Swansea",
    "away_short": "Charlton",
-   "home_games": 68,
-   "away_games": 68,
+   "home_games": 69,
+   "away_games": 69,
    "xg": [
-    1.657,
-    0.909
+    1.671,
+    0.959
    ],
    "model": {
-    "home": 0.55,
-    "draw": 0.2442,
-    "away": 0.2058,
-    "over25": 0.4728,
-    "btts": 0.4831,
+    "home": 0.541,
+    "draw": 0.2429,
+    "away": 0.2161,
+    "over25": 0.4893,
+    "btts": 0.5009,
     "top_scores": [
      [
       "1-0",
-      0.1274
+      0.1204
      ],
      [
       "1-1",
-      0.1158
+      0.1155
      ],
      [
       "2-0",
-      0.1055
+      0.1006
      ],
      [
       "2-1",
-      0.0959
+      0.0965
      ],
      [
       "0-0",
-      0.0769
+      0.072
      ]
     ]
    },
@@ -10230,16 +6714,10 @@
    ],
    "info": [
     {
-     "pos": 7,
-     "pts": 35,
-     "played": 22,
+     "pos": 6,
+     "pts": 36,
+     "played": 23,
      "form": [
-      {
-       "r": "W",
-       "s": "3-0",
-       "opp": "Cardiff",
-       "ha": "T"
-      },
       {
        "r": "W",
        "s": "4-2",
@@ -10263,20 +6741,20 @@
        "s": "1-1",
        "opp": "Preston NE",
        "ha": "T"
+      },
+      {
+       "r": "G",
+       "s": "2-2",
+       "opp": "Wolverhampton",
+       "ha": "U"
       }
      ]
     },
     {
      "pos": 17,
-     "pts": 25,
-     "played": 22,
+     "pts": 28,
+     "played": 23,
      "form": [
-      {
-       "r": "V",
-       "s": "0-1",
-       "opp": "Blackburn",
-       "ha": "U"
-      },
       {
        "r": "W",
        "s": "2-1",
@@ -10300,6 +6778,12 @@
        "s": "1-1",
        "opp": "Millwall",
        "ha": "U"
+      },
+      {
+       "r": "W",
+       "s": "2-1",
+       "opp": "Southampton",
+       "ha": "T"
       }
      ]
     }
@@ -10315,38 +6799,38 @@
    "away": "Bolton Wanderers FC",
    "home_short": "Wrexham",
    "away_short": "Bolton",
-   "home_games": 68,
-   "away_games": 22,
+   "home_games": 69,
+   "away_games": 23,
    "xg": [
-    1.832,
-    1.216
+    1.839,
+    1.2
    ],
    "model": {
-    "home": 0.518,
-    "draw": 0.2289,
-    "away": 0.2531,
-    "over25": 0.5875,
-    "btts": 0.591,
+    "home": 0.5233,
+    "draw": 0.2283,
+    "away": 0.2484,
+    "over25": 0.5857,
+    "btts": 0.5879,
     "top_scores": [
      [
       "1-1",
-      0.1057
+      0.1056
      ],
      [
       "2-1",
-      0.0968
+      0.0972
      ],
      [
       "1-0",
-      0.0869
+      0.088
      ],
      [
       "2-0",
-      0.0796
+      0.0809
      ],
      [
       "1-2",
-      0.0643
+      0.0634
      ]
     ]
    },
@@ -10373,16 +6857,10 @@
    ],
    "info": [
     {
-     "pos": 12,
-     "pts": 32,
-     "played": 22,
+     "pos": 10,
+     "pts": 35,
+     "played": 23,
      "form": [
-      {
-       "r": "W",
-       "s": "1-0",
-       "opp": "Portsmouth",
-       "ha": "T"
-      },
       {
        "r": "G",
        "s": "1-1",
@@ -10406,20 +6884,20 @@
        "s": "2-1",
        "opp": "QPR",
        "ha": "T"
+      },
+      {
+       "r": "W",
+       "s": "2-1",
+       "opp": "Stoke",
+       "ha": "U"
       }
      ]
     },
     {
      "pos": 13,
-     "pts": 30,
-     "played": 22,
+     "pts": 33,
+     "played": 23,
      "form": [
-      {
-       "r": "W",
-       "s": "4-2",
-       "opp": "Birmingham",
-       "ha": "U"
-      },
       {
        "r": "W",
        "s": "3-1",
@@ -10443,6 +6921,12 @@
        "s": "2-3",
        "opp": "Watford",
        "ha": "U"
+      },
+      {
+       "r": "W",
+       "s": "2-1",
+       "opp": "Burnley",
+       "ha": "T"
       }
      ]
     }
@@ -10458,38 +6942,38 @@
    "away": "West Ham United FC",
    "home_short": "Bristol City",
    "away_short": "West Ham",
-   "home_games": 68,
-   "away_games": 22,
+   "home_games": 69,
+   "away_games": 23,
    "xg": [
-    1.039,
-    1.949
+    1.022,
+    1.879
    ],
    "model": {
-    "home": 0.1972,
-    "draw": 0.2173,
-    "away": 0.5855,
-    "over25": 0.5741,
-    "btts": 0.5541,
+    "home": 0.2026,
+    "draw": 0.2235,
+    "away": 0.574,
+    "over25": 0.5542,
+    "btts": 0.5424,
     "top_scores": [
      [
       "1-1",
-      0.102
-     ],
-     [
-      "1-2",
-      0.0994
+      0.1056
      ],
      [
       "0-1",
-      0.0982
+      0.1033
+     ],
+     [
+      "1-2",
+      0.0992
      ],
      [
       "0-2",
-      0.0957
+      0.097
      ],
      [
       "1-3",
-      0.0646
+      0.0621
      ]
     ]
    },
@@ -10517,15 +7001,9 @@
    "info": [
     {
      "pos": 22,
-     "pts": 19,
-     "played": 22,
+     "pts": 20,
+     "played": 23,
      "form": [
-      {
-       "r": "V",
-       "s": "0-1",
-       "opp": "West Brom",
-       "ha": "U"
-      },
       {
        "r": "V",
        "s": "2-4",
@@ -10549,20 +7027,20 @@
        "s": "1-4",
        "opp": "Cardiff",
        "ha": "T"
+      },
+      {
+       "r": "G",
+       "s": "1-1",
+       "opp": "QPR",
+       "ha": "U"
       }
      ]
     },
     {
-     "pos": 8,
-     "pts": 34,
-     "played": 22,
+     "pos": 7,
+     "pts": 35,
+     "played": 23,
      "form": [
-      {
-       "r": "W",
-       "s": "1-0",
-       "opp": "Stoke",
-       "ha": "T"
-      },
       {
        "r": "G",
        "s": "1-1",
@@ -10586,6 +7064,12 @@
        "s": "2-0",
        "opp": "Birmingham",
        "ha": "U"
+      },
+      {
+       "r": "G",
+       "s": "1-1",
+       "opp": "Norwich",
+       "ha": "T"
       }
      ]
     }
@@ -10601,38 +7085,38 @@
    "away": "Sheffield United FC",
    "home_short": "Burnley",
    "away_short": "Sheffield Utd",
-   "home_games": 22,
-   "away_games": 68,
+   "home_games": 23,
+   "away_games": 69,
    "xg": [
-    1.44,
-    1.777
+    1.344,
+    1.762
    ],
    "model": {
-    "home": 0.3134,
-    "draw": 0.2302,
-    "away": 0.4565,
-    "over25": 0.6236,
-    "btts": 0.634,
+    "home": 0.2936,
+    "draw": 0.2328,
+    "away": 0.4736,
+    "over25": 0.6002,
+    "btts": 0.6123,
     "top_scores": [
      [
       "1-1",
-      0.1026
+      0.106
      ],
      [
       "1-2",
-      0.0911
-     ],
-     [
-      "2-1",
-      0.0738
+      0.0934
      ],
      [
       "0-1",
-      0.0712
+      0.0789
      ],
      [
-      "2-2",
-      0.0656
+      "2-1",
+      0.0713
+     ],
+     [
+      "0-2",
+      0.0695
      ]
     ]
    },
@@ -10749,14 +7233,8 @@
     {
      "pos": 23,
      "pts": 17,
-     "played": 22,
+     "played": 23,
      "form": [
-      {
-       "r": "W",
-       "s": "1-0",
-       "opp": "Millwall",
-       "ha": "U"
-      },
       {
        "r": "G",
        "s": "1-1",
@@ -10780,20 +7258,20 @@
        "s": "3-3",
        "opp": "Stoke",
        "ha": "T"
+      },
+      {
+       "r": "V",
+       "s": "1-2",
+       "opp": "Bolton",
+       "ha": "U"
       }
      ]
     },
     {
-     "pos": 10,
-     "pts": 32,
-     "played": 22,
+     "pos": 9,
+     "pts": 35,
+     "played": 23,
      "form": [
-      {
-       "r": "G",
-       "s": "1-1",
-       "opp": "QPR",
-       "ha": "U"
-      },
       {
        "r": "G",
        "s": "1-1",
@@ -10817,6 +7295,12 @@
        "s": "0-2",
        "opp": "West Brom",
        "ha": "U"
+      },
+      {
+       "r": "W",
+       "s": "1-0",
+       "opp": "Middlesbrough",
+       "ha": "T"
       }
      ]
     }
@@ -10832,38 +7316,38 @@
    "away": "Everton FC",
    "home_short": "Leeds United",
    "away_short": "Everton",
-   "home_games": 54,
-   "away_games": 54,
+   "home_games": 55,
+   "away_games": 55,
    "xg": [
-    1.534,
-    0.777
+    1.52,
+    0.765
    ],
    "model": {
-    "home": 0.5531,
-    "draw": 0.2576,
-    "away": 0.1893,
-    "over25": 0.407,
-    "btts": 0.4238,
+    "home": 0.5526,
+    "draw": 0.2592,
+    "away": 0.1881,
+    "over25": 0.4002,
+    "btts": 0.4179,
     "top_scores": [
      [
       "1-0",
-      0.1521
+      0.1546
      ],
      [
       "1-1",
-      0.1182
+      0.1183
      ],
      [
       "2-0",
-      0.1167
+      0.1176
      ],
      [
       "0-0",
-      0.0991
+      0.1017
      ],
      [
       "2-1",
-      0.0907
+      0.09
      ]
     ]
    },
@@ -10961,16 +7445,10 @@
    ],
    "info": [
     {
-     "pos": 5,
+     "pos": 6,
      "pts": 27,
-     "played": 16,
+     "played": 17,
      "form": [
-      {
-       "r": "W",
-       "s": "3-0",
-       "opp": "Coventry City",
-       "ha": "T"
-      },
       {
        "r": "V",
        "s": "0-2",
@@ -10994,20 +7472,20 @@
        "s": "3-0",
        "opp": "Fulham",
        "ha": "T"
+      },
+      {
+       "r": "V",
+       "s": "0-2",
+       "opp": "Aston Villa",
+       "ha": "U"
       }
      ]
     },
     {
      "pos": 14,
      "pts": 18,
-     "played": 16,
+     "played": 17,
      "form": [
-      {
-       "r": "G",
-       "s": "1-1",
-       "opp": "Liverpool",
-       "ha": "T"
-      },
       {
        "r": "V",
        "s": "1-2",
@@ -11031,12 +7509,4220 @@
        "s": "1-2",
        "opp": "Nottingham",
        "ha": "U"
+      },
+      {
+       "r": "V",
+       "s": "0-2",
+       "opp": "Sunderland",
+       "ha": "T"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 558473,
+   "comp": "SA",
+   "date": "2027-01-02T11:30:00Z",
+   "matchday": 17,
+   "stage": "REGULAR_SEASON",
+   "home": "Cagliari Calcio",
+   "away": "Genoa CFC",
+   "home_short": "Cagliari",
+   "away_short": "Genoa",
+   "home_games": 54,
+   "away_games": 54,
+   "xg": [
+    0.976,
+    0.911
+   ],
+   "model": {
+    "home": 0.3579,
+    "draw": 0.3193,
+    "away": 0.3228,
+    "over25": 0.2928,
+    "btts": 0.3726,
+    "top_scores": [
+     [
+      "0-0",
+      0.1515
+     ],
+     [
+      "1-0",
+      0.1479
+     ],
+     [
+      "0-1",
+      0.138
+     ],
+     [
+      "1-1",
+      0.1347
+     ],
+     [
+      "2-0",
+      0.0722
+     ]
+    ]
+   },
+   "market": null,
+   "home_id": 104,
+   "h2h": [
+    {
+     "date": "2026-01-12",
+     "comp": "Serie A",
+     "home": "Genoa",
+     "away": "Cagliari",
+     "hid": 107,
+     "s": [
+      3,
+      0
+     ]
+    },
+    {
+     "date": "2025-11-22",
+     "comp": "Serie A",
+     "home": "Cagliari",
+     "away": "Genoa",
+     "hid": 104,
+     "s": [
+      3,
+      3
+     ]
+    },
+    {
+     "date": "2025-03-07",
+     "comp": "Serie A",
+     "home": "Cagliari",
+     "away": "Genoa",
+     "hid": 104,
+     "s": [
+      1,
+      1
+     ]
+    },
+    {
+     "date": "2024-11-24",
+     "comp": "Serie A",
+     "home": "Genoa",
+     "away": "Cagliari",
+     "hid": 107,
+     "s": [
+      2,
+      2
+     ]
+    },
+    {
+     "date": "2024-04-29",
+     "comp": "Serie A",
+     "home": "Genoa",
+     "away": "Cagliari",
+     "hid": 107,
+     "s": [
+      3,
+      0
+     ]
+    },
+    {
+     "date": "2023-11-05",
+     "comp": "Serie A",
+     "home": "Cagliari",
+     "away": "Genoa",
+     "hid": 104,
+     "s": [
+      2,
+      1
+     ]
+    },
+    {
+     "date": "2022-04-24",
+     "comp": "Serie A",
+     "home": "Genoa",
+     "away": "Cagliari",
+     "hid": 107,
+     "s": [
+      1,
+      0
+     ]
+    },
+    {
+     "date": "2021-09-12",
+     "comp": "Serie A",
+     "home": "Cagliari",
+     "away": "Genoa",
+     "hid": 104,
+     "s": [
+      2,
+      3
+     ]
+    }
+   ],
+   "info": [
+    {
+     "pos": 13,
+     "pts": 17,
+     "played": 16,
+     "form": [
+      {
+       "r": "V",
+       "s": "0-2",
+       "opp": "Como 1907",
+       "ha": "U"
+      },
+      {
+       "r": "V",
+       "s": "0-1",
+       "opp": "Milan",
+       "ha": "T"
+      },
+      {
+       "r": "V",
+       "s": "1-3",
+       "opp": "Fiorentina",
+       "ha": "U"
+      },
+      {
+       "r": "G",
+       "s": "0-0",
+       "opp": "Venezia FC",
+       "ha": "T"
+      },
+      {
+       "r": "V",
+       "s": "0-1",
+       "opp": "Torino",
+       "ha": "U"
+      }
+     ]
+    },
+    {
+     "pos": 14,
+     "pts": 17,
+     "played": 16,
+     "form": [
+      {
+       "r": "W",
+       "s": "2-0",
+       "opp": "Sassuolo",
+       "ha": "U"
+      },
+      {
+       "r": "V",
+       "s": "0-4",
+       "opp": "Inter",
+       "ha": "U"
+      },
+      {
+       "r": "G",
+       "s": "2-2",
+       "opp": "Torino",
+       "ha": "T"
+      },
+      {
+       "r": "V",
+       "s": "0-3",
+       "opp": "Atalanta",
+       "ha": "U"
+      },
+      {
+       "r": "V",
+       "s": "0-2",
+       "opp": "Udinese",
+       "ha": "T"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 560730,
+   "comp": "PL",
+   "date": "2027-01-02T12:30:00Z",
+   "matchday": 19,
+   "stage": "REGULAR_SEASON",
+   "home": "Brighton & Hove Albion FC",
+   "away": "Manchester United FC",
+   "home_short": "Brighton Hove",
+   "away_short": "Man United",
+   "home_games": 55,
+   "away_games": 54,
+   "xg": [
+    2.476,
+    0.838
+   ],
+   "model": {
+    "home": 0.7322,
+    "draw": 0.1613,
+    "away": 0.1065,
+    "over25": 0.6433,
+    "btts": 0.5196,
+    "top_scores": [
+     [
+      "2-0",
+      0.1115
+     ],
+     [
+      "2-1",
+      0.0934
+     ],
+     [
+      "3-0",
+      0.092
+     ],
+     [
+      "1-0",
+      0.0901
+     ],
+     [
+      "3-1",
+      0.0771
+     ]
+    ]
+   },
+   "market": null,
+   "home_id": 397,
+   "h2h": [
+    {
+     "date": "2026-05-24",
+     "comp": "Premier League",
+     "home": "Brighton Hove",
+     "away": "Man United",
+     "hid": 397,
+     "s": [
+      0,
+      3
+     ]
+    },
+    {
+     "date": "2025-10-25",
+     "comp": "Premier League",
+     "home": "Man United",
+     "away": "Brighton Hove",
+     "hid": 66,
+     "s": [
+      4,
+      2
+     ]
+    },
+    {
+     "date": "2025-01-19",
+     "comp": "Premier League",
+     "home": "Man United",
+     "away": "Brighton Hove",
+     "hid": 66,
+     "s": [
+      1,
+      3
+     ]
+    },
+    {
+     "date": "2024-08-24",
+     "comp": "Premier League",
+     "home": "Brighton Hove",
+     "away": "Man United",
+     "hid": 397,
+     "s": [
+      2,
+      1
+     ]
+    },
+    {
+     "date": "2024-05-19",
+     "comp": "Premier League",
+     "home": "Brighton Hove",
+     "away": "Man United",
+     "hid": 397,
+     "s": [
+      0,
+      2
+     ]
+    },
+    {
+     "date": "2023-09-16",
+     "comp": "Premier League",
+     "home": "Man United",
+     "away": "Brighton Hove",
+     "hid": 66,
+     "s": [
+      1,
+      3
+     ]
+    },
+    {
+     "date": "2023-05-04",
+     "comp": "Premier League",
+     "home": "Brighton Hove",
+     "away": "Man United",
+     "hid": 397,
+     "s": [
+      1,
+      0
+     ]
+    }
+   ],
+   "info": [
+    {
+     "pos": 3,
+     "pts": 33,
+     "played": 17,
+     "form": [
+      {
+       "r": "G",
+       "s": "0-0",
+       "opp": "Bournemouth",
+       "ha": "U"
+      },
+      {
+       "r": "G",
+       "s": "0-0",
+       "opp": "Nottingham",
+       "ha": "U"
+      },
+      {
+       "r": "W",
+       "s": "2-1",
+       "opp": "Everton",
+       "ha": "T"
+      },
+      {
+       "r": "W",
+       "s": "4-0",
+       "opp": "Ipswich Town",
+       "ha": "T"
+      },
+      {
+       "r": "W",
+       "s": "4-0",
+       "opp": "Fulham",
+       "ha": "U"
+      }
+     ]
+    },
+    {
+     "pos": 20,
+     "pts": 11,
+     "played": 16,
+     "form": [
+      {
+       "r": "V",
+       "s": "0-4",
+       "opp": "Brentford",
+       "ha": "T"
+      },
+      {
+       "r": "V",
+       "s": "1-2",
+       "opp": "Newcastle",
+       "ha": "U"
+      },
+      {
+       "r": "W",
+       "s": "3-1",
+       "opp": "Coventry City",
+       "ha": "T"
+      },
+      {
+       "r": "V",
+       "s": "1-2",
+       "opp": "Crystal Palace",
+       "ha": "U"
+      },
+      {
+       "r": "V",
+       "s": "2-3",
+       "opp": "Arsenal",
+       "ha": "U"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 564807,
+   "comp": "PD",
+   "date": "2027-01-02T13:00:00Z",
+   "matchday": 18,
+   "stage": "REGULAR_SEASON",
+   "home": "Rayo Vallecano de Madrid",
+   "away": "Club Atlético de Madrid",
+   "home_short": "Rayo Vallecano",
+   "away_short": "Atleti",
+   "home_games": 55,
+   "away_games": 56,
+   "xg": [
+    1.16,
+    1.992
+   ],
+   "model": {
+    "home": 0.2177,
+    "draw": 0.2156,
+    "away": 0.5667,
+    "over25": 0.61,
+    "btts": 0.5928,
+    "top_scores": [
+     [
+      "1-1",
+      0.0988
+     ],
+     [
+      "1-2",
+      0.0984
+     ],
+     [
+      "0-1",
+      0.0852
+     ],
+     [
+      "0-2",
+      0.0849
+     ],
+     [
+      "1-3",
+      0.0654
+     ]
+    ]
+   },
+   "market": null,
+   "home_id": 87,
+   "h2h": [
+    {
+     "date": "2026-02-15",
+     "comp": "Primera Division",
+     "home": "Rayo Vallecano",
+     "away": "Atleti",
+     "hid": 87,
+     "s": [
+      3,
+      0
+     ]
+    },
+    {
+     "date": "2025-09-24",
+     "comp": "Primera Division",
+     "home": "Atleti",
+     "away": "Rayo Vallecano",
+     "hid": 78,
+     "s": [
+      3,
+      2
+     ]
+    },
+    {
+     "date": "2025-04-24",
+     "comp": "Primera Division",
+     "home": "Atleti",
+     "away": "Rayo Vallecano",
+     "hid": 78,
+     "s": [
+      3,
+      0
+     ]
+    },
+    {
+     "date": "2024-09-22",
+     "comp": "Primera Division",
+     "home": "Rayo Vallecano",
+     "away": "Atleti",
+     "hid": 87,
+     "s": [
+      1,
+      1
+     ]
+    },
+    {
+     "date": "2024-01-31",
+     "comp": "Primera Division",
+     "home": "Atleti",
+     "away": "Rayo Vallecano",
+     "hid": 78,
+     "s": [
+      2,
+      1
+     ]
+    },
+    {
+     "date": "2023-08-28",
+     "comp": "Primera Division",
+     "home": "Rayo Vallecano",
+     "away": "Atleti",
+     "hid": 87,
+     "s": [
+      0,
+      7
+     ]
+    },
+    {
+     "date": "2023-04-09",
+     "comp": "Primera Division",
+     "home": "Rayo Vallecano",
+     "away": "Atleti",
+     "hid": 87,
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "date": "2022-10-18",
+     "comp": "Primera Division",
+     "home": "Atleti",
+     "away": "Rayo Vallecano",
+     "hid": 78,
+     "s": [
+      1,
+      1
+     ]
+    },
+    {
+     "date": "2022-03-19",
+     "comp": "Primera Division",
+     "home": "Rayo Vallecano",
+     "away": "Atleti",
+     "hid": 87,
+     "s": [
+      0,
+      1
+     ]
+    },
+    {
+     "date": "2022-01-02",
+     "comp": "Primera Division",
+     "home": "Atleti",
+     "away": "Rayo Vallecano",
+     "hid": 78,
+     "s": [
+      2,
+      0
+     ]
+    }
+   ],
+   "info": [
+    {
+     "pos": 11,
+     "pts": 21,
+     "played": 17,
+     "form": [
+      {
+       "r": "W",
+       "s": "1-0",
+       "opp": "Real Betis",
+       "ha": "U"
+      },
+      {
+       "r": "W",
+       "s": "2-1",
+       "opp": "Levante",
+       "ha": "T"
+      },
+      {
+       "r": "V",
+       "s": "0-5",
+       "opp": "Athletic",
+       "ha": "T"
+      },
+      {
+       "r": "V",
+       "s": "0-2",
+       "opp": "Villarreal",
+       "ha": "U"
+      },
+      {
+       "r": "W",
+       "s": "3-2",
+       "opp": "Málaga",
+       "ha": "T"
+      }
+     ]
+    },
+    {
+     "pos": 3,
+     "pts": 38,
+     "played": 18,
+     "form": [
+      {
+       "r": "W",
+       "s": "3-2",
+       "opp": "Elche",
+       "ha": "U"
+      },
+      {
+       "r": "V",
+       "s": "1-2",
+       "opp": "Barça",
+       "ha": "U"
+      },
+      {
+       "r": "V",
+       "s": "5-6",
+       "opp": "Real Betis",
+       "ha": "T"
+      },
+      {
+       "r": "G",
+       "s": "2-2",
+       "opp": "Valencia",
+       "ha": "T"
+      },
+      {
+       "r": "W",
+       "s": "2-0",
+       "opp": "Celta",
+       "ha": "U"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 558474,
+   "comp": "SA",
+   "date": "2027-01-02T14:00:00Z",
+   "matchday": 17,
+   "stage": "REGULAR_SEASON",
+   "home": "Torino FC",
+   "away": "Venezia FC",
+   "home_short": "Torino",
+   "away_short": "Venezia FC",
+   "home_games": 54,
+   "away_games": 16,
+   "xg": [
+    1.578,
+    0.829
+   ],
+   "model": {
+    "home": 0.5506,
+    "draw": 0.2526,
+    "away": 0.1968,
+    "over25": 0.432,
+    "btts": 0.4472,
+    "top_scores": [
+     [
+      "1-0",
+      0.1422
+     ],
+     [
+      "1-1",
+      0.1179
+     ],
+     [
+      "2-0",
+      0.1121
+     ],
+     [
+      "2-1",
+      0.093
+     ],
+     [
+      "0-0",
+      0.0901
+     ]
+    ]
+   },
+   "market": null,
+   "home_id": 586,
+   "h2h": [
+    {
+     "date": "2025-05-02",
+     "comp": "Serie A",
+     "home": "Torino",
+     "away": "Venezia FC",
+     "hid": 586,
+     "s": [
+      1,
+      1
+     ]
+    },
+    {
+     "date": "2024-08-30",
+     "comp": "Serie A",
+     "home": "Venezia FC",
+     "away": "Torino",
+     "hid": 454,
+     "s": [
+      0,
+      1
+     ]
+    },
+    {
+     "date": "2022-02-12",
+     "comp": "Serie A",
+     "home": "Torino",
+     "away": "Venezia FC",
+     "hid": 586,
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "date": "2021-09-27",
+     "comp": "Serie A",
+     "home": "Venezia FC",
+     "away": "Torino",
+     "hid": 454,
+     "s": [
+      1,
+      1
+     ]
+    }
+   ],
+   "info": [
+    {
+     "pos": 11,
+     "pts": 19,
+     "played": 16,
+     "form": [
+      {
+       "r": "V",
+       "s": "0-1",
+       "opp": "Napoli",
+       "ha": "U"
+      },
+      {
+       "r": "V",
+       "s": "1-2",
+       "opp": "Lazio",
+       "ha": "T"
+      },
+      {
+       "r": "G",
+       "s": "2-2",
+       "opp": "Genoa",
+       "ha": "U"
+      },
+      {
+       "r": "G",
+       "s": "3-3",
+       "opp": "Inter",
+       "ha": "U"
+      },
+      {
+       "r": "W",
+       "s": "1-0",
+       "opp": "Cagliari",
+       "ha": "T"
+      }
+     ]
+    },
+    {
+     "pos": 19,
+     "pts": 11,
+     "played": 16,
+     "form": [
+      {
+       "r": "V",
+       "s": "0-4",
+       "opp": "Juventus",
+       "ha": "U"
+      },
+      {
+       "r": "G",
+       "s": "0-0",
+       "opp": "Bologna",
+       "ha": "T"
+      },
+      {
+       "r": "W",
+       "s": "2-1",
+       "opp": "Sassuolo",
+       "ha": "T"
+      },
+      {
+       "r": "G",
+       "s": "0-0",
+       "opp": "Cagliari",
+       "ha": "U"
+      },
+      {
+       "r": "V",
+       "s": "1-2",
+       "opp": "Monza",
+       "ha": "T"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 558478,
+   "comp": "SA",
+   "date": "2027-01-02T14:00:00Z",
+   "matchday": 17,
+   "stage": "REGULAR_SEASON",
+   "home": "ACF Fiorentina",
+   "away": "SS Lazio",
+   "home_short": "Fiorentina",
+   "away_short": "Lazio",
+   "home_games": 54,
+   "away_games": 54,
+   "xg": [
+    1.064,
+    2.2
+   ],
+   "model": {
+    "home": 0.1727,
+    "draw": 0.196,
+    "away": 0.6314,
+    "over25": 0.6333,
+    "btts": 0.5824,
+    "top_scores": [
+     [
+      "1-2",
+      0.0985
+     ],
+     [
+      "0-2",
+      0.0925
+     ],
+     [
+      "1-1",
+      0.0895
+     ],
+     [
+      "0-1",
+      0.0841
+     ],
+     [
+      "1-3",
+      0.0722
+     ]
+    ]
+   },
+   "market": null,
+   "home_id": 99,
+   "h2h": [
+    {
+     "date": "2026-04-13",
+     "comp": "Serie A",
+     "home": "Fiorentina",
+     "away": "Lazio",
+     "hid": 99,
+     "s": [
+      1,
+      0
+     ]
+    },
+    {
+     "date": "2026-01-07",
+     "comp": "Serie A",
+     "home": "Lazio",
+     "away": "Fiorentina",
+     "hid": 110,
+     "s": [
+      2,
+      2
+     ]
+    },
+    {
+     "date": "2025-01-26",
+     "comp": "Serie A",
+     "home": "Lazio",
+     "away": "Fiorentina",
+     "hid": 110,
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "date": "2024-09-22",
+     "comp": "Serie A",
+     "home": "Fiorentina",
+     "away": "Lazio",
+     "hid": 99,
+     "s": [
+      2,
+      1
+     ]
+    },
+    {
+     "date": "2024-02-26",
+     "comp": "Serie A",
+     "home": "Fiorentina",
+     "away": "Lazio",
+     "hid": 99,
+     "s": [
+      2,
+      1
+     ]
+    },
+    {
+     "date": "2023-10-30",
+     "comp": "Serie A",
+     "home": "Lazio",
+     "away": "Fiorentina",
+     "hid": 110,
+     "s": [
+      1,
+      0
+     ]
+    },
+    {
+     "date": "2023-01-29",
+     "comp": "Serie A",
+     "home": "Lazio",
+     "away": "Fiorentina",
+     "hid": 110,
+     "s": [
+      1,
+      1
+     ]
+    },
+    {
+     "date": "2022-10-10",
+     "comp": "Serie A",
+     "home": "Fiorentina",
+     "away": "Lazio",
+     "hid": 99,
+     "s": [
+      0,
+      4
+     ]
+    },
+    {
+     "date": "2022-02-05",
+     "comp": "Serie A",
+     "home": "Fiorentina",
+     "away": "Lazio",
+     "hid": 99,
+     "s": [
+      0,
+      3
+     ]
+    },
+    {
+     "date": "2021-10-27",
+     "comp": "Serie A",
+     "home": "Lazio",
+     "away": "Fiorentina",
+     "hid": 110,
+     "s": [
+      1,
+      0
+     ]
+    }
+   ],
+   "info": [
+    {
+     "pos": 17,
+     "pts": 12,
+     "played": 16,
+     "form": [
+      {
+       "r": "V",
+       "s": "0-3",
+       "opp": "Monza",
+       "ha": "U"
+      },
+      {
+       "r": "V",
+       "s": "0-1",
+       "opp": "Udinese",
+       "ha": "U"
+      },
+      {
+       "r": "W",
+       "s": "3-1",
+       "opp": "Cagliari",
+       "ha": "T"
+      },
+      {
+       "r": "V",
+       "s": "0-1",
+       "opp": "Parma",
+       "ha": "U"
+      },
+      {
+       "r": "V",
+       "s": "1-3",
+       "opp": "Bologna",
+       "ha": "T"
+      }
+     ]
+    },
+    {
+     "pos": 1,
+     "pts": 42,
+     "played": 16,
+     "form": [
+      {
+       "r": "W",
+       "s": "3-0",
+       "opp": "Lecce",
+       "ha": "T"
+      },
+      {
+       "r": "W",
+       "s": "2-1",
+       "opp": "Torino",
+       "ha": "U"
+      },
+      {
+       "r": "G",
+       "s": "2-2",
+       "opp": "Atalanta",
+       "ha": "T"
+      },
+      {
+       "r": "W",
+       "s": "2-1",
+       "opp": "Roma",
+       "ha": "T"
+      },
+      {
+       "r": "W",
+       "s": "6-2",
+       "opp": "Frosinone",
+       "ha": "U"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 560723,
+   "comp": "PL",
+   "date": "2027-01-02T15:00:00Z",
+   "matchday": 19,
+   "stage": "REGULAR_SEASON",
+   "home": "Brentford FC",
+   "away": "Crystal Palace FC",
+   "home_short": "Brentford",
+   "away_short": "Crystal Palace",
+   "home_games": 55,
+   "away_games": 54,
+   "xg": [
+    2.453,
+    1.001
+   ],
+   "model": {
+    "home": 0.6922,
+    "draw": 0.1721,
+    "away": 0.1356,
+    "over25": 0.6705,
+    "btts": 0.5781,
+    "top_scores": [
+     [
+      "2-1",
+      0.0952
+     ],
+     [
+      "2-0",
+      0.0951
+     ],
+     [
+      "3-1",
+      0.0779
+     ],
+     [
+      "3-0",
+      0.0778
+     ],
+     [
+      "1-1",
+      0.0776
+     ]
+    ]
+   },
+   "market": null,
+   "home_id": 402,
+   "h2h": [
+    {
+     "date": "2026-05-17",
+     "comp": "Premier League",
+     "home": "Brentford",
+     "away": "Crystal Palace",
+     "hid": 402,
+     "s": [
+      2,
+      2
+     ]
+    },
+    {
+     "date": "2025-11-01",
+     "comp": "Premier League",
+     "home": "Crystal Palace",
+     "away": "Brentford",
+     "hid": 354,
+     "s": [
+      2,
+      0
+     ]
+    },
+    {
+     "date": "2025-01-26",
+     "comp": "Premier League",
+     "home": "Crystal Palace",
+     "away": "Brentford",
+     "hid": 354,
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "date": "2024-08-18",
+     "comp": "Premier League",
+     "home": "Brentford",
+     "away": "Crystal Palace",
+     "hid": 402,
+     "s": [
+      2,
+      1
+     ]
+    },
+    {
+     "date": "2023-12-30",
+     "comp": "Premier League",
+     "home": "Crystal Palace",
+     "away": "Brentford",
+     "hid": 354,
+     "s": [
+      3,
+      1
+     ]
+    },
+    {
+     "date": "2023-08-26",
+     "comp": "Premier League",
+     "home": "Brentford",
+     "away": "Crystal Palace",
+     "hid": 402,
+     "s": [
+      1,
+      1
+     ]
+    },
+    {
+     "date": "2023-02-18",
+     "comp": "Premier League",
+     "home": "Brentford",
+     "away": "Crystal Palace",
+     "hid": 402,
+     "s": [
+      1,
+      1
+     ]
+    },
+    {
+     "date": "2022-08-30",
+     "comp": "Premier League",
+     "home": "Crystal Palace",
+     "away": "Brentford",
+     "hid": 354,
+     "s": [
+      1,
+      1
+     ]
+    },
+    {
+     "date": "2022-02-12",
+     "comp": "Premier League",
+     "home": "Brentford",
+     "away": "Crystal Palace",
+     "hid": 402,
+     "s": [
+      0,
+      0
+     ]
+    },
+    {
+     "date": "2021-08-21",
+     "comp": "Premier League",
+     "home": "Crystal Palace",
+     "away": "Brentford",
+     "hid": 354,
+     "s": [
+      0,
+      0
+     ]
+    }
+   ],
+   "info": [
+    {
+     "pos": 7,
+     "pts": 26,
+     "played": 17,
+     "form": [
+      {
+       "r": "G",
+       "s": "1-1",
+       "opp": "Arsenal",
+       "ha": "T"
+      },
+      {
+       "r": "G",
+       "s": "1-1",
+       "opp": "Man City",
+       "ha": "T"
+      },
+      {
+       "r": "W",
+       "s": "2-0",
+       "opp": "Fulham",
+       "ha": "U"
+      },
+      {
+       "r": "V",
+       "s": "1-4",
+       "opp": "Newcastle",
+       "ha": "T"
+      },
+      {
+       "r": "G",
+       "s": "0-0",
+       "opp": "Ipswich Town",
+       "ha": "U"
+      }
+     ]
+    },
+    {
+     "pos": 19,
+     "pts": 12,
+     "played": 16,
+     "form": [
+      {
+       "r": "V",
+       "s": "2-3",
+       "opp": "Hull City",
+       "ha": "T"
+      },
+      {
+       "r": "V",
+       "s": "1-2",
+       "opp": "Chelsea",
+       "ha": "U"
+      },
+      {
+       "r": "G",
+       "s": "3-3",
+       "opp": "Aston Villa",
+       "ha": "U"
+      },
+      {
+       "r": "W",
+       "s": "2-1",
+       "opp": "Man United",
+       "ha": "T"
+      },
+      {
+       "r": "G",
+       "s": "2-2",
+       "opp": "Sunderland",
+       "ha": "U"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 560725,
+   "comp": "PL",
+   "date": "2027-01-02T15:00:00Z",
+   "matchday": 19,
+   "stage": "REGULAR_SEASON",
+   "home": "Arsenal FC",
+   "away": "Ipswich Town FC",
+   "home_short": "Arsenal",
+   "away_short": "Ipswich Town",
+   "home_games": 54,
+   "away_games": 17,
+   "xg": [
+    2.654,
+    0.654
+   ],
+   "model": {
+    "home": 0.7982,
+    "draw": 0.1336,
+    "away": 0.0682,
+    "over25": 0.6422,
+    "btts": 0.4464,
+    "top_scores": [
+     [
+      "2-0",
+      0.1288
+     ],
+     [
+      "3-0",
+      0.114
+     ],
+     [
+      "1-0",
+      0.097
+     ],
+     [
+      "2-1",
+      0.0843
+     ],
+     [
+      "4-0",
+      0.0756
+     ]
+    ]
+   },
+   "market": null,
+   "home_id": 57,
+   "h2h": [
+    {
+     "date": "2025-04-20",
+     "comp": "Premier League",
+     "home": "Ipswich Town",
+     "away": "Arsenal",
+     "hid": 349,
+     "s": [
+      0,
+      4
+     ]
+    },
+    {
+     "date": "2024-12-27",
+     "comp": "Premier League",
+     "home": "Arsenal",
+     "away": "Ipswich Town",
+     "hid": 57,
+     "s": [
+      1,
+      0
+     ]
+    }
+   ],
+   "info": [
+    {
+     "pos": 1,
+     "pts": 37,
+     "played": 16,
+     "form": [
+      {
+       "r": "G",
+       "s": "2-2",
+       "opp": "Man City",
+       "ha": "T"
+      },
+      {
+       "r": "G",
+       "s": "1-1",
+       "opp": "Brentford",
+       "ha": "U"
+      },
+      {
+       "r": "G",
+       "s": "1-1",
+       "opp": "Tottenham",
+       "ha": "U"
+      },
+      {
+       "r": "W",
+       "s": "4-1",
+       "opp": "Bournemouth",
+       "ha": "T"
+      },
+      {
+       "r": "W",
+       "s": "3-2",
+       "opp": "Man United",
+       "ha": "T"
+      }
+     ]
+    },
+    {
+     "pos": 18,
+     "pts": 13,
+     "played": 17,
+     "form": [
+      {
+       "r": "V",
+       "s": "0-2",
+       "opp": "Coventry City",
+       "ha": "U"
+      },
+      {
+       "r": "V",
+       "s": "1-2",
+       "opp": "Leeds United",
+       "ha": "U"
+      },
+      {
+       "r": "V",
+       "s": "0-3",
+       "opp": "Newcastle",
+       "ha": "T"
+      },
+      {
+       "r": "V",
+       "s": "0-4",
+       "opp": "Brighton Hove",
+       "ha": "U"
+      },
+      {
+       "r": "G",
+       "s": "0-0",
+       "opp": "Brentford",
+       "ha": "T"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 560726,
+   "comp": "PL",
+   "date": "2027-01-02T15:00:00Z",
+   "matchday": 19,
+   "stage": "REGULAR_SEASON",
+   "home": "Sunderland AFC",
+   "away": "Hull City AFC",
+   "home_short": "Sunderland",
+   "away_short": "Hull City",
+   "home_games": 55,
+   "away_games": 17,
+   "xg": [
+    0.915,
+    1.232
+   ],
+   "model": {
+    "home": 0.2746,
+    "draw": 0.2907,
+    "away": 0.4347,
+    "over25": 0.3631,
+    "btts": 0.4247,
+    "top_scores": [
+     [
+      "0-1",
+      0.1439
+     ],
+     [
+      "1-1",
+      0.1317
+     ],
+     [
+      "0-0",
+      0.1168
+     ],
+     [
+      "1-0",
+      0.1069
+     ],
+     [
+      "0-2",
+      0.0886
+     ]
+    ]
+   },
+   "market": {
+    "home": 0.4569,
+    "draw": 0.2835,
+    "away": 0.2596,
+    "books": 13,
+    "over25": 0.4453
+   },
+   "home_id": 71,
+   "h2h": [
+    {
+     "date": "2025-02-22",
+     "comp": "Championship",
+     "home": "Sunderland",
+     "away": "Hull City",
+     "hid": 71,
+     "s": [
+      0,
+      1
+     ]
+    },
+    {
+     "date": "2024-10-20",
+     "comp": "Championship",
+     "home": "Hull City",
+     "away": "Sunderland",
+     "hid": 322,
+     "s": [
+      0,
+      1
+     ]
+    },
+    {
+     "date": "2024-01-19",
+     "comp": "Championship",
+     "home": "Sunderland",
+     "away": "Hull City",
+     "hid": 71,
+     "s": [
+      0,
+      1
+     ]
+    },
+    {
+     "date": "2023-12-26",
+     "comp": "Championship",
+     "home": "Hull City",
+     "away": "Sunderland",
+     "hid": 322,
+     "s": [
+      0,
+      1
+     ]
+    },
+    {
+     "date": "2023-04-07",
+     "comp": "Championship",
+     "home": "Sunderland",
+     "away": "Hull City",
+     "hid": 71,
+     "s": [
+      4,
+      4
+     ]
+    },
+    {
+     "date": "2022-12-17",
+     "comp": "Championship",
+     "home": "Hull City",
+     "away": "Sunderland",
+     "hid": 322,
+     "s": [
+      1,
+      1
+     ]
+    }
+   ],
+   "info": [
+    {
+     "pos": 15,
+     "pts": 17,
+     "played": 17,
+     "form": [
+      {
+       "r": "V",
+       "s": "1-2",
+       "opp": "Liverpool",
+       "ha": "U"
+      },
+      {
+       "r": "W",
+       "s": "1-0",
+       "opp": "Newcastle",
+       "ha": "U"
+      },
+      {
+       "r": "G",
+       "s": "2-2",
+       "opp": "Nottingham",
+       "ha": "T"
+      },
+      {
+       "r": "G",
+       "s": "2-2",
+       "opp": "Crystal Palace",
+       "ha": "T"
+      },
+      {
+       "r": "W",
+       "s": "2-0",
+       "opp": "Everton",
+       "ha": "U"
+      }
+     ]
+    },
+    {
+     "pos": 8,
+     "pts": 25,
+     "played": 17,
+     "form": [
+      {
+       "r": "G",
+       "s": "1-1",
+       "opp": "Nottingham",
+       "ha": "T"
+      },
+      {
+       "r": "W",
+       "s": "2-0",
+       "opp": "Bournemouth",
+       "ha": "U"
+      },
+      {
+       "r": "W",
+       "s": "2-0",
+       "opp": "Tottenham",
+       "ha": "T"
+      },
+      {
+       "r": "V",
+       "s": "1-2",
+       "opp": "Man City",
+       "ha": "U"
+      },
+      {
+       "r": "G",
+       "s": "1-1",
+       "opp": "Liverpool",
+       "ha": "T"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 560727,
+   "comp": "PL",
+   "date": "2027-01-02T15:00:00Z",
+   "matchday": 19,
+   "stage": "REGULAR_SEASON",
+   "home": "Liverpool FC",
+   "away": "Coventry City FC",
+   "home_short": "Liverpool",
+   "away_short": "Coventry City",
+   "home_games": 55,
+   "away_games": 16,
+   "xg": [
+    2.404,
+    0.887
+   ],
+   "model": {
+    "home": 0.7091,
+    "draw": 0.1704,
+    "away": 0.1205,
+    "over25": 0.6387,
+    "btts": 0.5351,
+    "top_scores": [
+     [
+      "2-0",
+      0.1075
+     ],
+     [
+      "2-1",
+      0.0954
+     ],
+     [
+      "1-0",
+      0.0894
+     ],
+     [
+      "3-0",
+      0.0861
+     ],
+     [
+      "1-1",
+      0.0794
+     ]
+    ]
+   },
+   "market": null,
+   "home_id": 64,
+   "h2h": [],
+   "info": [
+    {
+     "pos": 4,
+     "pts": 30,
+     "played": 17,
+     "form": [
+      {
+       "r": "W",
+       "s": "2-1",
+       "opp": "Sunderland",
+       "ha": "T"
+      },
+      {
+       "r": "V",
+       "s": "0-3",
+       "opp": "Chelsea",
+       "ha": "U"
+      },
+      {
+       "r": "G",
+       "s": "0-0",
+       "opp": "Leeds United",
+       "ha": "T"
+      },
+      {
+       "r": "W",
+       "s": "2-1",
+       "opp": "Tottenham",
+       "ha": "T"
+      },
+      {
+       "r": "G",
+       "s": "1-1",
+       "opp": "Hull City",
+       "ha": "U"
+      }
+     ]
+    },
+    {
+     "pos": 16,
+     "pts": 16,
+     "played": 16,
+     "form": [
+      {
+       "r": "V",
+       "s": "0-3",
+       "opp": "Leeds United",
+       "ha": "U"
+      },
+      {
+       "r": "W",
+       "s": "2-0",
+       "opp": "Ipswich Town",
+       "ha": "T"
+      },
+      {
+       "r": "V",
+       "s": "1-3",
+       "opp": "Man United",
+       "ha": "U"
+      },
+      {
+       "r": "V",
+       "s": "0-6",
+       "opp": "Aston Villa",
+       "ha": "T"
+      },
+      {
+       "r": "G",
+       "s": "1-1",
+       "opp": "Bournemouth",
+       "ha": "U"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 560729,
+   "comp": "PL",
+   "date": "2027-01-02T15:00:00Z",
+   "matchday": 19,
+   "stage": "REGULAR_SEASON",
+   "home": "Nottingham Forest FC",
+   "away": "Fulham FC",
+   "home_short": "Nottingham",
+   "away_short": "Fulham",
+   "home_games": 54,
+   "away_games": 55,
+   "xg": [
+    1.516,
+    0.857
+   ],
+   "model": {
+    "home": 0.5276,
+    "draw": 0.2598,
+    "away": 0.2126,
+    "over25": 0.4231,
+    "btts": 0.4491,
+    "top_scores": [
+     [
+      "1-0",
+      0.1413
+     ],
+     [
+      "1-1",
+      0.1211
+     ],
+     [
+      "2-0",
+      0.1071
+     ],
+     [
+      "0-0",
+      0.0932
+     ],
+     [
+      "2-1",
+      0.0918
+     ]
+    ]
+   },
+   "market": null,
+   "home_id": 351,
+   "h2h": [
+    {
+     "date": "2026-03-15",
+     "comp": "Premier League",
+     "home": "Nottingham",
+     "away": "Fulham",
+     "hid": 351,
+     "s": [
+      0,
+      0
+     ]
+    },
+    {
+     "date": "2025-12-22",
+     "comp": "Premier League",
+     "home": "Fulham",
+     "away": "Nottingham",
+     "hid": 63,
+     "s": [
+      1,
+      0
+     ]
+    },
+    {
+     "date": "2025-02-15",
+     "comp": "Premier League",
+     "home": "Fulham",
+     "away": "Nottingham",
+     "hid": 63,
+     "s": [
+      2,
+      1
+     ]
+    },
+    {
+     "date": "2024-09-28",
+     "comp": "Premier League",
+     "home": "Nottingham",
+     "away": "Fulham",
+     "hid": 351,
+     "s": [
+      0,
+      1
+     ]
+    },
+    {
+     "date": "2024-04-02",
+     "comp": "Premier League",
+     "home": "Nottingham",
+     "away": "Fulham",
+     "hid": 351,
+     "s": [
+      3,
+      1
+     ]
+    },
+    {
+     "date": "2023-12-06",
+     "comp": "Premier League",
+     "home": "Fulham",
+     "away": "Nottingham",
+     "hid": 63,
+     "s": [
+      5,
+      0
+     ]
+    },
+    {
+     "date": "2023-02-11",
+     "comp": "Premier League",
+     "home": "Fulham",
+     "away": "Nottingham",
+     "hid": 63,
+     "s": [
+      2,
+      0
+     ]
+    },
+    {
+     "date": "2022-09-16",
+     "comp": "Premier League",
+     "home": "Nottingham",
+     "away": "Fulham",
+     "hid": 351,
+     "s": [
+      2,
+      3
+     ]
+    },
+    {
+     "date": "2022-04-26",
+     "comp": "Championship",
+     "home": "Fulham",
+     "away": "Nottingham",
+     "hid": 63,
+     "s": [
+      0,
+      1
+     ]
+    },
+    {
+     "date": "2021-10-24",
+     "comp": "Championship",
+     "home": "Nottingham",
+     "away": "Fulham",
+     "hid": 351,
+     "s": [
+      0,
+      4
+     ]
+    }
+   ],
+   "info": [
+    {
+     "pos": 13,
+     "pts": 18,
+     "played": 16,
+     "form": [
+      {
+       "r": "W",
+       "s": "3-2",
+       "opp": "Chelsea",
+       "ha": "T"
+      },
+      {
+       "r": "G",
+       "s": "1-1",
+       "opp": "Hull City",
+       "ha": "U"
+      },
+      {
+       "r": "G",
+       "s": "0-0",
+       "opp": "Brighton Hove",
+       "ha": "T"
+      },
+      {
+       "r": "G",
+       "s": "2-2",
+       "opp": "Sunderland",
+       "ha": "U"
+      },
+      {
+       "r": "W",
+       "s": "2-1",
+       "opp": "Everton",
+       "ha": "T"
+      }
+     ]
+    },
+    {
+     "pos": 17,
+     "pts": 13,
+     "played": 17,
+     "form": [
+      {
+       "r": "G",
+       "s": "1-1",
+       "opp": "Tottenham",
+       "ha": "U"
+      },
+      {
+       "r": "G",
+       "s": "2-2",
+       "opp": "Everton",
+       "ha": "U"
+      },
+      {
+       "r": "V",
+       "s": "0-2",
+       "opp": "Brentford",
+       "ha": "T"
+      },
+      {
+       "r": "V",
+       "s": "0-3",
+       "opp": "Leeds United",
+       "ha": "U"
+      },
+      {
+       "r": "V",
+       "s": "0-4",
+       "opp": "Brighton Hove",
+       "ha": "T"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 564800,
+   "comp": "PD",
+   "date": "2027-01-02T15:15:00Z",
+   "matchday": 18,
+   "stage": "REGULAR_SEASON",
+   "home": "Levante UD",
+   "away": "Valencia CF",
+   "home_short": "Levante",
+   "away_short": "Valencia",
+   "home_games": 55,
+   "away_games": 55,
+   "xg": [
+    1.348,
+    1.263
+   ],
+   "model": {
+    "home": 0.3884,
+    "draw": 0.263,
+    "away": 0.3486,
+    "over25": 0.4842,
+    "btts": 0.5308,
+    "top_scores": [
+     [
+      "1-1",
+      0.1251
+     ],
+     [
+      "1-0",
+      0.0991
+     ],
+     [
+      "0-1",
+      0.0928
+     ],
+     [
+      "2-1",
+      0.0843
+     ],
+     [
+      "1-2",
+      0.079
+     ]
+    ]
+   },
+   "market": null,
+   "home_id": 88,
+   "h2h": [
+    {
+     "date": "2026-02-15",
+     "comp": "Primera Division",
+     "home": "Levante",
+     "away": "Valencia",
+     "hid": 88,
+     "s": [
+      0,
+      2
+     ]
+    },
+    {
+     "date": "2025-11-21",
+     "comp": "Primera Division",
+     "home": "Valencia",
+     "away": "Levante",
+     "hid": 95,
+     "s": [
+      1,
+      0
+     ]
+    },
+    {
+     "date": "2022-04-30",
+     "comp": "Primera Division",
+     "home": "Valencia",
+     "away": "Levante",
+     "hid": 95,
+     "s": [
+      1,
+      1
+     ]
+    },
+    {
+     "date": "2021-12-20",
+     "comp": "Primera Division",
+     "home": "Levante",
+     "away": "Valencia",
+     "hid": 88,
+     "s": [
+      3,
+      4
+     ]
+    },
+    {
+     "date": "2021-03-12",
+     "comp": "Primera Division",
+     "home": "Levante",
+     "away": "Valencia",
+     "hid": 88,
+     "s": [
+      1,
+      0
+     ]
+    },
+    {
+     "date": "2020-09-13",
+     "comp": "Primera Division",
+     "home": "Valencia",
+     "away": "Levante",
+     "hid": 95,
+     "s": [
+      4,
+      2
+     ]
+    },
+    {
+     "date": "2020-06-12",
+     "comp": "Primera Division",
+     "home": "Valencia",
+     "away": "Levante",
+     "hid": 95,
+     "s": [
+      1,
+      1
+     ]
+    }
+   ],
+   "info": [
+    {
+     "pos": 18,
+     "pts": 13,
+     "played": 17,
+     "form": [
+      {
+       "r": "G",
+       "s": "1-1",
+       "opp": "Elche",
+       "ha": "T"
+      },
+      {
+       "r": "V",
+       "s": "1-3",
+       "opp": "Santander",
+       "ha": "T"
+      },
+      {
+       "r": "V",
+       "s": "1-2",
+       "opp": "Rayo Vallecano",
+       "ha": "U"
+      },
+      {
+       "r": "G",
+       "s": "3-3",
+       "opp": "Alavés",
+       "ha": "T"
+      },
+      {
+       "r": "V",
+       "s": "0-1",
+       "opp": "Getafe",
+       "ha": "U"
+      }
+     ]
+    },
+    {
+     "pos": 15,
+     "pts": 17,
+     "played": 17,
+     "form": [
+      {
+       "r": "W",
+       "s": "1-0",
+       "opp": "Rayo Vallecano",
+       "ha": "U"
+      },
+      {
+       "r": "G",
+       "s": "1-1",
+       "opp": "Osasuna",
+       "ha": "T"
+      },
+      {
+       "r": "W",
+       "s": "3-0",
+       "opp": "Getafe",
+       "ha": "U"
+      },
+      {
+       "r": "G",
+       "s": "2-2",
+       "opp": "Atleti",
+       "ha": "U"
+      },
+      {
+       "r": "V",
+       "s": "0-2",
+       "opp": "Espanyol",
+       "ha": "T"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 559587,
+   "comp": "FL1",
+   "date": "2027-01-02T16:00:00Z",
+   "matchday": 15,
+   "stage": "REGULAR_SEASON",
+   "home": "Stade Brestois 29",
+   "away": "Olympique de Marseille",
+   "home_short": "Brest",
+   "away_short": "Marseille",
+   "home_games": 48,
+   "away_games": 48,
+   "xg": [
+    1.47,
+    1.573
+   ],
+   "model": {
+    "home": 0.3572,
+    "draw": 0.2407,
+    "away": 0.4021,
+    "over25": 0.5864,
+    "btts": 0.6104,
+    "top_scores": [
+     [
+      "1-1",
+      0.1103
+     ],
+     [
+      "1-2",
+      0.0867
+     ],
+     [
+      "2-1",
+      0.0811
+     ],
+     [
+      "0-1",
+      0.075
+     ],
+     [
+      "1-0",
+      0.0701
+     ]
+    ]
+   },
+   "market": null,
+   "home_id": 512,
+   "h2h": [
+    {
+     "date": "2026-02-20",
+     "comp": "Ligue 1",
+     "home": "Brest",
+     "away": "Marseille",
+     "hid": 512,
+     "s": [
+      2,
+      0
+     ]
+    },
+    {
+     "date": "2025-11-08",
+     "comp": "Ligue 1",
+     "home": "Marseille",
+     "away": "Brest",
+     "hid": 516,
+     "s": [
+      3,
+      0
+     ]
+    },
+    {
+     "date": "2025-04-27",
+     "comp": "Ligue 1",
+     "home": "Marseille",
+     "away": "Brest",
+     "hid": 516,
+     "s": [
+      4,
+      1
+     ]
+    },
+    {
+     "date": "2024-08-17",
+     "comp": "Ligue 1",
+     "home": "Brest",
+     "away": "Marseille",
+     "hid": 512,
+     "s": [
+      1,
+      5
+     ]
+    },
+    {
+     "date": "2024-02-18",
+     "comp": "Ligue 1",
+     "home": "Brest",
+     "away": "Marseille",
+     "hid": 512,
+     "s": [
+      1,
+      0
+     ]
+    },
+    {
+     "date": "2023-08-26",
+     "comp": "Ligue 1",
+     "home": "Marseille",
+     "away": "Brest",
+     "hid": 516,
+     "s": [
+      2,
+      0
+     ]
+    },
+    {
+     "date": "2023-05-27",
+     "comp": "Ligue 1",
+     "home": "Marseille",
+     "away": "Brest",
+     "hid": 516,
+     "s": [
+      1,
+      2
+     ]
+    },
+    {
+     "date": "2022-08-14",
+     "comp": "Ligue 1",
+     "home": "Brest",
+     "away": "Marseille",
+     "hid": 512,
+     "s": [
+      1,
+      1
+     ]
+    },
+    {
+     "date": "2022-03-13",
+     "comp": "Ligue 1",
+     "home": "Brest",
+     "away": "Marseille",
+     "hid": 512,
+     "s": [
+      1,
+      4
+     ]
+    },
+    {
+     "date": "2021-12-04",
+     "comp": "Ligue 1",
+     "home": "Marseille",
+     "away": "Brest",
+     "hid": 516,
+     "s": [
+      1,
+      2
+     ]
+    }
+   ],
+   "info": [
+    {
+     "pos": 9,
+     "pts": 21,
+     "played": 14,
+     "form": [
+      {
+       "r": "W",
+       "s": "2-0",
+       "opp": "Olympique Lyon",
+       "ha": "T"
+      },
+      {
+       "r": "W",
+       "s": "1-0",
+       "opp": "Strasbourg",
+       "ha": "U"
+      },
+      {
+       "r": "W",
+       "s": "1-0",
+       "opp": "Paris FC",
+       "ha": "T"
+      },
+      {
+       "r": "V",
+       "s": "3-4",
+       "opp": "Stade Rennais",
+       "ha": "U"
+      },
+      {
+       "r": "V",
+       "s": "0-1",
+       "opp": "Troyes",
+       "ha": "T"
+      }
+     ]
+    },
+    {
+     "pos": 2,
+     "pts": 27,
+     "played": 14,
+     "form": [
+      {
+       "r": "W",
+       "s": "2-1",
+       "opp": "RC Lens",
+       "ha": "U"
+      },
+      {
+       "r": "V",
+       "s": "2-3",
+       "opp": "Le Mans",
+       "ha": "T"
+      },
+      {
+       "r": "W",
+       "s": "2-0",
+       "opp": "Auxerre",
+       "ha": "U"
+      },
+      {
+       "r": "W",
+       "s": "1-0",
+       "opp": "Nice",
+       "ha": "T"
+      },
+      {
+       "r": "W",
+       "s": "2-1",
+       "opp": "Olympique Lyon",
+       "ha": "U"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 558471,
+   "comp": "SA",
+   "date": "2027-01-02T17:00:00Z",
+   "matchday": 17,
+   "stage": "REGULAR_SEASON",
+   "home": "AS Roma",
+   "away": "Frosinone Calcio",
+   "home_short": "Roma",
+   "away_short": "Frosinone",
+   "home_games": 54,
+   "away_games": 16,
+   "xg": [
+    3.296,
+    1.626
+   ],
+   "model": {
+    "home": 0.6997,
+    "draw": 0.1429,
+    "away": 0.1574,
+    "over25": 0.8679,
+    "btts": 0.7729,
+    "top_scores": [
+     [
+      "3-1",
+      0.0707
+     ],
+     [
+      "2-1",
+      0.0644
+     ],
+     [
+      "4-1",
+      0.0583
+     ],
+     [
+      "3-2",
+      0.0575
+     ],
+     [
+      "2-2",
+      0.0523
+     ]
+    ]
+   },
+   "market": null,
+   "home_id": 100,
+   "h2h": [
+    {
+     "date": "2024-02-18",
+     "comp": "Serie A",
+     "home": "Frosinone",
+     "away": "Roma",
+     "hid": 470,
+     "s": [
+      0,
+      3
+     ]
+    },
+    {
+     "date": "2023-10-01",
+     "comp": "Serie A",
+     "home": "Roma",
+     "away": "Frosinone",
+     "hid": 100,
+     "s": [
+      2,
+      0
+     ]
+    }
+   ],
+   "info": [
+    {
+     "pos": 4,
+     "pts": 33,
+     "played": 16,
+     "form": [
+      {
+       "r": "W",
+       "s": "5-1",
+       "opp": "Parma",
+       "ha": "U"
+      },
+      {
+       "r": "W",
+       "s": "4-0",
+       "opp": "Monza",
+       "ha": "T"
+      },
+      {
+       "r": "V",
+       "s": "0-1",
+       "opp": "Bologna",
+       "ha": "U"
+      },
+      {
+       "r": "V",
+       "s": "1-2",
+       "opp": "Lazio",
+       "ha": "U"
+      },
+      {
+       "r": "V",
+       "s": "0-3",
+       "opp": "Juventus",
+       "ha": "T"
+      }
+     ]
+    },
+    {
+     "pos": 7,
+     "pts": 27,
+     "played": 16,
+     "form": [
+      {
+       "r": "V",
+       "s": "1-5",
+       "opp": "Milan",
+       "ha": "U"
+      },
+      {
+       "r": "W",
+       "s": "3-0",
+       "opp": "Parma",
+       "ha": "T"
+      },
+      {
+       "r": "G",
+       "s": "4-4",
+       "opp": "Inter",
+       "ha": "T"
+      },
+      {
+       "r": "W",
+       "s": "3-2",
+       "opp": "Udinese",
+       "ha": "U"
+      },
+      {
+       "r": "V",
+       "s": "2-6",
+       "opp": "Lazio",
+       "ha": "T"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 560722,
+   "comp": "PL",
+   "date": "2027-01-02T17:30:00Z",
+   "matchday": 19,
+   "stage": "REGULAR_SEASON",
+   "home": "AFC Bournemouth",
+   "away": "Aston Villa FC",
+   "home_short": "Bournemouth",
+   "away_short": "Aston Villa",
+   "home_games": 55,
+   "away_games": 55,
+   "xg": [
+    1.429,
+    1.514
+   ],
+   "model": {
+    "home": 0.3586,
+    "draw": 0.2454,
+    "away": 0.396,
+    "over25": 0.564,
+    "btts": 0.5932,
+    "top_scores": [
+     [
+      "1-1",
+      0.114
+     ],
+     [
+      "1-2",
+      0.0863
+     ],
+     [
+      "2-1",
+      0.0815
+     ],
+     [
+      "0-1",
+      0.0798
+     ],
+     [
+      "1-0",
+      0.0753
+     ]
+    ]
+   },
+   "market": null,
+   "home_id": 1044,
+   "h2h": [
+    {
+     "date": "2026-02-07",
+     "comp": "Premier League",
+     "home": "Bournemouth",
+     "away": "Aston Villa",
+     "hid": 1044,
+     "s": [
+      1,
+      1
+     ]
+    },
+    {
+     "date": "2025-11-09",
+     "comp": "Premier League",
+     "home": "Aston Villa",
+     "away": "Bournemouth",
+     "hid": 58,
+     "s": [
+      4,
+      0
+     ]
+    },
+    {
+     "date": "2025-05-10",
+     "comp": "Premier League",
+     "home": "Bournemouth",
+     "away": "Aston Villa",
+     "hid": 1044,
+     "s": [
+      0,
+      1
+     ]
+    },
+    {
+     "date": "2024-10-26",
+     "comp": "Premier League",
+     "home": "Aston Villa",
+     "away": "Bournemouth",
+     "hid": 58,
+     "s": [
+      1,
+      1
+     ]
+    },
+    {
+     "date": "2024-04-21",
+     "comp": "Premier League",
+     "home": "Aston Villa",
+     "away": "Bournemouth",
+     "hid": 58,
+     "s": [
+      3,
+      1
+     ]
+    },
+    {
+     "date": "2023-12-03",
+     "comp": "Premier League",
+     "home": "Bournemouth",
+     "away": "Aston Villa",
+     "hid": 1044,
+     "s": [
+      2,
+      2
+     ]
+    },
+    {
+     "date": "2023-03-18",
+     "comp": "Premier League",
+     "home": "Aston Villa",
+     "away": "Bournemouth",
+     "hid": 58,
+     "s": [
+      3,
+      0
+     ]
+    },
+    {
+     "date": "2022-08-06",
+     "comp": "Premier League",
+     "home": "Bournemouth",
+     "away": "Aston Villa",
+     "hid": 1044,
+     "s": [
+      2,
+      0
+     ]
+    },
+    {
+     "date": "2020-02-01",
+     "comp": "Premier League",
+     "home": "Bournemouth",
+     "away": "Aston Villa",
+     "hid": 1044,
+     "s": [
+      2,
+      1
+     ]
+    }
+   ],
+   "info": [
+    {
+     "pos": 12,
+     "pts": 23,
+     "played": 17,
+     "form": [
+      {
+       "r": "G",
+       "s": "0-0",
+       "opp": "Brighton Hove",
+       "ha": "T"
+      },
+      {
+       "r": "V",
+       "s": "0-2",
+       "opp": "Hull City",
+       "ha": "T"
+      },
+      {
+       "r": "V",
+       "s": "1-4",
+       "opp": "Arsenal",
+       "ha": "U"
+      },
+      {
+       "r": "G",
+       "s": "1-1",
+       "opp": "Coventry City",
+       "ha": "T"
+      },
+      {
+       "r": "V",
+       "s": "0-1",
+       "opp": "Tottenham",
+       "ha": "U"
+      }
+     ]
+    },
+    {
+     "pos": 5,
+     "pts": 28,
+     "played": 17,
+     "form": [
+      {
+       "r": "W",
+       "s": "2-1",
+       "opp": "Everton",
+       "ha": "T"
+      },
+      {
+       "r": "G",
+       "s": "3-3",
+       "opp": "Crystal Palace",
+       "ha": "T"
+      },
+      {
+       "r": "W",
+       "s": "6-0",
+       "opp": "Coventry City",
+       "ha": "U"
+      },
+      {
+       "r": "W",
+       "s": "2-0",
+       "opp": "Chelsea",
+       "ha": "U"
+      },
+      {
+       "r": "W",
+       "s": "2-0",
+       "opp": "Leeds United",
+       "ha": "T"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 564799,
+   "comp": "PD",
+   "date": "2027-01-02T17:30:00Z",
+   "matchday": 18,
+   "stage": "REGULAR_SEASON",
+   "home": "Real Sociedad de Fútbol",
+   "away": "CA Osasuna",
+   "home_short": "Real Sociedad",
+   "away_short": "Osasuna",
+   "home_games": 56,
+   "away_games": 55,
+   "xg": [
+    2.048,
+    1.285
+   ],
+   "model": {
+    "home": 0.5503,
+    "draw": 0.2128,
+    "away": 0.2369,
+    "over25": 0.6471,
+    "btts": 0.63,
+    "top_scores": [
+     [
+      "2-1",
+      0.0962
+     ],
+     [
+      "1-1",
+      0.0939
+     ],
+     [
+      "2-0",
+      0.0749
+     ],
+     [
+      "1-0",
+      0.0731
+     ],
+     [
+      "3-1",
+      0.0657
+     ]
+    ]
+   },
+   "market": null,
+   "home_id": 92,
+   "h2h": [
+    {
+     "date": "2026-03-15",
+     "comp": "Primera Division",
+     "home": "Real Sociedad",
+     "away": "Osasuna",
+     "hid": 92,
+     "s": [
+      3,
+      1
+     ]
+    },
+    {
+     "date": "2025-11-22",
+     "comp": "Primera Division",
+     "home": "Osasuna",
+     "away": "Real Sociedad",
+     "hid": 79,
+     "s": [
+      1,
+      3
+     ]
+    },
+    {
+     "date": "2025-02-02",
+     "comp": "Primera Division",
+     "home": "Osasuna",
+     "away": "Real Sociedad",
+     "hid": 79,
+     "s": [
+      2,
+      1
+     ]
+    },
+    {
+     "date": "2024-10-27",
+     "comp": "Primera Division",
+     "home": "Real Sociedad",
+     "away": "Osasuna",
+     "hid": 92,
+     "s": [
+      0,
+      2
+     ]
+    },
+    {
+     "date": "2024-02-10",
+     "comp": "Primera Division",
+     "home": "Real Sociedad",
+     "away": "Osasuna",
+     "hid": 92,
+     "s": [
+      0,
+      1
+     ]
+    },
+    {
+     "date": "2023-12-02",
+     "comp": "Primera Division",
+     "home": "Osasuna",
+     "away": "Real Sociedad",
+     "hid": 79,
+     "s": [
+      1,
+      1
+     ]
+    }
+   ],
+   "info": [
+    {
+     "pos": 8,
+     "pts": 25,
+     "played": 18,
+     "form": [
+      {
+       "r": "V",
+       "s": "2-4",
+       "opp": "Sevilla FC",
+       "ha": "T"
+      },
+      {
+       "r": "V",
+       "s": "0-4",
+       "opp": "Real Madrid",
+       "ha": "T"
+      },
+      {
+       "r": "V",
+       "s": "1-3",
+       "opp": "Villarreal",
+       "ha": "U"
+      },
+      {
+       "r": "W",
+       "s": "2-0",
+       "opp": "Getafe",
+       "ha": "T"
+      },
+      {
+       "r": "V",
+       "s": "0-3",
+       "opp": "Barça",
+       "ha": "U"
+      }
+     ]
+    },
+    {
+     "pos": 14,
+     "pts": 19,
+     "played": 17,
+     "form": [
+      {
+       "r": "W",
+       "s": "1-0",
+       "opp": "Málaga",
+       "ha": "T"
+      },
+      {
+       "r": "G",
+       "s": "1-1",
+       "opp": "Valencia",
+       "ha": "U"
+      },
+      {
+       "r": "W",
+       "s": "2-0",
+       "opp": "Elche",
+       "ha": "T"
+      },
+      {
+       "r": "V",
+       "s": "0-5",
+       "opp": "Real Madrid",
+       "ha": "U"
+      },
+      {
+       "r": "V",
+       "s": "1-3",
+       "opp": "Villarreal",
+       "ha": "T"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 558475,
+   "comp": "SA",
+   "date": "2027-01-02T19:45:00Z",
+   "matchday": 17,
+   "stage": "REGULAR_SEASON",
+   "home": "AC Monza",
+   "away": "AC Milan",
+   "home_short": "Monza",
+   "away_short": "Milan",
+   "home_games": 16,
+   "away_games": 54,
+   "xg": [
+    1.342,
+    1.887
+   ],
+   "model": {
+    "home": 0.2731,
+    "draw": 0.2243,
+    "away": 0.5025,
+    "over25": 0.6261,
+    "btts": 0.6268,
+    "top_scores": [
+     [
+      "1-1",
+      0.1003
+     ],
+     [
+      "1-2",
+      0.0946
+     ],
+     [
+      "0-1",
+      0.0747
+     ],
+     [
+      "0-2",
+      0.0705
+     ],
+     [
+      "2-1",
+      0.0673
+     ]
+    ]
+   },
+   "market": null,
+   "home_id": 5911,
+   "h2h": [
+    {
+     "date": "2025-05-24",
+     "comp": "Serie A",
+     "home": "Milan",
+     "away": "Monza",
+     "hid": 98,
+     "s": [
+      2,
+      0
+     ]
+    },
+    {
+     "date": "2024-11-02",
+     "comp": "Serie A",
+     "home": "Monza",
+     "away": "Milan",
+     "hid": 5911,
+     "s": [
+      0,
+      1
+     ]
+    },
+    {
+     "date": "2024-02-18",
+     "comp": "Serie A",
+     "home": "Monza",
+     "away": "Milan",
+     "hid": 5911,
+     "s": [
+      4,
+      2
+     ]
+    },
+    {
+     "date": "2023-12-17",
+     "comp": "Serie A",
+     "home": "Milan",
+     "away": "Monza",
+     "hid": 98,
+     "s": [
+      3,
+      0
+     ]
+    },
+    {
+     "date": "2023-02-18",
+     "comp": "Serie A",
+     "home": "Monza",
+     "away": "Milan",
+     "hid": 5911,
+     "s": [
+      0,
+      1
+     ]
+    },
+    {
+     "date": "2022-10-22",
+     "comp": "Serie A",
+     "home": "Milan",
+     "away": "Monza",
+     "hid": 98,
+     "s": [
+      4,
+      1
+     ]
+    }
+   ],
+   "info": [
+    {
+     "pos": 12,
+     "pts": 19,
+     "played": 16,
+     "form": [
+      {
+       "r": "W",
+       "s": "3-0",
+       "opp": "Fiorentina",
+       "ha": "T"
+      },
+      {
+       "r": "V",
+       "s": "0-4",
+       "opp": "Roma",
+       "ha": "U"
+      },
+      {
+       "r": "W",
+       "s": "2-0",
+       "opp": "Como 1907",
+       "ha": "T"
+      },
+      {
+       "r": "W",
+       "s": "2-1",
+       "opp": "Juventus",
+       "ha": "U"
+      },
+      {
+       "r": "W",
+       "s": "2-1",
+       "opp": "Venezia FC",
+       "ha": "U"
+      }
+     ]
+    },
+    {
+     "pos": 3,
+     "pts": 35,
+     "played": 16,
+     "form": [
+      {
+       "r": "W",
+       "s": "5-1",
+       "opp": "Frosinone",
+       "ha": "T"
+      },
+      {
+       "r": "W",
+       "s": "1-0",
+       "opp": "Cagliari",
+       "ha": "U"
+      },
+      {
+       "r": "W",
+       "s": "1-0",
+       "opp": "Parma",
+       "ha": "T"
+      },
+      {
+       "r": "G",
+       "s": "1-1",
+       "opp": "Napoli",
+       "ha": "U"
+      },
+      {
+       "r": "G",
+       "s": "1-1",
+       "opp": "Como 1907",
+       "ha": "T"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 559588,
+   "comp": "FL1",
+   "date": "2027-01-02T20:00:00Z",
+   "matchday": 15,
+   "stage": "REGULAR_SEASON",
+   "home": "ES Troyes AC",
+   "away": "Stade Rennais FC 1901",
+   "home_short": "Troyes",
+   "away_short": "Stade Rennais",
+   "home_games": 14,
+   "away_games": 48,
+   "xg": [
+    1.622,
+    2.135
+   ],
+   "model": {
+    "home": 0.2951,
+    "draw": 0.2079,
+    "away": 0.497,
+    "over25": 0.7242,
+    "btts": 0.7077,
+    "top_scores": [
+     [
+      "1-2",
+      0.0863
+     ],
+     [
+      "1-1",
+      0.0808
+     ],
+     [
+      "2-2",
+      0.07
+     ],
+     [
+      "2-1",
+      0.0656
+     ],
+     [
+      "1-3",
+      0.0614
+     ]
+    ]
+   },
+   "market": null,
+   "home_id": 531,
+   "h2h": [
+    {
+     "date": "2023-05-14",
+     "comp": "Ligue 1",
+     "home": "Stade Rennais",
+     "away": "Troyes",
+     "hid": 529,
+     "s": [
+      4,
+      0
+     ]
+    },
+    {
+     "date": "2022-09-04",
+     "comp": "Ligue 1",
+     "home": "Troyes",
+     "away": "Stade Rennais",
+     "hid": 531,
+     "s": [
+      1,
+      1
+     ]
+    },
+    {
+     "date": "2022-02-20",
+     "comp": "Ligue 1",
+     "home": "Stade Rennais",
+     "away": "Troyes",
+     "hid": 529,
+     "s": [
+      4,
+      1
+     ]
+    },
+    {
+     "date": "2021-10-31",
+     "comp": "Ligue 1",
+     "home": "Troyes",
+     "away": "Stade Rennais",
+     "hid": 531,
+     "s": [
+      2,
+      2
+     ]
+    }
+   ],
+   "info": [
+    {
+     "pos": 14,
+     "pts": 14,
+     "played": 14,
+     "form": [
+      {
+       "r": "V",
+       "s": "0-1",
+       "opp": "PSG",
+       "ha": "U"
+      },
+      {
+       "r": "W",
+       "s": "3-1",
+       "opp": "Le Havre",
+       "ha": "T"
+      },
+      {
+       "r": "V",
+       "s": "1-4",
+       "opp": "Nice",
+       "ha": "U"
+      },
+      {
+       "r": "V",
+       "s": "1-2",
+       "opp": "Olympique Lyon",
+       "ha": "T"
+      },
+      {
+       "r": "W",
+       "s": "1-0",
+       "opp": "Brest",
+       "ha": "U"
+      }
+     ]
+    },
+    {
+     "pos": 6,
+     "pts": 23,
+     "played": 14,
+     "form": [
+      {
+       "r": "V",
+       "s": "1-2",
+       "opp": "Lille",
+       "ha": "T"
+      },
+      {
+       "r": "G",
+       "s": "1-1",
+       "opp": "Lorient",
+       "ha": "U"
+      },
+      {
+       "r": "V",
+       "s": "2-3",
+       "opp": "Toulouse",
+       "ha": "U"
+      },
+      {
+       "r": "W",
+       "s": "4-3",
+       "opp": "Brest",
+       "ha": "T"
+      },
+      {
+       "r": "W",
+       "s": "4-2",
+       "opp": "Monaco",
+       "ha": "T"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 559589,
+   "comp": "FL1",
+   "date": "2027-01-02T20:00:00Z",
+   "matchday": 15,
+   "stage": "REGULAR_SEASON",
+   "home": "Toulouse FC",
+   "away": "Angers SCO",
+   "home_short": "Toulouse",
+   "away_short": "Angers SCO",
+   "home_games": 47,
+   "away_games": 48,
+   "xg": [
+    2.031,
+    0.841
+   ],
+   "model": {
+    "home": 0.6506,
+    "draw": 0.2033,
+    "away": 0.1461,
+    "over25": 0.5475,
+    "btts": 0.4941,
+    "top_scores": [
+     [
+      "2-0",
+      0.1167
+     ],
+     [
+      "1-0",
+      0.1149
+     ],
+     [
+      "2-1",
+      0.0982
+     ],
+     [
+      "1-1",
+      0.0967
+     ],
+     [
+      "3-0",
+      0.079
+     ]
+    ]
+   },
+   "market": null,
+   "home_id": 511,
+   "h2h": [
+    {
+     "date": "2026-02-08",
+     "comp": "Ligue 1",
+     "home": "Angers SCO",
+     "away": "Toulouse",
+     "hid": 532,
+     "s": [
+      1,
+      0
+     ]
+    },
+    {
+     "date": "2025-11-23",
+     "comp": "Ligue 1",
+     "home": "Toulouse",
+     "away": "Angers SCO",
+     "hid": 511,
+     "s": [
+      0,
+      1
+     ]
+    },
+    {
+     "date": "2025-03-02",
+     "comp": "Ligue 1",
+     "home": "Angers SCO",
+     "away": "Toulouse",
+     "hid": 532,
+     "s": [
+      0,
+      4
+     ]
+    },
+    {
+     "date": "2024-10-20",
+     "comp": "Ligue 1",
+     "home": "Toulouse",
+     "away": "Angers SCO",
+     "hid": 511,
+     "s": [
+      1,
+      1
+     ]
+    },
+    {
+     "date": "2023-03-12",
+     "comp": "Ligue 1",
+     "home": "Angers SCO",
+     "away": "Toulouse",
+     "hid": 532,
+     "s": [
+      0,
+      2
+     ]
+    },
+    {
+     "date": "2022-10-16",
+     "comp": "Ligue 1",
+     "home": "Toulouse",
+     "away": "Angers SCO",
+     "hid": 511,
+     "s": [
+      3,
+      2
+     ]
+    }
+   ],
+   "info": [
+    {
+     "pos": 12,
+     "pts": 18,
+     "played": 14,
+     "form": [
+      {
+       "r": "W",
+       "s": "3-1",
+       "opp": "Strasbourg",
+       "ha": "T"
+      },
+      {
+       "r": "G",
+       "s": "1-1",
+       "opp": "RC Lens",
+       "ha": "U"
+      },
+      {
+       "r": "W",
+       "s": "3-2",
+       "opp": "Stade Rennais",
+       "ha": "T"
+      },
+      {
+       "r": "V",
+       "s": "0-2",
+       "opp": "PSG",
+       "ha": "T"
+      },
+      {
+       "r": "G",
+       "s": "1-1",
+       "opp": "Auxerre",
+       "ha": "U"
+      }
+     ]
+    },
+    {
+     "pos": 17,
+     "pts": 11,
+     "played": 14,
+     "form": [
+      {
+       "r": "V",
+       "s": "0-2",
+       "opp": "Nice",
+       "ha": "T"
+      },
+      {
+       "r": "V",
+       "s": "0-4",
+       "opp": "Paris FC",
+       "ha": "U"
+      },
+      {
+       "r": "V",
+       "s": "2-5",
+       "opp": "RC Lens",
+       "ha": "T"
+      },
+      {
+       "r": "V",
+       "s": "1-2",
+       "opp": "Monaco",
+       "ha": "U"
+      },
+      {
+       "r": "W",
+       "s": "1-0",
+       "opp": "Strasbourg",
+       "ha": "T"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 559590,
+   "comp": "FL1",
+   "date": "2027-01-02T20:00:00Z",
+   "matchday": 15,
+   "stage": "REGULAR_SEASON",
+   "home": "AS Monaco FC",
+   "away": "OGC Nice",
+   "home_short": "Monaco",
+   "away_short": "Nice",
+   "home_games": 48,
+   "away_games": 48,
+   "xg": [
+    1.778,
+    1.31
+   ],
+   "model": {
+    "home": 0.4847,
+    "draw": 0.2322,
+    "away": 0.2831,
+    "over25": 0.5963,
+    "btts": 0.6068,
+    "top_scores": [
+     [
+      "1-1",
+      0.1062
+     ],
+     [
+      "2-1",
+      0.0944
+     ],
+     [
+      "1-0",
+      0.0811
+     ],
+     [
+      "2-0",
+      0.0721
+     ],
+     [
+      "1-2",
+      0.0695
+     ]
+    ]
+   },
+   "market": null,
+   "home_id": 548,
+   "h2h": [
+    {
+     "date": "2026-02-08",
+     "comp": "Ligue 1",
+     "home": "Nice",
+     "away": "Monaco",
+     "hid": 522,
+     "s": [
+      0,
+      0
+     ]
+    },
+    {
+     "date": "2025-10-05",
+     "comp": "Ligue 1",
+     "home": "Monaco",
+     "away": "Nice",
+     "hid": 548,
+     "s": [
+      2,
+      2
+     ]
+    },
+    {
+     "date": "2025-03-29",
+     "comp": "Ligue 1",
+     "home": "Monaco",
+     "away": "Nice",
+     "hid": 548,
+     "s": [
+      2,
+      1
+     ]
+    },
+    {
+     "date": "2024-10-27",
+     "comp": "Ligue 1",
+     "home": "Nice",
+     "away": "Monaco",
+     "hid": 522,
+     "s": [
+      2,
+      1
+     ]
+    },
+    {
+     "date": "2024-02-11",
+     "comp": "Ligue 1",
+     "home": "Nice",
+     "away": "Monaco",
+     "hid": 522,
+     "s": [
+      2,
+      3
+     ]
+    },
+    {
+     "date": "2023-09-22",
+     "comp": "Ligue 1",
+     "home": "Monaco",
+     "away": "Nice",
+     "hid": 548,
+     "s": [
+      0,
+      1
+     ]
+    },
+    {
+     "date": "2023-02-26",
+     "comp": "Ligue 1",
+     "home": "Monaco",
+     "away": "Nice",
+     "hid": 548,
+     "s": [
+      0,
+      3
+     ]
+    },
+    {
+     "date": "2022-09-04",
+     "comp": "Ligue 1",
+     "home": "Nice",
+     "away": "Monaco",
+     "hid": 522,
+     "s": [
+      0,
+      1
+     ]
+    },
+    {
+     "date": "2022-04-20",
+     "comp": "Ligue 1",
+     "home": "Monaco",
+     "away": "Nice",
+     "hid": 548,
+     "s": [
+      1,
+      0
+     ]
+    },
+    {
+     "date": "2021-09-19",
+     "comp": "Ligue 1",
+     "home": "Nice",
+     "away": "Monaco",
+     "hid": 522,
+     "s": [
+      2,
+      2
+     ]
+    }
+   ],
+   "info": [
+    {
+     "pos": 5,
+     "pts": 23,
+     "played": 14,
+     "form": [
+      {
+       "r": "G",
+       "s": "1-1",
+       "opp": "Le Mans",
+       "ha": "U"
+      },
+      {
+       "r": "G",
+       "s": "1-1",
+       "opp": "Auxerre",
+       "ha": "T"
+      },
+      {
+       "r": "W",
+       "s": "3-1",
+       "opp": "Olympique Lyon",
+       "ha": "U"
+      },
+      {
+       "r": "W",
+       "s": "2-1",
+       "opp": "Angers SCO",
+       "ha": "T"
+      },
+      {
+       "r": "V",
+       "s": "2-4",
+       "opp": "Stade Rennais",
+       "ha": "U"
+      }
+     ]
+    },
+    {
+     "pos": 11,
+     "pts": 20,
+     "played": 14,
+     "form": [
+      {
+       "r": "W",
+       "s": "2-0",
+       "opp": "Angers SCO",
+       "ha": "U"
+      },
+      {
+       "r": "V",
+       "s": "2-3",
+       "opp": "PSG",
+       "ha": "T"
+      },
+      {
+       "r": "W",
+       "s": "4-1",
+       "opp": "Troyes",
+       "ha": "T"
+      },
+      {
+       "r": "V",
+       "s": "0-1",
+       "opp": "Marseille",
+       "ha": "U"
+      },
+      {
+       "r": "V",
+       "s": "1-2",
+       "opp": "RC Lens",
+       "ha": "T"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 559592,
+   "comp": "FL1",
+   "date": "2027-01-02T20:00:00Z",
+   "matchday": 15,
+   "stage": "REGULAR_SEASON",
+   "home": "FC Lorient",
+   "away": "AJ Auxerre",
+   "home_short": "Lorient",
+   "away_short": "Auxerre",
+   "home_games": 48,
+   "away_games": 48,
+   "xg": [
+    1.509,
+    0.756
+   ],
+   "model": {
+    "home": 0.5522,
+    "draw": 0.2606,
+    "away": 0.1872,
+    "over25": 0.3947,
+    "btts": 0.4132,
+    "top_scores": [
+     [
+      "1-0",
+      0.1567
+     ],
+     [
+      "1-1",
+      0.1184
+     ],
+     [
+      "2-0",
+      0.1182
+     ],
+     [
+      "0-0",
+      0.1038
+     ],
+     [
+      "2-1",
+      0.0894
+     ]
+    ]
+   },
+   "market": null,
+   "home_id": 525,
+   "h2h": [
+    {
+     "date": "2026-03-01",
+     "comp": "Ligue 1",
+     "home": "Lorient",
+     "away": "Auxerre",
+     "hid": 525,
+     "s": [
+      2,
+      2
+     ]
+    },
+    {
+     "date": "2025-08-17",
+     "comp": "Ligue 1",
+     "home": "Auxerre",
+     "away": "Lorient",
+     "hid": 519,
+     "s": [
+      1,
+      0
+     ]
+    },
+    {
+     "date": "2023-02-26",
+     "comp": "Ligue 1",
+     "home": "Lorient",
+     "away": "Auxerre",
+     "hid": 525,
+     "s": [
+      0,
+      1
+     ]
+    },
+    {
+     "date": "2022-09-16",
+     "comp": "Ligue 1",
+     "home": "Auxerre",
+     "away": "Lorient",
+     "hid": 519,
+     "s": [
+      1,
+      3
+     ]
+    }
+   ],
+   "info": [
+    {
+     "pos": 8,
+     "pts": 22,
+     "played": 14,
+     "form": [
+      {
+       "r": "W",
+       "s": "2-0",
+       "opp": "Le Havre",
+       "ha": "U"
+      },
+      {
+       "r": "G",
+       "s": "1-1",
+       "opp": "Stade Rennais",
+       "ha": "T"
+      },
+      {
+       "r": "V",
+       "s": "0-2",
+       "opp": "PSG",
+       "ha": "U"
+      },
+      {
+       "r": "W",
+       "s": "2-0",
+       "opp": "Strasbourg",
+       "ha": "U"
+      },
+      {
+       "r": "W",
+       "s": "2-0",
+       "opp": "Lille",
+       "ha": "T"
+      }
+     ]
+    },
+    {
+     "pos": 16,
+     "pts": 13,
+     "played": 14,
+     "form": [
+      {
+       "r": "V",
+       "s": "0-1",
+       "opp": "Paris FC",
+       "ha": "T"
+      },
+      {
+       "r": "G",
+       "s": "1-1",
+       "opp": "Monaco",
+       "ha": "U"
+      },
+      {
+       "r": "V",
+       "s": "0-2",
+       "opp": "Marseille",
+       "ha": "T"
+      },
+      {
+       "r": "G",
+       "s": "1-1",
+       "opp": "Lille",
+       "ha": "U"
+      },
+      {
+       "r": "G",
+       "s": "1-1",
+       "opp": "Toulouse",
+       "ha": "T"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 564805,
+   "comp": "PD",
+   "date": "2027-01-02T20:00:00Z",
+   "matchday": 18,
+   "stage": "REGULAR_SEASON",
+   "home": "RCD Espanyol de Barcelona",
+   "away": "FC Barcelona",
+   "home_short": "Espanyol",
+   "away_short": "Barça",
+   "home_games": 55,
+   "away_games": 56,
+   "xg": [
+    0.888,
+    2.286
+   ],
+   "model": {
+    "home": 0.1308,
+    "draw": 0.1809,
+    "away": 0.6883,
+    "over25": 0.6146,
+    "btts": 0.5287,
+    "top_scores": [
+     [
+      "0-2",
+      0.1093
+     ],
+     [
+      "1-2",
+      0.0971
+     ],
+     [
+      "0-1",
+      0.0956
+     ],
+     [
+      "1-1",
+      0.0849
+     ],
+     [
+      "0-3",
+      0.0833
+     ]
+    ]
+   },
+   "market": null,
+   "home_id": 80,
+   "h2h": [
+    {
+     "date": "2026-04-11",
+     "comp": "Primera Division",
+     "home": "Barça",
+     "away": "Espanyol",
+     "hid": 81,
+     "s": [
+      4,
+      1
+     ]
+    },
+    {
+     "date": "2026-01-03",
+     "comp": "Primera Division",
+     "home": "Espanyol",
+     "away": "Barça",
+     "hid": 80,
+     "s": [
+      0,
+      2
+     ]
+    },
+    {
+     "date": "2025-05-15",
+     "comp": "Primera Division",
+     "home": "Espanyol",
+     "away": "Barça",
+     "hid": 80,
+     "s": [
+      0,
+      2
+     ]
+    },
+    {
+     "date": "2024-11-03",
+     "comp": "Primera Division",
+     "home": "Barça",
+     "away": "Espanyol",
+     "hid": 81,
+     "s": [
+      3,
+      1
+     ]
+    },
+    {
+     "date": "2023-05-14",
+     "comp": "Primera Division",
+     "home": "Espanyol",
+     "away": "Barça",
+     "hid": 80,
+     "s": [
+      2,
+      4
+     ]
+    },
+    {
+     "date": "2022-12-31",
+     "comp": "Primera Division",
+     "home": "Barça",
+     "away": "Espanyol",
+     "hid": 81,
+     "s": [
+      1,
+      1
+     ]
+    },
+    {
+     "date": "2022-02-13",
+     "comp": "Primera Division",
+     "home": "Espanyol",
+     "away": "Barça",
+     "hid": 80,
+     "s": [
+      2,
+      2
+     ]
+    },
+    {
+     "date": "2021-11-20",
+     "comp": "Primera Division",
+     "home": "Barça",
+     "away": "Espanyol",
+     "hid": 81,
+     "s": [
+      1,
+      0
+     ]
+    },
+    {
+     "date": "2020-07-08",
+     "comp": "Primera Division",
+     "home": "Barça",
+     "away": "Espanyol",
+     "hid": 81,
+     "s": [
+      1,
+      0
+     ]
+    },
+    {
+     "date": "2020-01-04",
+     "comp": "Primera Division",
+     "home": "Espanyol",
+     "away": "Barça",
+     "hid": 80,
+     "s": [
+      2,
+      2
+     ]
+    }
+   ],
+   "info": [
+    {
+     "pos": 10,
+     "pts": 21,
+     "played": 17,
+     "form": [
+      {
+       "r": "W",
+       "s": "1-0",
+       "opp": "Athletic",
+       "ha": "U"
+      },
+      {
+       "r": "G",
+       "s": "0-0",
+       "opp": "Getafe",
+       "ha": "T"
+      },
+      {
+       "r": "G",
+       "s": "2-2",
+       "opp": "Alavés",
+       "ha": "U"
+      },
+      {
+       "r": "G",
+       "s": "1-1",
+       "opp": "Celta",
+       "ha": "T"
+      },
+      {
+       "r": "W",
+       "s": "2-0",
+       "opp": "Valencia",
+       "ha": "U"
+      }
+     ]
+    },
+    {
+     "pos": 1,
+     "pts": 51,
+     "played": 18,
+     "form": [
+      {
+       "r": "W",
+       "s": "5-1",
+       "opp": "Deportivo",
+       "ha": "U"
+      },
+      {
+       "r": "W",
+       "s": "2-1",
+       "opp": "Atleti",
+       "ha": "T"
+      },
+      {
+       "r": "W",
+       "s": "4-1",
+       "opp": "Celta",
+       "ha": "T"
+      },
+      {
+       "r": "W",
+       "s": "6-0",
+       "opp": "Málaga",
+       "ha": "U"
+      },
+      {
+       "r": "W",
+       "s": "3-0",
+       "opp": "Real Sociedad",
+       "ha": "T"
       }
      ]
     }
    ]
   }
  ],
- "odds_credits_left": 480,
+ "odds_credits_left": 478,
  "mock": false
 }
